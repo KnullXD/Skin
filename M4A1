@@ -1,0 +1,2719 @@
+# Zula SkinChanger Remote Database
+# W|cweapon|category|name|sil_prefix|fps_mdl
+# card_id|res_id|rarity|name|dds_name|mat_id|dds_s3|dds_s4
+
+# === Knives ===
+W|44|0|Bowie|sil_MK_bowie|sil_MK_bowie_fps.mdl
+41|44|0|Varsayilan|sil_MK_bowie.dds|43||
+146|83|5|KBT|sil_MK_bowieKBT.dds|43||
+147|260|2|Samba|sil_MK_bowie_samba.dds|43||
+17167|1776|3|Mavi|sn_MK_bowie_blu.dds|43||
+17168|1777|3|Yeşil|sn_MK_bowie_gre.dds|43||
+17169|1778|3|Kırmızı|sn_MK_bowie_red.dds|43||
+W|50|0|Çakı|sil_MK_switch|sil_MK_switch_fps.mdl
+46|50|0|Varsayilan|sil_MK_switch.dds|43||
+17170|1779|3|Mavi|sn_MK_switch_blu.dds|43||
+17171|1780|3|Yeşil|sn_MK_switch_gre.dds|43||
+17172|1781|3|Kırmızı|sn_MK_switch_red.dds|43||
+W|51|0|Twisted|sil_MK_twisted|sil_MK_twisted_fps.mdl
+47|51|0|Varsayilan|sil_MK_twisted.dds|23||
+17173|1782|3|Mavi|sn_MK_twist_blu.dds|43||
+17174|1783|3|Yeşil|sn_MK_twist_gre.dds|43||
+17175|1784|3|Kırmızı|sn_MK_twist_red.dds|43||
+W|54|0|Hançer|sil_MK_dagger|sil_MK_dagger_fps.mdl
+48|54|0|Varsayilan|sil_MK_dagger.dds|23||
+17176|1785|3|Mavi|sn_MK_dagger_blu.dds|43||
+17177|1786|3|Yeşil|sn_MK_dagger_gre.dds|43||
+17178|1787|3|Kırmızı|sn_MK_dagger_red.dds|43||
+W|62|0|Muşta|sil_MK_Musta|sil_MK_Musta_fps.mdl
+11089|1030|0|Varsayilan|sil_MK_musta.dds|23||
+17179|1788|3|Mavi|sn_MK_musta_blu.dds|43||
+17180|1789|3|Yeşil|sn_MK_musta_gre.dds|43||
+17181|1790|3|Kırmızı|sn_MK_musta_red.dds|43||
+W|104|0|Ustura|sil_MK_Ustura|sil_MK_Ustura_fps.mdl
+12551|1248|0|Varsayilan|sil_MK_ustura.dds|43||
+13063|1282|5|2018|sn_MK_ustura_ny18.dds|44||
+17182|1791|3|Mavi|sn_MK_ustura_blu.dds|43||
+17183|1792|3|Yeşil|sn_MK_ustura_gre.dds|43||
+17184|1793|3|Kırmızı|sn_MK_ustura_red.dds|43||
+21054|2787|5|ZEPL2|sn_MK_ustura_zepl2.dds|45|sn_RA_zepl2_yan.dds|sn_RA_zepl2_kay.dds
+23253|3152|3|Kehribar|sn_MK_ustura_ambar.dds|45|fb3_yan.dds|sn_RS_awp_gs_kay.dds
+23258|3157|3|Zula Coin|sn_MK_ustura_za.dds|45||sn_korsan_kay.dds
+23263|3162|3|Hayalet|sn_MK_ustura_ghost.dds|45|tk_yan.dds|sn_RA_trans_efekt.dds
+23268|3167|3|Şakacı|sn_MK_ustura_joker.dds|45||fb3_kay.dds
+23273|3172|3|Sihir|sn_MK_ustura_magic.dds|45|tk_yan.dds|sn_MK_magic_kay.dds
+25131|3641|3|SK_Achaemen_Razor|sn_MK_ustura_acha.dds|71||sn_ra_acha_kay.dds
+31360|5156|3|Redfade|sn_MK_ustura_rf.dds|45||sn_RA_rf_kay.dds
+31380|5176|3|Alpha|sn_MK_ustura_alpha.dds|45||sn_RA_rf_kay.dds
+32432|5379|3|Lolipop|sn_MK_ustura_rnbw.dds|43||
+32453|5415|3|Red Skull|sn_MK_ustura_rdsk.dds|45|sn_RA_ter_yan.dds|sn_RA_rdsk_kay.dds
+32474|5436|3|Tekno|sn_MK_ustura_rc.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+33269|5841|3|Boyut|sn_MK_ustura_decima.dds|23||
+33292|5864|3|Karnaval|sn_MK_ustura_dream.dds|23||
+33650|5949|3|Festival|sn_MK_ustura_art.dds|23||
+33671|5970|3|Mağma|sn_MK_ustura_fireb.dds|23||
+33694|5993|3|Kurabiye|sn_MK_ustura_bread.dds|37||
+33751|6151|6|Ark|sn_MK_ustura_iron.dds|119||
+33774|0|6|BK_Arc_Ustura|sut_BK_iron.dds|119||
+35948|6646|4|Sokak|sn_MK_ustura_sokak.dds|23||
+39620|7426|3|Derin Gölge|sn_MK_ustura_black.dds|45||sn_MK_black_kay.dds
+39621|7427|3|Toksik|sn_MK_ustura_gwave.dds|45|sn_MK_gwave_yan.dds|sn_MK_gwave_kay.dds
+39622|7428|3|Altıgen|sn_MK_ustura_hexa.dds|45|sn_MK_hexa_yankay.dds|sn_MK_hexa_yankay.dds
+39623|7429|3|Mor Veri|sn_MK_ustura_prplred.dds|45||sn_MK_prplred_kay.dds
+39642|7451|4|Kristal|sn_MK_ustura_crystal.dds|45|sn_RA_crystal_yan.dds|
+39828|7509|6|Altın Ustası|sn_MK_ustura_goldfo.dds|23||
+40235|7625|4|Yeşil Kristal|sn_MK_ustura_crystalg.dds|45|sn_RA_crystalg_yan.dds|
+40423|7654|6|Gümüş Ustası|sn_MK_ustura_silfo.dds|23||
+41493|7761|3|Karbon|sn_MK_ustura_carbon.dds|45||sn_MK_carbon_kay.dds
+41494|7762|3|Mercan|sn_MK_ustura_coral.dds|45||sn_MK_coral_kay.dds
+41495|7763|3|Kurt|sn_MK_ustura_wolf.dds|45||sn_MK_wolf_kay.dds
+41496|7764|3|Radyoaktif|sn_MK_ustura_radio.dds|45||sn_MK_radio_kay.dds
+41799|7962|3|Ejderha|sn_MK_ustura_drago.dds|45||sn_MK_drago_kay.dds
+41800|7963|6|Reaktör|sn_MK_ustura_reak.dds|45||sn_MK_reak_kay.dds
+41801|7964|3|Virüs|sn_MK_ustura_virus.dds|45||sn_MK_virus_kay.dds
+41802|7965|3|Kış Kamuflajı|sn_MK_ustura_wcamo.dds|43||
+41821|7984|6|Reaktör||45||
+41984|8012|4|Siber Güç|sn_MK_ustura_cforce.dds|126||sn_RA_cforce_kay.dds
+42406|8139|6|Mor Reaktör|sn_MK_ustura_reakp.dds|45||sn_MK_reak_kay.dds
+42425|8158|4|Beyaz Güç|sn_MK_ustura_wforce.dds|128||sn_RA_cforce_kay.dds
+42849|8276|4|Oni|sn_MK_ustura_oni.dds|45|sn_MK_ustura_oni_yan.dds|
+42982|8304|6|İstila|sn_MK_ustura_ist.dds|128||sn_RS_crystalg_kay.dds
+43130|8317|3|Pinkfade|sn_MK_ustura_pfade.dds|43||
+43134|8321|3|Cleancut|sn_MK_ustura_ccut.dds|43||
+43249|8385|6|Mavi İstila|sn_MK_ustura_bist.dds|128||sn_RS_bist_kay.dds
+43570|8438|4|Hanya|sn_MK_ustur_hanya.dds|45|sn_MK_ustur_hanya_yan.dds|
+43785|8469|3|Cehennem|sn_MK_ustura_infer.dds|43||
+43789|8473|3|Taktik|sn_MK_ustura_tactic.dds|43||
+43793|8495|3|Punk|sn_MK_ustura_punk.dds|56||
+43799|8501|3|Panda|sn_MK_ustura_panda.dds|43||
+43868|8528|6|Koleksiyoncu|sn_MK_ustura_col.dds|45|sn_MK_ustura_col_yan.dds|
+44031|8555|4|Pow|sn_MK_ustura_pow.dds|121||
+44532|8628|4|Pembe Pow|sn_MK_ustura_powp.dds|121||
+44718|8690|6|Memories|sn_MK_ustura_hat.dds|45|sn_RA_hat_yan.dds|
+44894|8737|3|Sinirli Kedi|sn_MK_ustura_acat.dds|43||
+44937|8757|4|Zifiri|sn_MK_ustura_blk.dds|43||
+45098|8792|6|Haberci|sn_MK_ustura_rep.dds|129||
+45506|8879|4|Dore||130||
+45664|8918|6|Serap|sn_MK_ustura_repb.dds|129||
+46026|8887|5|100. Yıl|sn_MK_ustura_cumhur.dds|23||
+46101|9075|4|Lunar|sn_MK_ustura_lun.dds|43||
+46258|9119|6|Onyx|sn_MK_ustura_onyx.dds|43||
+46772|9170|4|Lunar Beyaz|sn_MK_ustura_lunw.dds|43||
+46932|9198|6|Florit|sn_MK_ustura_fluo.dds|43||
+47169|9268|4|Xray|sn_MK_ustura_xray.dds|127||sn_MK_reak_kay.dds
+47200|9279|3|Mint|sn_MK_ustura_mint.dds|43||
+47251|9324|4|Trickshot|sn_MK_ustura_tric.dds|121||
+47445|9408|6|Prime|sn_MK_ustura_prim.dds|94||ice_normalmap.dds
+47620|9438|4|Olay Yeri|sn_MK_ustura_crime.dds|16||
+47624|9442|4|Şeker|sn_MK_ustura_candy.dds|16||
+47649|9503|6|Predator|sn_MK_ustura_pred.dds|94||ice_normalmap.dds
+47839|9531|4|Pink Trickshot|sn_MK_ustura_tricb.dds|121||
+47984|9565|4|Downtown|sn_MK_ustura_dtown.dds|16||
+47988|9569|4|Kar Fırtınası|sn_MK_ustura_bcamo.dds|16||
+48509|9643|3|Kadife|sn_MK_ustura_velvet.dds|16||
+48513|9647|3|Yıldırım|sn_MK_ustura_light.dds|16||
+48597|9675|4|Medic|sn_MK_ustura_medic.dds|43||
+48774|9705|6|Ivy|sn_MK_ustura_ivy.dds|129||
+49033|9868|4|Mavi Medic|sn_MK_ustura_medicb.dds|43||
+49210|9898|6|Beyaz Ivy|sn_MK_ustura_ivyw.dds|129||
+49820|9983|3|Askeri|sn_MK_ustura_milit.dds|16||
+49824|9987|3|Pusucu|sn_MK_ustura_camper.dds|16||
+50906|10111|6|Muhafız|sn_MK_ustura_guard.dds|130||
+51154|10187|6|Yeşil Muhafız|sn_MK_ustura_guardg.dds|130||
+51344|10215|4|Porselen|sn_MK_ustura_por.dds|43||
+52249|10244|3|Zehirli|sn_MK_ustura_toxic.dds|16||
+52253|10248|3|Siyah Deri|sn_MK_ustura_bleather.dds|16||
+53643|10406|6|Komedyen|sn_MK_ustura_cmdy.dds|128||sn_RA_cmdy_kay.dds
+53832|10434|4|P. Porselen|sn_MK_ustura_porp.dds|43||
+54473|10593|6|Neon Komedyen|sn_MK_ustura_cmdyn.dds|128||sn_RA_cmdy_kay.dds
+55251|10707|6|Kaos|sn_MK_ustura_chaos.dds|43||
+55675|10809|5|Mor Ateş|sn_MK_ustura_pfire.dds|43||
+55696|10830|6|Mavi Kaos|sn_MK_ustura_chaosb.dds|43||
+56837|10975|6|8Bit|sn_MK_ustura_8bit.dds|45||sn_8bit_kay.dds
+57181|11141|6|8Bit Gri|sn_MK_ustura_8bitGri.dds|45||sn_8bitGri_kay.dds
+57445|11258|6|8Bit Mavi|sn_MK_ustura_8bitMvi.dds|45||sn_8bitMvi_kay.dds
+57637|11289|6|8Bit Siyah|sn_MK_ustura_8bitSyh.dds|45||sn_8bitSyh_kay.dds
+57824|11315|5|Teşkilat|sn_MK_ustura_tesk.dds|43||
+58039|11458|6|Şanslı Balık|sn_MK_ustura_lucky.dds|134|water_reflect.dds|
+58393|11605|6|Şanslı Balık M.|sn_MK_ustura_deep.dds|134|water_reflect.dds|
+58608|11652|6|Şanslı Balık K.|sn_MK_ustura_piranha.dds|134|water_reflect.dds|
+58849|11696|6|Şanslı Balık S.|sn_MK_ustura_trap.dds|134|water_reflect.dds|
+59312|11812|3|Pinky|sn_MK_ustura_pink.dds|43||
+60745|12019|3|Pinky Mavi|sn_MK_ustura_blue.dds|43||
+60935|12053|3|Pinky Sarı|sn_MK_ustura_yellow.dds|43||
+62649|12486|4|Çıkartma|sn_MK_ustura_stick.dds|137||
+63103|12615|4|Mono Çıkartma|sn_MK_ustura_stickb.dds|137||
+63857|13035|4|Hologram||137||
+64628|13239|4|Pembe Hologram||138||
+66384|13743|4|Vahşi Zümrüt|sn_MK_USTURA_efury.dds|43||
+66607|13856|4|Vahşi Yakut|sn_MK_USTURA_rfury.dds|43||
+67148|13993|4|Altın Kupa|sn_MK_ustura_gcup.dds|43||
+67656|14278|4|Siyah Altın Kupa|sn_MK_ustura_gcupb.dds|43||
+68171|14325|4|Kartel|sn_MK_USTURA_cartel.dds|43||
+68859|14530|4|Kara Kartel|sn_MK_USTURA_carn.dds|43||
+69643|14660|4|DJ|sn_MK_ustura_dj.dds|43||
+70213|14836|4|DJ Frost|sn_MK_ustura_djf.dds|43||
+70337|14903|4|N. City|sn_MK_ustur_ncity.dds|43||
+70992|15098|4|Yeşil N. City|sn_MK_ustur_ncitg.dds|43||
+71214|15203|4|Turuncu N. City||43||
+71298|15224|4|Mor N. City||43||
+W|111|0|Karambit|sil_MK_Karambit|sil_MK_Karambit_fps.mdl
+15509|1935|0|Varsayilan|sil_MK_karambit.dds|23||
+15800|1559|3|Mavi|sn_MK_karambit_blu.dds|43||
+15801|1560|3|Kırmızı|sn_MK_karambit_red.dds|43||
+15802|1561|3|Yeşil|sn_MK_karambit_gre.dds|43||
+15803|1562|3|Kabus|sn_MK_karambit_Nm.dds|45|sn_MK_karambit_Nm_yan.dds|
+18150|2017|3|Korsan|sn_MK_karambit_korsan.dds|45||sn_korsan_kay.dds
+19611|2418|5|Kadınlar Günü|sn_MK_karambit_women.dds|45|women_yan.dds|women_kay.dds
+20445|2674|5|ZSL Sezon 3|sn_MK_karambit_ZSL3.dds|45|tk_yan.dds|tk_kay.dds
+21050|2783|5|ZEPL2|sn_MK_karambit_zepl2.dds|45|sn_RA_zepl2_yan.dds|sn_RA_zepl2_kay.dds
+23252|3151|3|Kehribar|sn_MK_karam_ambar.dds|45|fb3_yan.dds|sn_RS_awp_gs_kay.dds
+23257|3156|3|Zula Coin|sn_MK_karam_za.dds|45||sn_korsan_kay.dds
+23262|3161|3|Hayalet|sn_MK_karam_ghost.dds|45|tk_yan.dds|sn_RA_trans_efekt.dds
+23267|3166|3|Şakacı|sn_MK_karam_joker.dds|45||fb3_kay.dds
+23272|3171|3|Sihir|sn_MK_karam_magic.dds|45|tk_yan.dds|sn_MK_magic_kay.dds
+25119|3629|3|SK_Achaemen_Karambit|sn_MK_karambit_acha.dds|71||sn_ra_acha_kay.dds
+31359|5155|3|Redfade|sn_MK_karambit_rf.dds|45||sn_RA_rf_kay.dds
+31379|5175|3|Alpha|sn_MK_karambit_alpha.dds|45||sn_RA_rf_kay.dds
+32431|5378|3|Lolipop|sn_MK_karambit_rnbw.dds|43||
+32452|5414|3|Red Skull|sn_MK_karambit_rdsk.dds|45|sn_RA_ter_yan.dds|sn_RA_rdsk_kay.dds
+32473|5435|3|Tekno|sn_MK_karambit_rc.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+33268|5840|3|Boyut|sn_MK_karam_decima.dds|23||
+33291|5863|3|Karnaval|sn_MK_karambit_dream.dds|23||
+33649|5948|3|Festival|sn_MK_karambit_art.dds|23||
+33670|5969|3|Mağma|sn_MK_karambit_fireb.dds|23||
+33693|5992|3|Kurabiye|sn_MK_karambit_bread.dds|37||
+33750|6150|6|Ark|sn_MK_karam_iron.dds|119||
+33773|0|6|BK_Arc_Karambit|sut_BK_iron.dds|119||
+35947|6645|4|Sokak|sn_MK_karam_sokak.dds|23||
+37542|7034|4|Dehşet|sn_MK_karam_horror.dds|45|sn_MK_karam_horror_yan.dds|
+38556|7210|4|Cartoon|sn_MK_karam_car.dds|121||
+39016|7313|6|Son Samuray|sn_MK_karam_samu.dds|55||
+39407|7360|4|Kar|sn_MK_karam_snow.dds|23||
+39616|7422|3|Derin Gölge|sn_MK_karam_black.dds|45||sn_MK_black_kay.dds
+39617|7423|3|Toksik|sn_MK_karam_gwave.dds|45|sn_MK_gwave_yan.dds|sn_MK_gwave_kay.dds
+39618|7424|3|Altıgen|sn_MK_karam_hexa.dds|45|sn_MK_hexa_yankay.dds|sn_MK_hexa_yankay.dds
+39619|7425|3|Mor Veri|sn_MK_karam_prplred.dds|45||sn_MK_prplred_kay.dds
+39639|7448|4|Kristal|sn_MK_karam_crystal.dds|45|sn_RA_crystal_yan.dds|
+39825|7506|6|Altın Ustası|sn_MK_karam_goldfo.dds|23||
+40232|7622|4|Yeşil Kristal|sn_MK_karam_crystalg.dds|45|sn_RA_crystalg_yan.dds|
+40420|7651|6|Gümüş Ustası|sn_MK_karam_silfo.dds|23||
+41489|7757|3|Karbon|sn_MK_karam_carbon.dds|45||sn_MK_carbon_kay.dds
+41490|7758|3|Mercan|sn_MK_karam_coral.dds|45||sn_MK_coral_kay.dds
+41491|7759|3|Kurt|sn_MK_karam_wolf.dds|45||sn_MK_wolf_kay.dds
+41492|7760|3|Radyoaktif|sn_MK_karam_radio.dds|45||sn_MK_radio_kay.dds
+41795|7958|3|Ejderha|sn_MK_karam_drago.dds|45||sn_MK_drago_kay.dds
+41796|7959|6|Reaktör|sn_MK_karam_reak.dds|45||sn_MK_reak_kay.dds
+41797|7960|3|Virüs|sn_MK_karam_virus.dds|45||sn_MK_virus_kay.dds
+41798|7961|3|Kış Kamuflajı|sn_MK_karam_wcamo.dds|43||
+41818|7981|6|Reaktör||45||
+41981|8009|4|Siber Güç|sn_MK_karam_cforce.dds|126||sn_RA_cforce_kay.dds
+42403|8136|6|Mor Reaktör|sn_MK_karam_reakp.dds|45||sn_MK_reak_kay.dds
+42422|8155|4|Beyaz Güç|sn_MK_karam_wforce.dds|128||sn_RA_cforce_kay.dds
+42846|8273|4|Oni|sn_MK_karam_oni.dds|45|sn_MK_karam_oni_yan.dds|
+42979|8301|6|İstila|sn_MK_karam_ist.dds|128||sn_RS_crystalg_kay.dds
+43127|8314|3|Pinkfade|sn_MK_karam_pfade.dds|43||
+43131|8318|3|Cleancut|sn_MK_karam_ccut.dds|43||
+43246|8382|6|Mavi İstila|sn_MK_karam_bist.dds|128||sn_RS_bist_kay.dds
+43567|8435|4|Hanya|sn_MK_kar_hanya.dds|45|sn_MK_kar_hanya_yan.dds|
+43782|8466|3|Cehennem|sn_MK_karam_infer.dds|43||
+43786|8470|3|Taktik|sn_MK_karam_tactic.dds|43||
+43790|8492|3|Punk|sn_MK_karam_punk.dds|56||
+43796|8498|3|Panda|sn_MK_karam_panda.dds|43||
+43865|8525|6|Koleksiyoncu|sn_MK_karam_col.dds|45|sn_MK_karam_col_yan.dds|
+44028|8552|4|Pow|sn_MK_karam_pow.dds|121||
+44529|8625|4|Pembe Pow|sn_MK_karam_powp.dds|121||
+44695|8645|5|100. Yıl|sn_MK_karam_cumhur.dds|43||
+44699|8669|5|VIP|sn_MK_karam_vip.dds|23||
+44715|8687|6|Memories|sn_MK_karam_hat.dds|45|sn_RA_hat_yan.dds|
+44891|8734|3|Sinirli Kedi|sn_MK_karam_acat.dds|43||
+44934|8754|4|Zifiri|sn_MK_karam_blk.dds|43||
+45095|8789|6|Haberci|sn_MK_karam_rep.dds|129||
+45503|8876|4|Dore||130||
+45661|8915|6|Serap|sn_MK_karam_repb.dds|129||
+46098|9072|4|Lunar|sn_MK_karam_lun.dds|43||
+46255|9116|6|Onyx|sn_MK_karam_onyx.dds|43||
+46769|9167|4|Lunar Beyaz|sn_MK_karam_lunw.dds|43||
+46929|9195|6|Florit|sn_MK_karam_fluo.dds|43||
+47166|9265|4|Xray|sn_MK_karam_xray.dds|127||sn_MK_reak_kay.dds
+47197|9270|3|Mint|sn_MK_karam_mint.dds|43||
+47248|9321|4|Trickshot|sn_MK_karam_tric.dds|121||
+47442|9405|6|Prime|sn_MK_karam_prim.dds|94||ice_normalmap.dds
+47617|9435|4|Olay Yeri|sn_MK_karam_crime.dds|16||
+47621|9439|4|Şeker|sn_MK_karam_candy.dds|16||
+47646|9500|6|Predator|sn_MK_karam_pred.dds|94||ice_normalmap.dds
+47836|9528|4|Pink Trickshot|sn_MK_karam_tricb.dds|121||
+47982|9563|4|Downtown|sn_MK_karam_dtown.dds|16||
+47986|9567|4|Kar Fırtınası|sn_MK_karam_bcamo.dds|16||
+48373|9611|5|Rek. Lider|sn_MK_karam_rlead.dds|43||
+48406|9618|5|Rek. Şampiyon|sn_MK_karam_rchamp.dds|43||
+48439|9625|5|TDM Lider|sn_MK_karam_tlead.dds|43||
+48472|9632|5|TDM Şampiyon|sn_MK_karam_tchamp.dds|43||
+48507|9641|3|Kadife|sn_MK_karam_velvet.dds|16||
+48511|9645|3|Yıldırım|sn_MK_karam_light.dds|16||
+48594|9672|4|Medic|sn_MK_karam_medic.dds|43||
+48771|9702|6|Ivy|sn_MK_karam_ivy.dds|129||
+49030|9865|4|Mavi Medic|sn_MK_karam_medicb.dds|43||
+49207|9895|6|Beyaz Ivy|sn_MK_karam_ivyw.dds|129||
+49818|9981|3|Askeri|sn_MK_karam_milit.dds|16||
+49822|9985|3|Pusucu|sn_MK_karam_camper.dds|16||
+50903|10108|6|Muhafız|sn_MK_karam_guard.dds|130||
+51151|10184|6|Yeşil Muhafız|sn_MK_karam_guardg.dds|130||
+51341|10212|4|Porselen|sn_MK_karam_por.dds|43||
+52247|10242|3|Zehirli|sn_MK_karam_toxic.dds|16||
+52251|10246|3|Siyah Deri|sn_MK_karam_bleather.dds|16||
+53640|10403|6|Komedyen|sn_MK_karam_cmdy.dds|128||sn_RA_cmdy_kay.dds
+53829|10431|4|P. Porselen|sn_MK_karam_porp.dds|43||
+54445|10569|5|Mor Ateş|sn_MK_karam_pfire.dds|43||
+54450|10574|5|Teşkilat|sn_MK_karam_tesk.dds|43||
+54470|10590|6|Neon Komedyen|sn_MK_karam_cmdyn.dds|128||sn_RA_cmdy_kay.dds
+55248|10704|6|Kaos|sn_MK_karam_chaos.dds|43||
+55693|10827|6|Mavi Kaos|sn_MK_karam_chaosb.dds|43||
+56834|10972|6|8Bit|sn_MK_karam_8bit.dds|45||sn_8bit_kay.dds
+57014|10991|4|Pop|sn_MK_karam_pop.dds|128||sn_RA_pop_kay.dds
+57178|11138|6|8Bit Gri|sn_MK_karam_8bitGri.dds|45||sn_8bitGri_kay.dds
+57358|11168|4|Pop Mor||128||
+57442|11255|6|8Bit Mavi|sn_MK_karam_8bitMvi.dds|45||sn_8bitMvi_kay.dds
+57634|11286|6|8Bit Siyah|sn_MK_karam_8bitSyh.dds|45||sn_8bitSyh_kay.dds
+58018|11341|5|10. Yıl|sn_MK_karam_10year.dds|45|sn_MK_karam_10year_yan.dds|sn_RS_10year_kay.dds
+58036|11455|6|Şanslı Balık|sn_MK_karam_lucky.dds|134|water_reflect.dds|
+58242|11476|5|Zula 2025|sn_MK_karam_z2025v1.dds|94||ice_normalmap.dds
+58248|11482|5|Zula 2025|sn_MK_karam_z2025v2.dds|43||
+58390|11602|6|Şanslı Balık M.|sn_MK_karam_deep.dds|134|water_reflect.dds|
+58605|11649|6|Şanslı Balık K.|sn_MK_karam_piranha.dds|134|water_reflect.dds|
+58846|11693|6|Şanslı Balık S.|sn_MK_karam_trap.dds|134|water_reflect.dds|
+59309|11809|3|Pinky|sn_MK_karam_pink.dds|43||
+59492|11865|5|Kıvılcım|sn_MK_karam_spark.dds|94||
+59498|11871|5|Statik|sn_MK_karam_static.dds|94||
+60742|12016|3|Pinky Mavi|sn_MK_karam_blue.dds|43||
+60932|12050|3|Pinky Sarı|sn_MK_karam_yellow.dds|43||
+61131|12254|4|Tropik|sn_MK_Karam_trop.dds|43||
+62386|12408|4|Çilek|sn_MK_Karam_troc.dds|43||
+62540|12466|6|Çark|sn_MK_Karam_steam.dds|43||
+63203|12634|6|Mavi Çark|sn_MK_Karam_steamb.dds|43||
+63303|12653|6|Mor Çark|sn_MK_Karam_steamp.dds|43||
+63403|12672|6|Beyaz Çark|sn_MK_Karam_steamw.dds|43||
+63957|13054|6|Adalet|sn_MK_Karam_just.dds|43||
+64327|13181|6|Yeşil Adalet|sn_MK_Karam_justg.dds|43||
+64427|13200|6|Kırmızı Adalet|sn_MK_Karam_justr.dds|43||
+64527|13219|6|Siyah Adalet|sn_MK_Karam_justb.dds|43||
+65379|13381|6|Tork|sn_MK_KARAM_torq.dds|43||
+65486|13399|4|Kar Kutusu|sn_MK_KARAM_sbox.dds|128||
+65575|13421|5|ZSL Sezon 6|sn_MK_karambit_zsl26.dds|43||
+65599|13457|6|Sarı Tork|sn_MK_KARAM_torqy.dds|43||
+65698|13475|6|Siyah Tork|sn_MK_KARAM_torqb.dds|43||
+65797|13493|6|Mor Tork|sn_MK_KARAM_torqp.dds|43||
+65896|13511|4|Bordo Kar K.|sn_MK_KARAM_sboxbr.dds|128||
+65989|13529|4|Siyah Kar K.|sn_MK_KARAM_sboxb.dds|128||
+66082|13547|4|Pembe Kar K.|sn_MK_KARAM_sboxp.dds|128||
+66265|13724|6|Sakura|sn_MK_karam_sakura.dds|43||
+66488|13837|6|Mavi Sakura|sn_MK_karam_sakurab.dds|43||
+66752|13904|6|Mor Sakura|sn_MK_karam_sakurap.dds|43||
+66870|13923|6|Beyaz Sakura|sn_MK_karam_sakuraw.dds|43||
+67022|13973|6|Cyber Kick|sn_MK_karam_ckick.dds|43||
+67276|14219|6|Beyaz Cyber Kick|sn_MK_karam_ckickw.dds|43||
+67403|14239|6|Kırmızı Cyber Kick|sn_MK_karam_ckickr.dds|43||
+67530|14259|6|Pembe Cyber Kick|sn_MK_karam_ckickp.dds|43||
+68170|14324|4|Kartel|sn_MK_KARAM_cartel.dds|43||
+68858|14529|4|Kara Kartel|sn_MK_KARAM_carn.dds|43||
+68970|14543|5|Hiçlik|sn_MK_karam_void.dds|45||sn_void_kay.dds
+69521|14637|6|Bozkurt|sn_MK_karam_bkurt.dds|128|sn_RA_bkurt_yan.dds|
+69642|14659|4|DJ|sn_MK_karam_dj.dds|43||
+69747|14674|5|ZSL Sezon 8|sn_MK_karam_zsl8.dds|45||sn_MK_radio_kay.dds
+69852|14769|6|Alev Bozkurt|sn_MK_karam_bkurta.dds|87|sn_RA_bkurta_yan.dds|
+69972|14791|6|Kızıl Bozkurt|sn_MK_karam_bkurtk.dds|87|sn_RA_bkurtk_yan.dds|
+70092|14813|6|Safir Bozkurt|sn_MK_karam_bkurts.dds|87|sn_RA_bkurts_yan.dds|
+70212|14835|4|DJ Frost|sn_MK_karam_djf.dds|43||
+70566|14935|6|N. Glitch|sn_MK_karam_nglitch.dds|43||
+70725|15034|6|Siyah N. Glitch|sn_MK_karam_ngltblc.dds|43||
+70848|15056|6|Sarı N. Glitch|sn_MK_karam_ngltyw.dds|43||
+70971|15078|6|Yeşil N. Glitch|sn_MK_karam_ngltgr.dds|43||
+W|113|0|Kelebek Bıçak|sil_MK_Butterfly_Knife|sil_MK_Butterfly_Knife_fps.mdl
+15510|1936|0|Varsayilan|sil_MK_butterfly.dds|23||
+16912|1729|3|Mavi|sn_MK_but_blue.dds|43||
+16913|1730|3|Yeşil|sn_MK_but_gre.dds|43||
+16914|1731|3|Kırmızı|sn_MK_but_red.dds|43||
+16915|1732|3|Mekatronik|sn_MK_but_sci.dds|45|32_bw.dds|sn_ps_90_sci_kay.dds
+16916|1733|3|Sultan|sn_MK_but_royal.dds|44||
+16917|1734|3|Kabus|sn_MK_but_nightm.dds|45|sn_MK_but_nightm_yan.dds|
+18409|2072|3|Cehennem|sn_MK_but_hell.dds|61|sn_MK_but_hell_s.dds|sn_MK_but_hell_s.dds
+23249|3148|3|Kehribar|sn_MK_but_amber.dds|45|fb3_yan.dds|sn_RS_awp_gs_kay.dds
+23254|3153|3|Zula Coin|sn_MK_but_za.dds|45||sn_korsan_kay.dds
+23259|3158|3|Hayalet|sn_MK_but_ghost.dds|45|tk_yan.dds|sn_RA_trans_efekt.dds
+23264|3163|3|Şakacı|sn_MK_but_joker.dds|45||fb3_kay.dds
+23269|3168|3|Sihir|sn_MK_but_magic.dds|45|tk_yan.dds|sn_MK_magic_kay.dds
+23322|3223|5|ZSL Sezon 4|sn_MK_but_zsl4.dds|45|fb3_yan.dds|
+25101|3607|5|Kadınlar Günü|sn_MK_but_kg20.dds|95|sn_RS_neon_yan.dds|sn_ra_kg20_kay.dds
+25107|3617|3|SK_Achaemen_Butterfly|sn_MK_but_acha.dds|71||sn_ra_acha_kay.dds
+25507|3718|5|ZSL Sezon 5|sn_MK_but_zsl5.dds|45|tk_yan.dds|tk_kay.dds
+31357|5153|3|Redfade|sn_MK_butterfly_rf.dds|45||sn_RA_rf_kay.dds
+31377|5173|3|Alpha|sn_MK_butter_alpha.dds|45||sn_RA_rf_kay.dds
+32429|5376|3|Lolipop|sn_MK_butterfly_rnbw.dds|43||
+32450|5412|3|Red Skull|sn_MK_butterfly_rdsk.dds|45|sn_RA_ter_yan.dds|sn_RA_rdsk_kay.dds
+32471|5433|3|Tekno|sn_MK_butterfly_rc.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+37539|7031|4|Dehşet|sn_MK_butter_horror.dds|45|sn_MK_butter_horror_yan.dds|
+38553|7207|4|Cartoon|sn_MK_butter_car.dds|121||
+39017|7314|6|Son Samuray|sn_MK_butter_samu.dds|55||
+39608|7414|3|Derin Gölge|sn_MK_butter_black.dds|45||sn_MK_black_kay.dds
+39609|7415|3|Toksik|sn_MK_butter_gwave.dds|45|sn_MK_gwave_yan.dds|sn_MK_gwave_kay.dds
+39610|7416|3|Altıgen|sn_MK_butter_hexa.dds|45|sn_MK_hexa_yankay.dds|sn_MK_hexa_yankay.dds
+39611|7417|3|Mor Veri|sn_MK_butter_prplred.dds|45||sn_MK_prplred_kay.dds
+39641|7450|4|Kristal|sn_MK_butter_crystal.dds|45|sn_RA_crystal_yan.dds|
+39827|7508|6|Altın Ustası|sn_MK_butter_goldfo.dds|23||
+40234|7624|4|Yeşil Kristal|sn_MK_butter_crystalg.dds|45|sn_RA_crystalg_yan.dds|
+40422|7653|6|Gümüş Ustası|sn_MK_butter_silfo.dds|23||
+41481|7749|3|Karbon|sn_MK_butter_carbon.dds|45||sn_MK_carbon_kay.dds
+41482|7750|3|Mercan|sn_MK_butter_coral.dds|45||sn_MK_coral_kay.dds
+41483|7751|3|Kurt|sn_MK_butter_wolf.dds|45||sn_MK_wolf_kay.dds
+41484|7752|3|Radyoaktif|sn_MK_butter_radio.dds|45||sn_MK_radio_kay.dds
+41787|7950|3|Ejderha|sn_MK_butter_drago.dds|45||sn_MK_drago_kay2.dds
+41788|7951|6|Reaktör|sn_MK_butter_reak.dds|45||sn_MK_reak_kay.dds
+41789|7952|3|Virüs|sn_MK_butter_virus.dds|45||sn_MK_virus_kay.dds
+41790|7953|3|Kış Kamuflajı|sn_MK_butter_wcamo.dds|43||
+41820|7983|6|Reaktör||45||
+41983|8011|4|Siber Güç|sn_MK_butter_cforce.dds|126||sn_RA_cforce_kay.dds
+42405|8138|6|Mor Reaktör|sn_MK_butter_reakp.dds|45||sn_MK_reak_kay.dds
+42424|8157|4|Beyaz Güç|sn_MK_butter_wforce.dds|128||sn_RA_cforce_kay.dds
+42848|8275|4|Oni|sn_MK_butter_oni.dds|45|sn_MK_butter_oni_yan.dds|
+42981|8303|6|İstila|sn_MK_butter_ist.dds|128||sn_RS_crystalg_kay.dds
+43129|8316|3|Pinkfade|sn_MK_butter_pfade.dds|43||
+43133|8320|3|Cleancut|sn_MK_butter_ccut.dds|43||
+43248|8384|6|Mavi İstila|sn_MK_butter_bist.dds|128||sn_RS_bist_kay.dds
+43569|8437|4|Hanya|sn_MK_but_hanya.dds|45|sn_MK_but_hanya_yan.dds|
+43784|8468|3|Cehennem|sn_MK_butter_infer.dds|43||
+43788|8472|3|Taktik|sn_MK_butter_tactic.dds|43||
+43792|8494|3|Punk|sn_MK_butter_punk.dds|56||
+43798|8500|3|Panda|sn_MK_butter_panda.dds|43||
+43867|8527|6|Koleksiyoncu|sn_MK_butter_col.dds|45|sn_MK_butter_col_yan.dds|
+44030|8554|4|Pow|sn_MK_butter_pow.dds|121||
+44531|8627|4|Pembe Pow|sn_MK_butter_powp.dds|121||
+44717|8689|6|Memories|sn_MK_butter_hat.dds|45|sn_RA_hat_yan.dds|
+44893|8736|3|Sinirli Kedi|sn_MK_butter_acat.dds|43||
+44936|8756|4|Zifiri|sn_MK_butter_blk.dds|43||
+45097|8791|6|Haberci|sn_MK_butter_rep.dds|129||
+45505|8878|4|Dore||130||
+45663|8917|6|Serap|sn_MK_butter_repb.dds|129||
+46100|9074|4|Lunar|sn_MK_butter_lun.dds|43||
+46257|9118|6|Onyx|sn_MK_butter_onyx.dds|43||
+46771|9169|4|Lunar Beyaz|sn_MK_butter_lunw.dds|43||
+46931|9197|6|Florit|sn_MK_butter_fluo.dds|43||
+47168|9267|4|Xray|sn_MK_butter_xray.dds|127||sn_MK_reak_kay.dds
+47199|9278|3|Mint|sn_MK_butter_mint.dds|43||
+47250|9323|4|Trickshot|sn_MK_butter_tric.dds|121||
+47444|9407|6|Prime|sn_MK_butter_prim.dds|94||ice_normalmap.dds
+47619|9437|4|Olay Yeri|sn_MK_butter_crime.dds|16||
+47623|9441|4|Şeker|sn_MK_butter_candy.dds|16||
+47648|9502|6|Predator|sn_MK_butter_pred.dds|94||ice_normalmap.dds
+47838|9530|4|Pink Trickshot|sn_MK_butter_tricb.dds|121||
+47983|9564|4|Downtown|sn_MK_butter_dtown.dds|16||
+47987|9568|4|Kar Fırtınası|sn_MK_butter_bcamo.dds|16||
+48508|9642|3|Kadife|sn_MK_butter_velvet.dds|16||
+48512|9646|3|Yıldırım|sn_MK_butter_light.dds|16||
+48596|9674|4|Medic|sn_MK_butter_medic.dds|43||
+48773|9704|6|Ivy|sn_MK_butter_ivy.dds|129||
+49032|9867|4|Mavi Medic|sn_MK_butter_medicb.dds|43||
+49209|9897|6|Beyaz Ivy|sn_MK_butter_ivyw.dds|129||
+49819|9982|3|Askeri|sn_MK_butter_milit.dds|16||
+49823|9986|3|Pusucu|sn_MK_butter_camper.dds|16||
+50905|10110|6|Muhafız|sn_MK_butter_guard.dds|130||
+51153|10186|6|Yeşil Muhafız|sn_MK_butter_guardg.dds|130||
+51343|10214|4|Porselen|sn_MK_butter_por.dds|43||
+52248|10243|3|Zehirli|sn_MK_butter_toxic.dds|16||
+52252|10247|3|Siyah Deri|sn_MK_butter_bleather.dds|16||
+53642|10405|6|Komedyen|sn_MK_butter_cmdy.dds|128||sn_RA_cmdy_kay.dds
+53831|10433|4|P. Porselen|sn_MK_butter_porp.dds|43||
+54472|10592|6|Neon Komedyen|sn_MK_butter_cmdyn.dds|128||sn_RA_cmdy_kay.dds
+55250|10706|6|Kaos|sn_MK_butter_chaos.dds|43||
+55695|10829|6|Mavi Kaos|sn_MK_butter_chaosb.dds|43||
+56836|10974|6|8Bit|sn_MK_butter_8bit.dds|45||sn_8bit_kay.dds
+57180|11140|6|8Bit Gri|sn_MK_butter_8bitGri.dds|45||sn_8bitGri_kay.dds
+57444|11257|6|8Bit Mavi|sn_MK_butter_8bitMvi.dds|45||sn_8bitMvi_kay.dds
+57636|11288|6|8Bit Siyah|sn_MK_butter_8bitSyh.dds|45||sn_8bitSyh_kay.dds
+57823|11314|5|Teşkilat|sn_MK_butter_tesk.dds|43||
+57850|11329|5|Mor Ateş|sn_MK_butter_pfire.dds|43||
+58038|11457|6|Şanslı Balık|sn_MK_butter_lucky.dds|134|water_reflect.dds|
+58392|11604|6|Şanslı Balık M.|sn_MK_butter_deep.dds|134|water_reflect.dds|
+58607|11651|6|Şanslı Balık K.|sn_MK_butter_piranha.dds|134|water_reflect.dds|
+58848|11695|6|Şanslı Balık S.|sn_MK_butter_trap.dds|134|water_reflect.dds|
+59311|11811|3|Pinky|sn_MK_butter_pink.dds|43||
+60744|12018|3|Pinky Mavi|sn_MK_butter_blue.dds|43||
+60934|12052|3|Pinky Sarı|sn_MK_butter_yellow.dds|43||
+70329|14896|4|N. City|sn_MK_butter_ncity.dds|43||
+70565|14934|6|N. Glitch|sn_MK_butter_nglitch.dds|43||
+70724|15033|6|Siyah N. Glitch|sn_MK_butter_ngltblc.dds|43||
+70847|15055|6|Sarı N. Glitch|sn_MK_butter_ngltyw.dds|43||
+70970|15077|6|Yeşil N. Glitch|sn_MK_butter_ngltgr.dds|43||
+70984|15091|4|Yeşil N. City|sn_MK_butter_ncitg.dds|43||
+71206|15196|4|Turuncu N. City||43||
+71290|15217|4|Mor N. City||43||
+W|121|0|Knuck|sil_MK_Knuck|sil_MK_Knuck_fps.mdl
+15850|1565|0|Varsayilan|sil_MK_knuck.dds|23||
+17185|1794|3|Mavi|sn_MK_knuck_blu.dds|43||
+17186|1795|3|Yeşil|sn_MK_knuck_gre.dds|43||
+17187|1796|3|Kırmızı|sn_MK_knuck_red.dds|43||
+43795|8497|3|Punk|sn_MK_knuck_punk.dds|56||
+43801|8503|3|Panda|sn_MK_knuck_panda.dds|43||
+W|122|0|Taktik Balta|sil_MK_tacticaxe|sil_MK_tacticaxe_fps.mdl
+92|250|0|Varsayilan|sil_MK_tacticaxe.dds|43||
+17188|1797|3|Mavi|sn_MK_axe_blu.dds|43||
+17189|1798|3|Yeşil|sn_MK_axe_gre.dds|43||
+17190|1799|3|Kırmızı|sn_MK_axe_red.dds|43||
+W|124|0|Gölge|sil_MK_Hunter|sil_MK_Hunter_fps.mdl
+94|252|0|Varsayilan|sil_MK_hunter.dds|23||
+11093|1036|5|IDCGames|sn_MK_hunter_idc.dds|23||
+13061|1280|5|2018|sil_MK_hunter_ny18.dds|44||
+13594|1290|3|Sultan|sn_MK_hunter_royal.dds|44||
+13595|1291|3|Mekatronik|sn_mk_hunter_sci.dds|45|32_bw.dds|sn_MK_hunter_sci_kay.dds
+13596|1292|3|Kabus|sn_MK_hunter_kabus.dds|45|sn_MK_hunter_kabus_yan.dds|
+15292|1426|3|Altın|sil_MK_hunter_gold.dds|55||
+15293|1427|2|Gümüş|sil_MK_hunter_silver.dds|56||
+23250|3149|3|Kehribar|sn_MK_hunter_amber.dds|45|fb3_yan.dds|sn_RS_awp_gs_kay.dds
+23255|3154|3|Zula Coin|sn_MK_hunter_za.dds|45||sn_korsan_kay.dds
+23260|3159|3|Hayalet|sn_MK_hunter_ghost.dds|45|tk_yan.dds|sn_RA_trans_efekt.dds
+23265|3164|3|Şakacı|sn_MK_hunter_joker.dds|45||fb3_kay.dds
+23270|3169|3|Sihir|sn_MK_hunter_magic.dds|45|tk_yan.dds|sn_MK_magic_kay.dds
+31358|5154|3|Redfade|sn_MK_hunter_rf.dds|45||sn_RA_rf_kay.dds
+31378|5174|3|Alpha|sn_MK_hunter_alpha.dds|45||sn_RA_rf_kay.dds
+32430|5377|3|Lolipop|sn_MK_hunter_rnbw.dds|43||
+32451|5413|3|Red Skull|sn_MK_hunter_rdsk.dds|45|sn_RA_ter_yan.dds|sn_RA_rdsk_kay.dds
+32472|5434|3|Tekno|sn_MK_hunter_rc.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+35782|6403|6|Ark|sn_MK_hunter_iron.dds|119||
+35783|0|6|BK_Arc_Hunter|sut_BK_iron.dds|119||
+35785|6405|3|Mavi|sn_MK_hunter_blu.dds|43||
+35786|6406|3|Kırmızı|sn_MK_hunter_red.dds|43||
+35787|6407|3|Yeşil|sn_MK_hunter_gre.dds|43||
+35788|6408|3|Kurabiye|sn_MK_hunter_bread.dds|37||
+35950|6648|4|Sokak|sn_MK_hunter_sokak.dds|23||
+37540|7032|4|Dehşet|sn_MK_hunter_horror.dds|45|sn_MK_hunter_horror_yan.dds|
+38554|7208|4|Cartoon|sn_MK_hunter_car.dds|121||
+39019|7316|6|Son Samuray|sn_MK_hunter_samu.dds|55||
+W|125|0|Pala|sil_MK_Machete|sil_MK_Machete_fps.mdl
+95|253|0|Varsayilan|sil_MK_machete.dds|43||
+13064|1283|5|2018|sn_MK_machete_ny18.dds|44||
+15294|1428|3|Altın|sil_MK_machete_gold.dds|55||
+15295|1429|2|Gümüş|sil_MK_machete_silver.dds|56||
+17191|1800|3|Mavi|sn_MK_machete_blu.dds|43||
+17192|1801|3|Yeşil|sn_MK_machete_gre.dds|43||
+17193|1802|3|Kırmızı|sn_MK_machete_red.dds|43||
+W|126|0|Kukri|sil_MK_Kukri|sil_MK_Kukri_fps.mdl
+96|254|0|Varsayilan|sil_MK_kukri.dds|43||
+13062|1281|5|2018|sn_MK_kukri_ny18.dds|44||
+15296|1430|3|Altın|sil_MK_kukri_gold.dds|55||
+15297|1431|2|Gümüş|sil_MK_kukri_silver.dds|56||
+17194|1803|3|Mavi|sn_MK_kukri_blu.dds|43||
+17195|1804|3|Yeşil|sn_MK_kukri_gre.dds|43||
+17196|1805|3|Kırmızı|sn_MK_kukri_red.dds|43||
+19289|2345|5|Sevgililer Günü 19|sn_MK_kukri_val.dds|45|val_yan.dds|val_kay.dds
+W|129|0|Huntsman|sil_MK_huntsman|sil_MK_huntsman_fps.mdl
+99|257|0|Varsayilan|sil_MK_hunts.dds|23||
+4994|649|3|Efsane Kırmızı|sn_MK_hm_kred.dds|23||
+4995|650|3|Efsane Yeşil|sn_MK_hm_kgre.dds|23||
+4996|651|3|Efsane Mavi|sn_MK_hm_kblu.dds|23||
+13060|1279|5|2018|sil_MK_hunts_ny18.dds|44||
+13597|1293|3|Sultan|sn_MK_hunts_royal.dds|44||
+13598|1294|3|Mekatronik|sn_MK_hunts_sci.dds|45|32_bw.dds|sn_MK_hunts_sci_kay.dds
+15298|1432|3|Altın|sil_MK_hunts_gold.dds|55||
+15299|1433|2|Gümüş|sil_MK_hunts_silver.dds|56||
+18664|2189|3|Köpek Balığı|sn_MK_hunts_shark.dds|60|causticAB.dds|
+18968|2227|3|Graffiti|sil_MK_hunts_graf.dds|23||
+19335|2368|3|Osmanlı|sn_MK_hunts_otto.dds|83|sn_MK_hunts_otto_yan.dds|sn_RS_otto_kay.dds
+19659|2469|3|Truva|sn_MK_hunt_troy.dds|45|sn_RA_troy_yan.dds|sn_RA_troy_kay.dds
+19939|2511|3|Trex|sn_MK_hunts_trex.dds|23||
+19965|2537|2|Samuray|sn_MK_hunt_Samry.dds|23||
+20256|2608|4|Terminatör|sn_MK_hunt_ter.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+20433|2662|3|Neon|sn_MK_hunt_neon.dds|45|sn_RS_neon_yan.dds|tk_kay.dds
+23251|3150|3|Kehribar|sn_MK_hunt_amber.dds|45|fb3_yan.dds|sn_RS_awp_gs_kay.dds
+23256|3155|3|Zula Coin|sn_MK_hunt_za.dds|45||sn_korsan_kay.dds
+23261|3160|3|Hayalet|sn_MK_hunt_ghost.dds|45|tk_yan.dds|sn_RA_trans_efekt.dds
+23266|3165|3|Şakacı|sn_MK_hunt_joker.dds|45||fb3_kay.dds
+23271|3170|3|Sihir|sn_MK_hunt_magic.dds|45|tk_yan.dds|sn_MK_magic_kay.dds
+33333|5915|4|Terminatör Mavi||87||
+35780|6402|6|Ark|sn_MK_hunts_iron.dds|119||
+35781|0|6|BK_Arc_HUNTSMAN|sut_BK_iron.dds|119||
+35784|6404|3|Lolipop|sn_MK_hunts_rnbw.dds|43||
+35789|6409|3|Kurabiye|sn_MK_hunts_bread.dds|37||
+35790|6410|3|Alpha|sn_MK_hunts_alpha.dds|45||sn_RA_rf_kay.dds
+35791|6411|3|Redfade|sn_MK_hunts_rf.dds|45||sn_RA_rf_kay.dds
+35792|6412|3|Red Skull|sn_MK_hunts_rdsk.dds|45|sn_RA_ter_yan.dds|sn_RA_rdsk_kay.dds
+35793|6413|3|Tekno|sn_MK_hunts_rc.dds|87|sn_RA_ter_yan.dds|
+35949|6647|4|Sokak|sn_MK_hunts_sokak.dds|23||
+36180|6706|4|Terminatör Turuncu||87||
+37541|7033|4|Dehşet|sn_MK_hunts_horror.dds|45|sn_MK_hunts_horror_yan.dds|
+38555|7209|4|Cartoon|sn_MK_hunts_car.dds|121||
+39018|7315|6|Son Samuray|sn_MK_hunts_samu.dds|55||
+43794|8496|3|Punk|sn_MK_hunts_punk.dds|56||
+43800|8502|3|Panda|sn_MK_hunts_panda.dds|43||
+W|137|0|Dikenli Sopa|sil_MK_Spiked_Bat|sil_MK_Spiked_Bat_fps.mdl
+17900|1979|0|--|sil_MK_spikbat.dds|23||
+17899|1978|3|Korku|sn_MK_bat_hl18.dds|45|sn_MK_bat_hl18_yan.dds|sn_RS_awp_hl18_kay.dds
+23319|3220|3|Dolunay|sn_MK_bat_hw19.dds|45|sn_RA_hw19_yan.dds|sn_RA_hw19_kay.dds
+W|176|0|Katana|sil_MK_Katana|sil_MK_Katana_fps.mdl
+30035|4727|0|Varsayilan|sil_MK_katana.dds|23||
+66703|13869|5|Hanedan|sn_MK_Katana_radiant.dds|23||
+W|178|0|Exo|sil_MK_exo|sil_MK_exo_fps.mdl
+37069|6941|0|Varsayilan|sil_MK_exo.dds|23||
+37510|7002|3|Kurabiye|sn_MK_exo_bread.dds|37||
+37511|7003|3|Boyut|sn_MK_exo_decima.dds|23||
+37512|7004|3|Mağma|sn_MK_exo_fireb.dds|23||
+37513|7005|6|Ark|sn_MK_exo_iron.dds|119||
+37514|7006|3|Red Skull|sn_MK_exo_rdsk.dds|45|sn_RA_ter_yan.dds|sn_RA_rdsk_kay.dds
+37515|7007|3|Redfade|sn_MK_exo_rf.dds|45||sn_RA_rf_kay.dds
+37516|7008|3|Lolipop|sn_MK_exo_rnbw.dds|43||
+38821|7245|4|Cartoon|sn_MK_exo_car.dds|121||
+39020|7317|6|Son Samuray|sn_MK_exo_samu.dds|55||
+39612|7418|3|Derin Gölge|sn_MK_exo_black.dds|45||sn_MK_black_kay.dds
+39613|7419|3|Toksik|sn_MK_exo_gwave.dds|45|sn_MK_gwave_yan.dds|sn_MK_gwave_kay.dds
+39614|7420|3|Altıgen|sn_MK_exo_hexa.dds|45|sn_MK_hexa_yankay.dds|sn_MK_hexa_yankay.dds
+39615|7421|3|Mor Veri|sn_MK_exo_prplred.dds|45||sn_MK_prplred_kay.dds
+39640|7449|4|Kristal|sn_MK_exo_crystal.dds|45|sn_RA_crystal_yan.dds|
+39826|7507|6|Altın Ustası|sn_MK_exo_goldfo.dds|23||
+40233|7623|4|Yeşil Kristal|sn_MK_exo_crystalg.dds|45|sn_RA_crystalg_yan.dds|
+40421|7652|6|Gümüş Ustası|sn_MK_exo_silfo.dds|23||
+41485|7753|3|Karbon|sn_MK_exo_carbon.dds|45||sn_MK_carbon_kay.dds
+41486|7754|3|Mercan|sn_MK_exo_coral.dds|45||sn_MK_coral_kay.dds
+41487|7755|3|Kurt|sn_MK_exo_wolf.dds|45||sn_MK_wolf_kay.dds
+41488|7756|3|Radyoaktif|sn_MK_exo_radio.dds|45||sn_MK_radio_kay.dds
+41791|7954|3|Ejderha|sn_MK_exo_drago.dds|45||sn_MK_drago_kay2.dds
+41792|7955|6|Reaktör|sn_MK_exo_reak.dds|45||sn_MK_reak_kay.dds
+41793|7956|3|Virüs|sn_MK_exo_virus.dds|45||sn_MK_virus_kay.dds
+41794|7957|3|Kış Kamuflajı|sn_MK_exo_wcamo.dds|43||
+41819|7982|6|Reaktör||45||
+41982|8010|4|Siber Güç|sn_MK_exo_cforce.dds|126||sn_RA_cforce_kay.dds
+42404|8137|6|Mor Reaktör|sn_MK_exo_reakp.dds|45||sn_MK_reak_kay.dds
+42423|8156|4|Beyaz Güç|sn_MK_exo_wforce.dds|128||sn_RA_cforce_kay.dds
+42847|8274|4|Oni|sn_MK_exo_oni.dds|45|sn_MK_exo_oni_yan.dds|
+42980|8302|6|İstila|sn_MK_exo_ist.dds|128||sn_RS_crystalg_kay.dds
+43128|8315|3|Pinkfade|sn_MK_exo_pfade.dds|43||
+43132|8319|3|Cleancut|sn_MK_exo_ccut.dds|43||
+43247|8383|6|Mavi İstila|sn_MK_exo_bist.dds|128||sn_RS_bist_kay.dds
+43568|8436|4|Hanya|sn_MK_exo_hanya.dds|45|sn_MK_exo_hanya_yan.dds|
+43783|8467|3|Cehennem|sn_MK_exo_infer.dds|43||
+43787|8471|3|Taktik|sn_MK_exo_tactic.dds|43||
+43791|8493|3|Punk|sn_MK_exo_punk.dds|56||
+43797|8499|3|Panda|sn_MK_exo_panda.dds|43||
+43866|8526|6|Koleksiyoncu|sn_MK_exo_col.dds|45|sn_MK_exo_col_yan.dds|
+44029|8553|4|Pow|sn_MK_exo_pow.dds|121||
+44530|8626|4|Pembe Pow|sn_MK_exo_powp.dds|121||
+44716|8688|6|Memories|sn_MK_exo_hat.dds|45|sn_RA_hat_yan.dds|
+44892|8735|3|Sinirli Kedi|sn_MK_exo_acat.dds|43||
+44935|8755|4|Zifiri|sn_MK_exo_blk.dds|43||
+45096|8790|6|Haberci|sn_MK_exo_rep.dds|129||
+45504|8877|4|Dore||130||
+45662|8916|6|Serap|sn_MK_exo_repb.dds|129||
+46099|9073|4|Lunar|sn_MK_exo_lun.dds|43||
+46256|9117|6|Onyx|sn_MK_exo_onyx.dds|43||
+46770|9168|4|Lunar Beyaz|sn_MK_exo_lunw.dds|43||
+46930|9196|6|Florit|sn_MK_exo_fluo.dds|43||
+47167|9266|4|Xray|sn_MK_exo_xray.dds|127||sn_MK_reak_kay.dds
+47198|9277|3|Mint|sn_MK_exo_mint.dds|43||
+47249|9322|4|Trickshot|sn_MK_exo_tric.dds|121||
+47443|9406|6|Prime|sn_MK_exo_prim.dds|94||ice_normalmap.dds
+47618|9436|4|Olay Yeri|sn_MK_exo_crime.dds|16||
+47622|9440|4|Şeker|sn_MK_exo_candy.dds|16||
+47647|9501|6|Predator|sn_MK_exo_pred.dds|94||ice_normalmap.dds
+47837|9529|4|Pink Trickshot|sn_MK_exo_tricb.dds|121||
+47981|9562|4|Downtown|sn_MK_exo_dtown.dds|16||
+47985|9566|4|Kar Fırtınası|sn_MK_exo_bcamo.dds|16||
+48506|9640|3|Kadife|sn_MK_exo_velvet.dds|16||
+48510|9644|3|Yıldırım|sn_MK_exo_light.dds|16||
+48595|9673|4|Medic|sn_MK_exo_medic.dds|43||
+48772|9703|6|Ivy|sn_MK_exo_ivy.dds|129||
+49031|9866|4|Mavi Medic|sn_MK_exo_medicb.dds|43||
+49208|9896|6|Beyaz Ivy|sn_MK_exo_ivyw.dds|129||
+49817|9980|3|Askeri|sn_MK_exo_milit.dds|16||
+49821|9984|3|Pusucu|sn_MK_exo_camper.dds|16||
+50904|10109|6|Muhafız|sn_MK_exo_guard.dds|130||
+51152|10185|6|Yeşil Muhafız|sn_MK_exo_guardg.dds|130||
+51342|10213|4|Porselen|sn_MK_exo_por.dds|43||
+52246|10241|3|Zehirli|sn_MK_exo_toxic.dds|16||
+52250|10245|3|Siyah Deri|sn_MK_exo_bleather.dds|16||
+53641|10404|6|Komedyen|sn_MK_exo_cmdy.dds|128||sn_RA_cmdy_kay.dds
+53830|10432|4|P. Porselen|sn_MK_exo_porp.dds|43||
+54471|10591|6|Neon Komedyen|sn_MK_exo_cmdyn.dds|128||sn_RA_cmdy_kay.dds
+55249|10705|6|Kaos|sn_MK_exo_chaos.dds|43||
+55694|10828|6|Mavi Kaos|sn_MK_exo_chaosb.dds|43||
+56835|10973|6|8Bit|sn_MK_exo_8bit.dds|45||sn_8bit_kay.dds
+57179|11139|6|8Bit Gri|sn_MK_exo_8bitGri.dds|45||sn_8bitGri_kay.dds
+57443|11256|6|8Bit Mavi|sn_MK_exo_8bitMvi.dds|45||sn_8bitMvi_kay.dds
+57635|11287|6|8Bit Siyah|sn_MK_exo_8bitSyh.dds|45||sn_8bitSyh_kay.dds
+57822|11313|5|Teşkilat|sn_MK_exo_tesk.dds|43||
+57849|11328|5|Mor Ateş|sn_MK_exo_pfire.dds|43||
+58037|11456|6|Şanslı Balık|sn_MK_exo_lucky.dds|134|water_reflect.dds|
+58391|11603|6|Şanslı Balık M.|sn_MK_exo_deep.dds|134|water_reflect.dds|
+58606|11650|6|Şanslı Balık K.|sn_MK_exo_piranha.dds|134|water_reflect.dds|
+58847|11694|6|Şanslı Balık S.|sn_MK_exo_trap.dds|134|water_reflect.dds|
+59310|11810|3|Pinky|sn_MK_exo_pink.dds|43||
+60743|12017|3|Pinky Mavi|sn_MK_exo_blue.dds|43||
+60933|12051|3|Pinky Sarı|sn_MK_exo_yellow.dds|43||
+W|192|0|Cop|sil_MK_jop|sil_MK_jop_fps.mdl
+48501|9635|0|Varsayilan|sil_MK_jop.dds|43||
+48502|9636|3|Kamuflaj|sn_MK_jop_camo.dds|43||
+48503|9637|3|Karbon|sn_MK_jop_carbon.dds|43||
+48504|9638|3|Redfade|sn_MK_jop_rf.dds|43||
+48505|9639|3|Ahşap|sn_MK_jop_ahsap.dds|43||
+W|193|0|Kurt|sil_MK_kurt|sil_MK_kurt_fps.mdl
+49867|9997|0|--|sil_MK_kurt.dds|43||
+49864|9993|3|Kamuflaj|sn_MK_kurt_camo.dds|43||
+49865|9994|3|Karbon|sn_MK_kurt_carbon.dds|43||
+49866|9995|3|Redfade|sn_MK_kurt_rf.dds|43||
+W|197|0|Vahşi|sil_MK_wild|sil_MK_wild_fps.mdl
+54420|10512|0|Varsayilan|sil_MK_wild.dds|43||
+54421|10513|3|Altın|sn_MK_wild_gold.dds|43||
+54422|10514|3|Mermer|sn_MK_wild_marble.dds|43||
+54423|10515|3|Askeri|sn_MK_wild_military.dds|43||
+54424|10516|3|Kırmızı|sn_MK_wild_red.dds|43||
+54425|10517|3|Ahşap|sn_MK_wild_wood.dds|43||
+66984|13938|3|Yeşil Kafatası|sn_MK_wild_zeta.dds|43||
+66985|13939|3|Mor Kafatası|sn_MK_wild_zetap.dds|43||
+66986|13940|5|Hanedan|sn_MK_wild_radiant.dds|43||
+67751|14293|5|Alsancak|sn_MK_Wild_alsnck.dds|43||
+67756|14298|5|ZSL Sezon 7|sn_MK_Wild_zsl7.dds|45||sn_MK_radio_kay.dds
+68282|14345|6|Black Widow|sn_MK_wild_bwidow.dds|45|sn_MK_wild_bwidow_yan.dds|
+68438|14460|6|Yeşil B. Widow|sn_MK_wild_bwg.dds|45|sn_MK_wild_bwg_yan.dds|
+68578|14483|6|Turkuaz B. Widow|sn_MK_wild_bwt.dds|45|sn_MK_wild_bwt_yan.dds|
+68718|14506|6|Turuncu B. Widow|sn_MK_wild_bwo.dds|45|sn_MK_wild_bwo_yan.dds|
+69520|14636|6|Bozkurt|sn_MK_wild_bkurt.dds|128|sn_RA_bkurt_yan.dds|
+69851|14768|6|Alev Bozkurt|sn_MK_wild_bkurta.dds|87|sn_RA_bkurta_yan.dds|
+69971|14790|6|Kızıl Bozkurt|sn_MK_wild_bkurtk.dds|87|sn_RA_bkurtk_yan.dds|
+70091|14812|6|Safir Bozkurt|sn_MK_wild_bkurts.dds|87|sn_RA_bkurts_yan.dds|
+70567|14936|6|N. Glitch|sn_MK_wild_nglitch.dds|43||
+70726|15035|6|Siyah N. Glitch|sn_MK_wild_ngltblc.dds|43||
+70849|15057|6|Sarı N. Glitch|sn_MK_wild_ngltyw.dds|43||
+70972|15079|6|Yeşil N. Glitch|sn_MK_wild_ngltgr.dds|43||
+71191|15158|5|Karlı Gece|sn_MK_wild_snown.dds|43||
+W|203|0|Yelpaze|sil_MK_yelpaze|sil_MK_yelpaze_fps.mdl
+58337|11553|0|Varsayilan|sil_MK_yelpaze.dds|43||
+58368|11575|6|8Bit|sn_MK_breeze_8bit.dds|45||sn_8bit_kay.dds
+58369|11576|6|Kaos|sn_MK_breeze_chaos.dds|43||
+58370|11577|5|Mor Ateş|sn_MK_breeze_pfire.dds|43||
+58371|11578|5|Teşkilat|sn_MK_breeze_tesk.dds|43||
+58372|11579|4|Zifiri|sn_MK_breeze_blk.dds|43||
+59190|11769|6|Şanslı Balık|sn_MK_breeze_lucky.dds|134|water_reflect.dds|
+59191|11770|6|Şanslı Balık M.|sn_MK_breeze_deep.dds|134|water_reflect.dds|
+59192|11771|6|Şanslı Balık K.|sn_MK_breeze_piranha.dds|134|water_reflect.dds|
+59193|11772|6|Şanslı Balık S.|sn_MK_breeze_trap.dds|134|water_reflect.dds|
+59320|11820|3|Pinky|sn_MK_breeze_pink.dds|43||
+60753|12027|3|Pinky Mavi|sn_MK_breeze_blue.dds|43||
+60943|12061|3|Pinky Sarı|sn_MK_breeze_yellow.dds|43||
+61134|12257|4|Medic|sn_MK_breeze_medic.dds|43||
+61137|12260|4|Mavi Medic|sn_MK_breeze_medicb.dds|43||
+61140|12263|6|Komedyen|sn_MK_breeze_cmdy.dds|128||sn_RA_cmdy_kay.dds
+61147|12266|6|Neon Komedyen|sn_MK_breeze_cmdyn.dds|128||sn_RA_cmdy_kay.dds
+W|213|0|Wraith|sil_MK_wraith|sil_MK_wraith_fps.mdl
+67012|13963|0|Varsayilan|sil_MK_wraith.dds|43||
+67753|14295|5|Stadyum|sn_MK_Skel_stadium.dds|43||
+68283|14346|6|Black Widow|sn_MK_wraith_bwidow.dds|45|sn_MK_wraith_bwdw_yn.dds|
+68439|14461|6|Yeşil B. Widow|sn_MK_wraith_bwg.dds|45|sn_MK_wraith_bwg_yan.dds|
+68579|14484|6|Turkuaz B. Widow|sn_MK_wraith_bwt.dds|45|sn_MK_wraith_bwt_yan.dds|
+68719|14507|6|Turuncu B. Widow|sn_MK_wraith_bwo.dds|45|sn_MK_wraith_bwo_yan.dds|
+69522|14638|6|Bozkurt|sn_MK_skel_bkurt.dds|128|sn_RA_bkurt_yan.dds|
+69853|14770|6|Alev Bozkurt|sn_MK_skel_bkurta.dds|87|sn_RA_bkurta_yan.dds|
+69973|14792|6|Kızıl Bozkurt|sn_MK_skel_bkurtk.dds|87|sn_RA_bkurtk_yan.dds|
+70093|14814|6|Safir Bozkurt|sn_MK_skel_bkurts.dds|87|sn_RA_bkurts_yan.dds|
+71192|15159|5|Karlı Gece|sn_MK_wraith_snown.dds|43||
+W|215|0|Reaper Pro|sil_MK_ancient|sil_MK_ancient_fps.mdl
+70580|14941|0|Varsayılan|sil_MK_ancient.dds|45||sil_MK_ancient_kay.dds
+70611|15086|5|Demir Kalp|sn_MK_anci_ironht.dds|45|sn_MK_anci_ironht_yan.dds|
+71098|15109|5|Demir Ayazı|sn_MK_anci_ironf.dds|45|sn_MK_anci_ironf_yan.dds|
+W|10|0|MB-7|sil_MK_seal|sil_MK_seal_fps.mdl
+9|10|0|Varsayılan|sil_MK_seal.dds|23||
+W|58|0|Osmanlı Tokatı|sil_MK_tokat|sil_MK_tokat_fps.mdl
+11090|1031|0|Varsayılan|sil_MK_tokat.dds|23||
+W|86|0|Kasap|sil_MK_Kasap|sil_MK_Kasap_fps.mdl
+71|131|0|Varsayılan|sil_MK_Kasap.dds|23||
+W|96|0|Beyzbol Sopası|sil_MK_baseball|sil_MK_baseball_fps.mdl
+81|171|0|Varsayılan|sil_MK_baseball.dds|43||
+W|97|0|Boru Anahtarı|sil_MK_pipewrench|sil_MK_pipewrench_fps.mdl
+82|172|0|Varsayılan|sil_MK_pipewrench.dds|43||
+W|98|0|Satır|sil_MK_cleaver|sil_MK_cleaver_fps.mdl
+83|173|0|Varsayılan|sil_MK_cleaver.dds|43||
+W|107|0|Sürmene|sil_MK_surmene|sil_MK_surmene_fps.mdl
+88|199|0|Varsayılan|sil_MK_surmene.dds|43||
+W|108|0|Haydar|sil_MK_Haydar|sil_MK_Haydar_fps.mdl
+89|200|0|Varsayılan|sil_MK_Haydar.dds|43||
+W|133|0|Transformers|sil_MK_Trans|sil_MK_Trans_fps.mdl
+15863|1578|0|Varsayılan|sil_MK_Trans.dds|59||
+W|135|0|Boks Eldiveni|sil_MK_BoxGlove|sil_MK_BoxGlove_fps.mdl
+16918|1735|0|Varsayilan|sil_MK_boxglove.dds|23||
+16919|1736|2|SK_Orange_BoxingGlove|sn_MK_box_kangoo.dds|23||
+W|152|0|Tokmak|sil_MK_Tokmak|sil_MK_Tokmak_fps.mdl
+20450|2678|0|Varsayılan|sil_MK_Tokmak.dds|23||
+W|173|0|Türk Bayrağı|sil_MK_Bayrak|sil_MK_Bayrak_fps.mdl
+28167|4385|0|Varsayılan|sil_MK_Bayrak.dds|23||
+
+# === Rifles ===
+W|1|2|M4A1|sil_RA_m4|sil_RA_m4_fps.mdl
+1|1|0|Varsayilan|sil_RA_m4.dds|23||
+2911|563|0|Kamuflaj||23||
+2912|564|0|Konsept 4||23||
+2913|565|0|Konsept 11||23||
+2914|566|0|Konsept 10||23||
+2915|567|0|Konsept 115||23||
+2916|568|0|Konsept 17||23||
+2917|569|0|Konsept 18||23||
+2918|570|0|Çamur||23||
+2919|571|0|Yeşil Ok||23||
+2920|572|0|Mavi Ok||23||
+2921|573|0|Kırmızı Ok||23||
+2922|574|0|Çalı 4||23||
+2923|575|0|Mor Yeşil||23||
+2924|576|0|Kırmızı Mavi||23||
+13071|1287|5|2018||44||
+13778|1309|3|Raptor|sn_RA_M4_raptor.dds|46|sn_RA_M4_raptor_yan.dds|sn_raptor_efekt.dds
+15230|1364|3|Altın|sil_RA_m4_gold.dds|55||
+15231|1365|2|Gümüş||56||
+15309|1446|0|Sevgililer Günü||23||
+16399|1641|5|World Cup 2018||23||
+16407|1649|3|Galatasaray|sn_RA_m4_gs1.dds|23||
+16900|1717|3|Galatasaray|sn_RA_m4_gs.dds|45||sn_RS_awp_gs_kay.dds
+16921|1738|3|Sultan|sn_RA_m4_royal.dds|44||
+16934|1739|3|Mekatronik|sn_RA_m4_sci.dds|45|32_bw.dds|sn_ps_90_sci_kay.dds
+16946|1740|3|Kabus|sn_RA_m4_nightm.dds|45|sn_RA_m4_nightm_yan.dds|
+16957|1741|3|Kabus|sn_RA_m4_kabus.dds|45|sn_RA_m4_kabus_yan.dds|
+16958|1742|4|Transform|sn_RA_m4_trans.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+16970|1746|3|Fenerbahçe|sn_RA_m4_fb.dds|23||
+17197|1818|3|Fenerbahçe|sn_RA_m4_fb2.dds|45||sn_fb2_efekt.dds
+17209|1832|3|Ejder|sn_RA_m4_ejder.dds|45|sn_RA_m4_ejder_sus.dds|sil_RA_ARX160R3_S1_lav.dds
+17223|1852|3|Yıldırım|sn_RA_m4_yld.dds|45|sn_RA_m4_yld_yan.dds|sil_RS_CHEYTAC_S1_blt.dds
+17238|1882|3|Horoz|sn_RA_m4_rooster.dds|45||sn_rs_200_rooster_kay.dds
+17254|1930|5|Z.S.L S1||45||
+17259|1937|5|Z.I.C 18||45||
+17884|1963|3|Korku|sn_RA_m4_hl18.dds|45|sn_RA_m4_hl18_yan.dds|sn_RS_awp_hl18_kay.dds
+18142|2009|3|Korsan|sn_RA_m4a1_korsan.dds|45||sn_korsan_kay.dds
+18487|2095|5|ZSL Sezon 2||45||
+18492|2102|0|Nar||23||
+18500|2110|0|Karpuz||23||
+18581|2125|3|Zehir|sn_RA_m4_zehir.dds|45||sn_ra_47_zehir_lav.dds
+18600|2147|0|Red Limited||23||
+18614|2162|5|2019||23||
+18668|2193|3|Köpek Balığı|sn_RA_m4_shark.dds|60|causticAB.dds|
+18972|2231|3|Graffiti|sn_RA_m4_graf.dds|23||
+19230|2253|3|Beşiktaş|sn_RA_m4_bjkn.dds|23||
+19242|2265|3|Beşiktaş|sn_RA_m4_bjke.dds|63|sn_RS_awp_bjke_kay.dds|
+19254|2277|3|1907 Fenerbahçe|sn_RA_m4_fb3.dds|45|fb3_yan.dds|fb3_kay.dds
+19266|2289|3|Galatasaray|sn_RA_m4_gs3.dds|71|gs3_yan.dds|gs3_kay.dds
+19278|2327|5|ZTK 2019||45||
+19283|2339|5|Sevgililer Günü 19||45||
+19339|2372|3|Osmanlı|sn_RA_m4_otto.dds|83|sn_RA_m4_otto_yan.dds|sn_RS_otto_kay.dds
+19663|2473|3|Truva|sn_RA_m4_troy.dds|45|sn_RA_troy_yan.dds|sn_RA_troy_kay.dds
+19943|2515|3|Trex|sn_RA_m4_trex.dds|23||
+19969|2541|0|Samuray||23||
+20004|2587|4|Terminatör|sn_RA_m4_ter.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+20421|2650|3|Neon|sn_RA_m4_neon.dds|45|sn_RS_neon_yan.dds|tk_kay.dds
+20591|2699|3|Cehennem|sn_RA_m4_hell.dds|61|sn_RA_m4_hell_s.dds|sn_RA_m4_hell_s.dds
+22117|2920|3|Oyuncak|sn_RA_m4_toy.dds|89|sn_RA_toy_yan.dds|sn_RA_toy_kay.dds
+22602|3012|3|Çukur|sn_RA_m4_cukur.dds|45|sn_RA_cukur_yan.dds|gs3_kay.dds
+22658|3104|3|Çukur|sn_RA_m4_ckr2.dds|23||
+23034|3061|3|Atlantis|sn_RA_m4_aqua.dds|60||
+23317|3218|3|Dolunay|sn_RA_m4_hw19.dds|45|sn_RA_hw19_yan.dds|sn_RA_hw19_kay.dds
+24391|3341|5|Yeni Yıl 20|sn_RA_m4_ny20.dds|95||sn_RA_ny_efkt.dds
+25123|3633|3|SK_Achaemen_M4A1||71||
+27898|4229|4|Galaktik|sn_RA_m4_frozen.dds|94||ice_normalmap.dds
+28110|4283|3|Zula Coin|sn_RA_m4_za.dds|45||sn_korsan_kay.dds
+28112|4285|3|Hayalet|sn_RA_m4_ghost.dds|45|tk_yan.dds|sn_RA_trans_efekt.dds
+28131|4322|3|Türkiye|sn_RA_m4_turk.dds|45|sn_RA_hw19_yan.dds|sn_RA_hw19_kay.dds
+29658|4620|6|Racer|sn_RA_m4_ferro.dds|112|sn_RA_ter_efekt.dds|sn_RA_ferro_kay.dds
+30046|4741|5|Katana||45||
+30074|4771|3|Zümrüt|sn_RA_m4_zumrut.dds|55||
+30075|4772|3|Safir|sn_RA_m4_safir.dds|55||
+30076|4773|3|Yakut|sn_RA_m4_yakut.dds|55||
+30350|4849|6|Çanakkale|sn_RA_m4_trelit.dds|113|dalgalanmaAB.dds|
+30552|4927|6|On Bir Ay|sn_RA_m4_rmz.dds|45|sn_RA_rmz_yan.dds|sn_RA_rmz_kay.dds
+31172|5125|4|Futbol|sn_RA_m4_euro.dds|16||
+31354|5150|3|Redfade|sn_RA_m4_rf.dds|45||sn_RA_rf_kay.dds
+31374|5170|3|Alpha|sn_RA_m4_alpha.dds|45||sn_RA_rf_kay.dds
+31391|5187|6|Racer Sarı||112||
+32420|5367|3|Sihir|sn_RA_m4_magic.dds|45|tk_yan.dds|sn_RA_frozen_kay.dds
+32439|5386|3|Lolipop|sn_RA_m4_rnbw.dds|43||
+32460|5422|3|Red Skull|sn_RA_m4_rdsk.dds|45|sn_RA_ter_yan.dds|sn_RA_rdsk_kay.dds
+32481|5443|3|Tekno|sn_RA_m4_rc.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+32517|5464|5|On Bir Ay Kırmızı||45||
+32708|5502|3|Şakacı|sn_RA_m4_joker.dds|45||fb3_kay.dds
+32779|5580|6|Siha|sn_RA_m4a1_siha.dds|37||
+33002|5760|6|Gotik|sn_RA_m4a1_gotik.dds|33||
+33261|5833|3|Boyut|sn_RA_m4_decima.dds|23||
+33284|5856|3|Karnaval|sn_RA_m4_dream.dds|23||
+33312|5894|4|Terminatör Mavi||87||
+33642|5941|3|Festival|sn_RA_m4_art.dds|23||
+33663|5962|3|Mağma|sn_RA_m4_fireb.dds|23||
+33686|5985|3|Kurabiye|sn_RA_m4_bread.dds|37||
+33743|6143|6|Ark|sn_RA_m4_iron.dds|119||
+35940|6638|4|Sokak|sn_RA_m4_sokak.dds|23||
+36159|6685|4|Terminatör Turuncu||87||
+36504|6757|6|Siha Siyah||37||
+36697|6784|6|Siha Turkuaz||37||
+36890|6811|5|Siha Sarı||37||
+37531|7023|4|Dehşet|sn_RA_m4a1_horror.dds|45|sn_RA_m4a1_horror_yan.dds|
+38264|7146|5|Transform Mavi|sn_RA_m4_trans_B.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+38384|7156|4|Transform Turuncu||59||
+38570|7224|4|Cartoon|sn_RA_m4a1_car.dds|121||
+39009|7306|6|Son Samuray|sn_RA_m4a1_samu.dds|55||
+W|15|2|M468|sil_RA_M468|sil_RA_M468_fps.mdl
+12|15|0|Varsayilan|sil_RA_m468.dds|23||
+152|282|3|Kral Kobra||45||
+2442|476|0|Kamuflaj||23||
+2443|477|0|Çamur||23||
+2444|478|0|Konsept 4||23||
+2445|479|0|Konsept 11||23||
+2446|480|0|Konsept 10||23||
+2447|481|0|Konsept 18||23||
+2448|482|0|Konsept 17||23||
+2449|483|0|Dijital Sarı||23||
+2450|484|0|Dijital Mor||23||
+2451|485|0|Yeşil Ok||23||
+2856|518|0|Kırmızı Ok||23||
+2857|519|0|Mavi Ok||23||
+2858|520|0|Duman||23||
+10907|1003|3|Sultan|sn_ra_m468_royal.dds|44||
+11095|1038|5|Espor 2017||23||
+11297|1046|3|Kabus|sn_ra_m468_nightm.dds|45|sn_ra_m468_nightm_yan.dds|
+11480|1073|3|Mekatronik|sn_ra_m468_sci.dds|45|32_bw.dds|sn_ps_90_sci_kay.dds
+12480|1046|3|Kabus|sn_ra_m468_kabus.dds|45|sn_ra_m468_kabus_yan.dds|
+12547|1241|4|Dehşet|sn_ra_m468_hallow.dds|45|sn_ra_m468_hallow_yan.dds|
+12550|1247|5|Şanlı Türkiye||23||
+12725|1241|5|Halloween 2017||45||
+13781|1312|3|Raptor|sn_RA_M468_raptor.dds|46|sn_RA_M468_raptor_yan.dds|sn_raptor_efekt.dds
+15236|1370|3|Altın|sil_RA_m468_gold.dds|55||
+15237|1371|2|Gümüş||56||
+15514|1499|4|Transform|sn_RA_M468_trans.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+15788|1529|5|ZWC 2018||23||
+15795|1554|5|ZWC 18 Şampiyonu||23||
+15851|1566|0|Kaplan||23||
+16409|1651|3|Galatasaray|sn_RA_m468_gs1.dds|23||
+16902|1719|3|Galatasaray|sn_RA_m468_gs.dds|45||sn_RS_awp_gs_kay.dds
+16972|1748|3|Fenerbahçe|sn_RA_m468_fb.dds|23||
+17199|1820|3|Fenerbahçe|sn_RA_m468_fb2.dds|45||sn_fb2_efekt.dds
+17211|1834|3|Ejder|sn_RA_m468_ejder.dds|45|sn_RA_m468_ejder_sus.dds|sil_RA_ARX160R3_S1_lav.dds
+17225|1854|3|Yıldırım|sn_RA_m468_yld.dds|45|sn_RA_m468_yld_yan.dds|sil_RS_CHEYTAC_S1_blt.dds
+17240|1884|3|Horoz|sn_RA_m468_rooster.dds|45||sn_rs_200_rooster_kay.dds
+17256|1932|5|Z.S.L S1||45||
+17261|1939|5|Z.I.C 18||45||
+17886|1965|3|Korku|sn_RA_m468_hl18.dds|45|sn_RA_m468_hl18_yan.dds|sn_RS_awp_hl18_kay.dds
+18143|2010|3|Korsan|sn_RA_m468_korsan.dds|45||sn_korsan_kay.dds
+18193|2042|5|ZEPL 18||23||
+18402|2065|3|Cehennem|sil_RA_m468_hell.dds|61|sil_RA_m468_hell_s.dds|sil_RA_m468_hell_s.dds
+18489|2097|5|ZSL Sezon 2||45||
+18494|2104|0|Nar||23||
+18502|2112|0|Karpuz||23||
+18582|2126|3|Zehir|sn_RA_m468_zehir.dds|45||sn_ra_47_zehir_lav.dds
+18601|2148|0|Red Limited||23||
+18615|2163|5|2019||23||
+18667|2192|3|Köpek Balığı|sil_RA_m468_shark.dds|60|causticAB.dds|
+18971|2230|3|Graffiti|sil_RA_m468_graf.dds|23||
+19232|2255|3|Beşiktaş|sn_RA_m468_bjkn.dds|23||
+19244|2267|3|Beşiktaş|sn_RA_m468_bjke.dds|63|sn_RS_awp_bjke_kay.dds|
+19256|2279|3|1907 Fenerbahçe|sn_RA_m468_fb3.dds|45|fb3_yan.dds|fb3_kay.dds
+19268|2291|3|Galatasaray|sil_RA_m468_gs3.dds|71|gs3_yan.dds|gs3_kay.dds
+19280|2329|5|ZTK 2019||45||
+19285|2341|5|Sevgililer Günü 19||45||
+19338|2371|3|Osmanlı|sn_RA_m468_otto.dds|83|sn_RA_m468_otto_yan.dds|sn_RS_otto_kay.dds
+19662|2472|3|Truva|sn_RA_m468_troy.dds|45|sn_RA_troy_yan.dds|sn_RA_troy_kay.dds
+19942|2514|3|Trex|sn_RA_m468_trex.dds|23||
+19968|2540|0|Samuray||23||
+19980|2585|4|Terminatör|sn_RA_m468_ter.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+20422|2651|3|Neon|sn_RA_m468_neon.dds|45|sn_RS_neon_yan.dds|tk_kay.dds
+21052|2785|5|ZEPL2||45||
+22120|2923|3|Oyuncak|sn_RA_m468_toy.dds|89|sn_RA_toy_yan.dds|sn_RA_toy_kay.dds
+22605|3015|3|Çukur|sn_RA_m468_cukur.dds|45|sn_RA_cukur_yan.dds|gs3_kay.dds
+22659|3105|3|Çukur|sn_RA_m468_ckr2.dds|23||
+23037|3064|3|Atlantis|sn_RA_m468_aqua.dds|60||
+23288|3189|3|Dolunay|sn_RA_m468_hw19.dds|45|sn_RA_hw19_yan.dds|sn_RA_hw19_kay.dds
+24362|3312|5|Yeni Yıl 20|sn_RA_m468_ny20.dds|95||sn_RA_ny_efkt.dds
+25122|3632|3|SK_Achaemen_M468||71||
+27897|4228|4|Galaktik|sn_RA_m468_frozen.dds|94||ice_normalmap.dds
+28114|4287|3|Hayalet|sn_RA_m468_ghost.dds|45|tk_yan.dds|sn_RA_trans_efekt.dds
+28132|4323|3|Türkiye|sn_RA_m468_turk.dds|45|sn_RA_hw19_yan.dds|sn_RA_hw19_kay.dds
+28869|4535|4|Transform Kırmızı|sn_RS_m468_trans_R.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+28958|4541|4|Transform Yeşil|sn_RS_m468_trans_G.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+29657|4619|6|Racer|sn_RA_m468_ferro.dds|112|sn_RA_ter_efekt.dds|sn_RA_ferro_kay.dds
+30038|4733|5|Katana||45||
+30059|4756|3|Zümrüt|sn_RA_m468_zumrut.dds|55||
+30060|4757|3|Safir|sn_RA_m468_safir.dds|55||
+30061|4758|3|Yakut|sn_RA_m468_yakut.dds|55||
+30372|4851|6|Çanakkale|sn_RA_m468_trelit.dds|113|dalgalanmaAB.dds|
+30522|4903|3|Zula Coin|sn_RA_m468_za.dds|45||sn_korsan_kay.dds
+30585|4930|6|On Bir Ay|sn_RA_m468_rmz.dds|45|sn_RA_rmz_yan.dds|sn_RA_rmz_kay.dds
+31162|5115|4|Futbol|sn_RA_m468_euro.dds|16||
+31345|5141|3|Redfade|sn_RA_m468_rf.dds|45||sn_RA_rf_kay.dds
+31365|5161|3|Alpha|sn_RA_m468_alpha.dds|45||sn_RA_rf_kay.dds
+31390|5186|5|Racer Sarı||112||
+32421|5368|3|Sihir|sn_RA_m468_magic.dds|45|tk_yan.dds|sn_RA_frozen_kay.dds
+32440|5387|3|Lolipop|sn_RA_m468_rnbw.dds|43||
+32461|5423|3|Red Skull|sn_RA_m468_rdsk.dds|45|sn_RA_ter_yan.dds|sn_RA_rdsk_kay.dds
+32482|5444|3|Tekno|sn_RA_m468_rc.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+32550|5467|5|On Bir Ay Kırmızı||45||
+32736|5530|3|Şakacı|sn_RA_m468_joker.dds|45||fb3_kay.dds
+32769|5570|6|Siha|sn_RA_m468_siha.dds|37||
+32992|5750|6|Gotik|sn_RA_m468_gotik.dds|33||
+33262|5834|3|Boyut|sn_RA_m468_decima.dds|23||
+33285|5857|3|Karnaval|sn_RA_m468_dream.dds|23||
+33310|5892|4|Terminatör Mavi||87||
+33643|5942|3|Festival|sn_RA_m468_art.dds|23||
+33664|5963|3|Mağma|sn_RA_m468_fireb.dds|23||
+33687|5986|3|Kurabiye|sn_RA_m468_bread.dds|37||
+33733|6133|6|Ark|sn_RA_m468_iron.dds|119||
+35930|6628|4|Sokak|sn_RA_m468_sokak.dds|23||
+36157|6683|4|Terminatör Turuncu||87||
+36494|6747|6|Siha Siyah||37||
+36687|6774|6|Siha Turkuaz||37||
+36880|6801|5|Siha Sarı||37||
+37530|7022|4|Dehşet|sn_RA_m468_horror.dds|45|sn_RA_m468_horror_yan.dds|
+38057|7113|5|Transform Mavi|sn_RA_m468_trans_B.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+38197|7137|4|Transform Turuncu||59||
+38568|7222|4|Cartoon|sn_RA_m468_car.dds|121||
+38999|7296|6|Son Samuray|sn_RA_m468_samu.dds|55||
+39406|7359|4|Kar|sn_RA_M468_snow.dds|23||
+39628|7437|4|Kristal|sn_RA_M468_crystal.dds|45|sn_RA_crystal_yan.dds|
+39814|7495|6|Altın Ustası|sn_RA_M468_goldfo.dds|23||
+40221|7611|4|Yeşil Kristal|sn_RA_M468_crystalg.dds|45|sn_RA_crystalg_yan.dds|
+40409|7640|6|Gümüş Ustası|sn_RA_M468_silfo.dds|23||
+41807|7970|6|Reaktör|sn_RA_M468_reak.dds|45||sn_RA_reak_kay.dds
+41970|7998|4|Siber Güç|sn_RA_M468_cforce.dds|126||sn_RA_cforce_kay.dds
+42259|8117|6|Mor Reaktör|sn_RA_M468_reakp.dds|45||sn_RA_reak_kay.dds
+42411|8144|4|Beyaz Güç|sn_RA_M468_wforce.dds|128||sn_RA_cforce_kay.dds
+42835|8262|4|Oni|sn_RA_M468_oni.dds|45|sn_RA_M468_oni_yan.dds|
+42968|8290|6|İstila|sn_RA_M468_ist.dds|129||
+43235|8371|6|Mavi İstila|sn_RA_M468_bist.dds|129||
+43556|8424|4|Hanya|sn_RA_M468_hanya.dds|45|sn_RA_M468_hanya_yan.dds|
+43854|8514|6|Koleksiyoncu|sn_RA_M468_col.dds|45|sn_RA_M468_col_yan.dds|
+44017|8541|4|Pow|sn_RA_M468_pow.dds|121||
+44518|8614|4|Pembe Pow|sn_RA_M468_powp.dds|121||
+44704|8676|6|Memories|sn_RA_M468_hat.dds|45|sn_RA_hat_yan.dds|
+44923|8743|4|Zifiri|sn_RA_M468_blk.dds|43||
+45084|8778|6|Haberci|sn_RA_M468_rep.dds|129||
+45492|8865|4|Dore||130||
+45650|8904|6|Serap|sn_RA_M468_repb.dds|129||
+46087|9061|4|Lunar|sn_RA_M468_lun.dds|43||
+46244|9105|6|Onyx|sn_RA_M468_onyx.dds|23||
+46758|9156|4|Lunar Beyaz|sn_RA_M468_lunw.dds|43||
+46918|9184|6|Florit||23||
+47237|9310|4|Trickshot|sn_RA_M468_tric.dds|121||
+47431|9394|6|Prime|sn_RA_M468_prim.dds|94||ice_normalmap.dds
+47635|9489|6|Predator|sn_RA_M468_pred.dds|94||ice_normalmap.dds
+47825|9517|4|Pink Trickshot|sn_RA_M468_tricb.dds|121||
+48583|9661|4|Medic|sn_RA_M468_medic.dds|43||
+48760|9691|6|Ivy|sn_RA_M468_ivy.dds|129||
+49019|9854|4|Mavi Medic|sn_RA_M468_medicb.dds|43||
+49196|9884|6|Beyaz Ivy|sn_RA_M468_ivyw.dds|129||
+50892|10097|6|Muhafız|sn_RA_M468_guard.dds|130||
+51140|10173|6|Yeşil Muhafız|sn_RA_M468_guardg.dds|130||
+51330|10201|4|Porselen|sn_RA_M468_por.dds|43||
+53628|10391|6|Komedyen|sn_RA_M468_cmdy.dds|128||sn_RA_cmdy_kay.dds
+53818|10420|4|P. Porselen|sn_RA_M468_porp.dds|43||
+54458|10578|6|Neon Komedyen|sn_RA_M468_cmdyn.dds|128||sn_RA_cmdy_kay.dds
+55233|10689|6|Kaos|sn_RA_M468_chaos.dds|43||
+55678|10812|6|Mavi Kaos|sn_RA_M468_chaosb.dds|43||
+56819|10957|6|8Bit|sn_RA_M468_8bit.dds|45||sn_8bit_kay.dds
+57163|11123|6|8Bit Gri|sn_RA_M468_8bitGri.dds|45||sn_8bitGri_kay.dds
+57427|11240|6|8Bit Mavi|sn_RA_M468_8bitMvi.dds|45||sn_8bitMvi_kay.dds
+57619|11271|6|8Bit Siyah|sn_RA_M468_8bitSyh.dds|45||sn_8bitSyh_kay.dds
+57810|11301|5|Teşkilat|sn_RA_M468_tesk.dds|43||
+57838|11317|5|Mor Ateş|sn_RA_M468_pfire.dds|43||
+58021|11440|6|Şanslı Balık|sn_RA_M468_lucky.dds|134|water_reflect.dds|
+58375|11587|6|Şanslı Balık M.|sn_RA_M468_deep.dds|134|water_reflect.dds|
+58590|11634|6|Şanslı Balık K.|sn_RA_M468_piranha.dds|134|water_reflect.dds|
+58831|11678|6|Şanslı Balık S.|sn_RA_M468_trap.dds|134|water_reflect.dds|
+59195|11781|6|Lanet|sn_RA_M468_curse.dds|23||
+59299|11799|3|Pinky|sn_RA_M468_pink.dds|43||
+60283|11927|6|Lanet Siyah|sn_RA_M468_curseb.dds|23||
+60385|11944|6|Lanet Gri|sn_RA_M468_curseg.dds|23||
+60487|11961|6|Lanet Mavi|sn_RA_M468_cursedb.dds|23||
+60589|11978|6|Lanet Kırmızı|sn_RA_M468_curser.dds|23||
+60732|12006|3|Pinky Mavi|sn_RA_M468_blue.dds|43||
+60922|12040|3|Pinky Sarı|sn_RA_M468_yelow.dds|43||
+62642|12479|4|Çıkartma|sn_RA_M468_stick.dds|137||
+63096|12608|4|Mono Çıkartma|sn_RA_M468_stickb.dds|137||
+63850|13028|4|Hologram||137||
+64621|13232|4|Pembe Hologram||138||
+66377|13736|4|Vahşi Zümrüt|sn_RA_M468_efury.dds|43||
+66600|13849|4|Vahşi Yakut|sn_RA_M468_rfury.dds|43||
+67142|13987|4|Altın Kupa|sn_RA_m468_gcup.dds|43||
+67650|14272|4|Siyah Altın Kupa|sn_RA_m468_gcupb.dds|43||
+70331|14899|4|N. City|sil_RA_m468_ncity.dds|43||
+70986|15094|4|Yeşil N. City||43||
+71208|15199|4|Turuncu N. City||43||
+71292|15220|4|Mor N. City||43||
+W|17|2|HK417|sil_RA_hk417|sil_RA_hk417_fps.mdl
+14|17|0|Varsayilan|sil_RA_hk417.dds|23||
+5106|721|0|Kamuflaj||23||
+5107|722|0|Çamur||23||
+5108|723|0|Kırmızı Kutu||23||
+5109|724|0|Yeşil Kutu||23||
+5110|725|0|Sarı Kutu||23||
+5111|726|0|Kutu||23||
+13782|1313|3|Raptor|sn_RA_HK417_raptor.dds|46|sn_RA_HK417_raptor_yan.dds|sn_raptor_efekt.dds
+15238|1372|3|Altın|sil_RA_hk417_gold.dds|55||
+15239|1373|2|Gümüş||56||
+15315|1463|5|Zeytin Dalı||44||
+18140|2007|3|Korsan|sn_RA_hk417_korsan.dds|45||sn_korsan_kay.dds
+18400|2062|3|Cehennem|sn_RA_hk417_hell.dds|61|sn_RA_hk417_hell_s.dds|sn_RA_hk417_hell_s.dds
+18495|2105|0|Nar||23||
+18503|2113|0|Karpuz||23||
+18662|2187|3|Köpek Balığı|sn_RA_hk417_shark.dds|60|causticAB.dds|
+18966|2225|3|Graffiti|sn_RA_hk417_graf.dds|23||
+19333|2366|3|Osmanlı|sn_RA_hk417_otto.dds|83|sn_RA_hk417_otto_yan.dds|sn_RS_otto_kay.dds
+19657|2467|3|Truva|sn_RA_hk417_troy.dds|45|sn_RA_troy_yan.dds|sn_RA_troy_kay.dds
+19937|2509|3|Trex|sn_RA_hk417_trex.dds|23||
+19963|2535|0|Samuray||23||
+20352|2616|4|Terminatör|sn_RA_hk417_ter.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+20420|2649|3|Neon|sn_RA_hk417_neon.dds|45|sn_RS_neon_yan.dds|tk_kay.dds
+20874|2739|3|Horoz|sn_RA_hk417_rooster.dds|45||sn_rs_200_rooster_kay.dds
+21067|2795|3|Yıldırım|sn_RA_hk417_yld.dds|45|sn_RA_hk417_yld_yan.dds|sil_RS_CHEYTAC_S1_blt.dds
+21077|2804|3|Zehir|sn_RA_hk417_zehir.dds|45||sn_ra_47_zehir_lav.dds
+21693|2897|3|Ejder|sn_RA_hk417_ejder.dds|45|sn_RA_hk417_ejder_sus.dds|sil_RA_ARX160R3_S1_lav.dds
+22121|2924|3|Oyuncak|sn_RA_hk417_toy.dds|89|sn_RA_toy_yan.dds|sn_RA_toy_kay.dds
+22606|3016|3|Çukur|sn_RA_hk417_cukur.dds|45|sn_RA_cukur_yan.dds|gs3_kay.dds
+22657|3103|3|Çukur|sn_RA_hk417_ckr2.dds|23||
+23038|3065|3|Atlantis|sn_RA_hk417_aqua.dds|60||
+23104|1506|4|Transform|sn_RA_HK417_trans.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+23117|2839|3|Mekatronik|sn_RA_hk417_sci.dds|45|32_bw.dds|sn_ps_90_sci_kay.dds
+23129|2847|3|Kabus|sn_RA_hk417_kabus.dds|45|sn_RA_hk417_kabus_yan.dds|
+23130|2847|3|Kabus|sn_RA_hk417_nightm.dds|45|sn_RA_hk417_nightm_yan.dds|
+23289|3190|3|Dolunay|sn_RA_hk417_hw19.dds|45|sn_RA_hw19_yan.dds|sn_RA_hw19_kay.dds
+24363|3313|5|Yeni Yıl 20|sn_RA_hk417_ny20.dds|95||sn_RA_ny_efkt.dds
+25116|3626|3|SK_Achaemen_HK417||71||
+27825|4223|4|Galaktik|sn_RA_hk417_frozen.dds|94||ice_normalmap.dds
+28107|4280|3|Zula Coin|sn_RA_hk417_za.dds|45||sn_korsan_kay.dds
+28154|4345|3|Türkiye|sn_RA_hk417_turk.dds|45|sn_RA_hw19_yan.dds|sn_RA_hw19_kay.dds
+28831|4533|4|Transform Kırmızı|sn_RS_hk417_trans_R.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+28920|4538|4|Transform Yeşil|sn_RS_hk417_trans_G.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+29654|4616|6|Racer|sn_RA_hk417_ferro.dds|112|sn_RA_ter_efekt.dds|sn_RA_ferro_kay.dds
+30405|4854|6|Çanakkale|sn_RA_hk417_trelit.dds|113|dalgalanmaAB.dds|
+30618|4933|6|On Bir Ay|sn_RA_hk417_rmz.dds|45|sn_RA_rmz_yan.dds|sn_RA_rmz_kay.dds
+30759|5006|3|Hayalet|sn_RA_hk417_ghost.dds|45|tk_yan.dds|sn_RA_trans_efekt.dds
+31164|5117|4|Futbol|sn_RA_hk417_euro.dds|16||
+31351|5147|3|Redfade|sn_RA_HK417_rf.dds|45||sn_RA_rf_kay.dds
+31371|5167|3|Alpha|sn_RA_HK417_alpha.dds|45||sn_RA_rf_kay.dds
+31387|5183|5|Racer Sarı||112||
+32438|5385|3|Lolipop|sn_RA_HK417_rnbw.dds|43||
+32459|5421|3|Red Skull|sn_RA_HK417_rdsk.dds|45|sn_RA_ter_yan.dds|sn_RA_rdsk_kay.dds
+32480|5442|3|Tekno|sn_RA_HK417_rc.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+32583|5470|5|On Bir Ay Kırmızı||45||
+32710|5504|3|Şakacı|sn_RA_HK417_joker.dds|45||fb3_kay.dds
+32717|5511|3|Sihir|sn_RA_HK417_magic.dds|45|tk_yan.dds|sn_RA_frozen_kay.dds
+32771|5572|6|Siha|sn_RA_hk417_siha.dds|37||
+32994|5752|6|Gotik|sn_RA_hk417_gotik.dds|33||
+33260|5832|3|Boyut|sn_RA_hk417_decima.dds|23||
+33283|5855|3|Karnaval|sn_RA_hk417_dream.dds|23||
+33341|5923|4|Terminatör Mavi||87||
+33641|5940|3|Festival|sn_RA_hk417_art.dds|23||
+33662|5961|3|Mağma|sn_RA_hk417_fireb.dds|23||
+33685|5984|3|Kurabiye|sn_RA_hk417_bread.dds|37||
+33735|6135|6|Ark|sn_RA_hk417_iron.dds|119||
+35932|6630|4|Sokak|sn_RA_hk417_sokak.dds|23||
+36188|6714|4|Terminatör Turuncu||87||
+36496|6749|6|Siha Siyah||37||
+36689|6776|6|Siha Turkuaz||37||
+36882|6803|5|Siha Sarı||37||
+37527|7019|4|Dehşet|sn_RA_hk417_horror.dds|45|sn_RA_hk417_horror_yan.dds|
+38019|7110|5|Transform Mavi|sn_RA_hk417_trans_B.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+38159|7134|4|Transform Turuncu||59||
+38566|7220|4|Cartoon|sn_RA_hk417_car.dds|121||
+39001|7298|6|Son Samuray|sn_RA_hk417_samu.dds|55||
+W|20|2|XCR-L|sil_RA_XCRL|sil_RA_XCRL_fps.mdl
+17|20|0|Varsayilan|sil_RA_XCRL.dds|23||
+15526|1500|4|Transform|sn_RA_XCR_trans.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+15852|1567|0|Kaplan||23||
+17241|1885|3|Horoz|sn_RA_xcr_rooster.dds|45||sn_rs_200_rooster_kay.dds
+18146|2013|3|Korsan|sn_RA_xcrl_korsan.dds|45||sn_korsan_kay.dds
+18585|2129|3|Zehir|sn_RA_xcrl_zehir.dds|45||sn_ra_47_zehir_lav.dds
+18604|2151|0|Red Limited||23||
+18675|2200|3|Köpek Balığı|sn_RA_xcrl_shark.dds|60|causticAB.dds|
+18979|2238|3|Graffiti|sn_RA_xcrl_graf.dds|23||
+19346|2379|3|Osmanlı|sn_RA_xcrl_otto.dds|83|sn_RA_xcrl_otto_yan.dds|sn_RS_otto_kay.dds
+19670|2480|3|Truva|sn_RA_xcrl_troy.dds|45|sn_RA_troy_yan.dds|sn_RA_troy_kay.dds
+19950|2522|3|Trex|sn_RA_xcrl_trex.dds|23||
+19976|2548|0|Samuray||23||
+19992|2586|4|Terminatör|sn_RA_xcrl_ter.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+20424|2653|3|Neon|sn_RA_xcrl_neon.dds|45|sn_RS_neon_yan.dds|tk_kay.dds
+22123|2925|3|Oyuncak|sn_RA_xcrl_toy.dds|89|sn_RA_toy_yan.dds|sn_RA_toy_kay.dds
+22608|3017|3|Çukur|sn_RA_xcrl_cukur.dds|45|sn_RA_cukur_yan.dds|gs3_kay.dds
+22661|3107|3|Çukur|sn_RA_xcrl_ckr2.dds|23||
+23040|3066|3|Atlantis|sn_RA_xcrl_aqua.dds|60||
+23291|3192|3|Dolunay|sn_RA_xcrl_hw19.dds|45|sn_RA_hw19_yan.dds|sn_RA_hw19_kay.dds
+24365|3315|5|Yeni Yıl 20|sn_RA_xcrl_ny20.dds|95||sn_RA_ny_efkt.dds
+25135|3645|3|SK_Achaemen_XCRL||71||
+28041|4240|4|Galaktik|sn_RA_xcrl_frozen.dds|94||ice_normalmap.dds
+28134|4325|3|Türkiye|sn_RA_xcrl_turk.dds|45|sn_RA_hw19_yan.dds|sn_RA_hw19_kay.dds
+33311|5893|4|Terminatör Mavi||87||
+36158|6684|4|Terminatör Turuncu||87||
+W|21|2|SCAR-L|sil_RA_SCAR_L|sil_RA_SCAR_L_fps.mdl
+18|21|0|Varsayilan|sil_RA_SCAR_L.dds|23||
+5162|777|0|Kamuflaj||23||
+5163|778|0|Beyaz Kaplan||23||
+5164|779|0|Kahverengi||23||
+5165|780|0|Yeşil Kamuflaj||23||
+5166|781|0|Çamur||23||
+5167|782|0|Turuncu Elektro||23||
+5168|783|0|Kırmızı Elektro||23||
+5169|784|0|Yeşil Elektro||23||
+5170|785|0|Mavi Elektro||23||
+5171|786|0|Turuncu Benek||23||
+5172|787|0|Mavi Benek||23||
+5173|788|0|Kırmızı Benek||23||
+12986|1251|3|Sultan|sn_ra_scar_royal.dds|44||
+12999|1252|3|Mekatronik|sn_ra_scar_sci.dds|45|32_bw.dds|sn_ps_90_sci_kay.dds
+13011|1253|3|Kabus|sn_ra_scar_nightm.dds|45|sn_ra_scar_nightm_yan.dds|
+13022|1253|3|Kabus|sn_ra_scar_kabus.dds|45|sn_ra_scar_kabus_yan.dds|
+13783|1314|3|Raptor|sn_RA_SCAR_raptor.dds|46|sn_RA_SCAR_raptor_yan.dds|sn_raptor_efekt.dds
+15240|1374|3|Altın|sil_RA_SCAR_L_gold.dds|55||
+15241|1375|2|Gümüş||56||
+15538|1501|4|Transform|sn_RA_SCAR_trans.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+15853|1568|0|Kaplan||23||
+25132|3642|3|SK_Achaemen_Scarl||71||
+W|23|2|AK-47|sil_RA_AK47|sil_RA_AK47_fps.mdl
+20|23|0|Varsayilan|sil_RA_AK47.dds|23||
+2859|521|0|Kamuflaj||23||
+2860|522|0|Çamur||23||
+2861|523|0|Konsept 4||23||
+2862|524|3|Zehir|sn_ra_47_zehir.dds|45||sn_ra_47_zehir_lav.dds
+2863|525|0|Sulu Kırmızı||23||
+2864|526|5|Meksika|sn_ra_47_mexico.dds|23||
+2865|527|0|Dijital Beyaz||23||
+2866|528|0|Beyaz Kamuflaj||23||
+2867|529|0|Çalı||23||
+2868|530|0|Mavi Sarı||23||
+2869|531|0|Boran||23||
+2870|532|0|Mor Yeşil||23||
+2871|533|0|Kırmızı Mavi||23||
+2872|534|0|Duman||23||
+2873|535|0|Yeşil Ok||23||
+2874|536|0|Kırmızı Ok||23||
+10908|1004|3|Sultan|sn_ra_47_royal.dds|44||
+11298|1047|3|Kabus|sn_ra_ak47_nightm.dds|45|sn_ra_ak47_nightm_yan.dds|
+11481|1074|3|Mekatronik|sn_ra_ak47_sci.dds|45|32_bw.dds|sn_ps_90_sci_kay.dds
+12481|1047|3|Kabus|sn_ra_ak47_kabus.dds|45|sn_ra_ak47_kabus_yan.dds|
+15242|1376|3|Altın|sil_RA_AK47_gold.dds|55||
+15243|1377|2|Gümüş||56||
+15550|1502|4|Transform|sn_RA_ak47_trans.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+15855|1570|0|Kaplan||23||
+16829|1688|5|Firefox||23||
+16830|1689|5|Gjelka||23||
+16831|1690|5|IceBear||23||
+17212|1835|3|Ejder|sn_RA_ak47_ejder.dds|45|sn_RA_ak47_ejder_sus.dds|sil_RA_ARX160R3_S1_lav.dds
+17226|1855|3|Yıldırım|sn_ra_Ak47_yld.dds|45|sn_ra_Ak47_yld_yan.dds|sil_RS_CHEYTAC_S1_blt.dds
+18135|2002|3|Korsan|sn_RA_ak47_korsan.dds|45||sn_korsan_kay.dds
+18184|2033|5|ZEPL 18||23||
+18650|2175|3|Köpek Balığı|sn_RA_ak47_shark.dds|60|causticAB.dds|
+18954|2213|3|Graffiti|sn_RA_ak47_graf.dds|23||
+19321|2354|3|Osmanlı|sn_RA_ak47_otto.dds|83|sn_RA_ak47_otto_yan.dds|sn_RS_otto_kay.dds
+19645|2455|3|Truva|sn_RA_ak47_troy.dds|45|sn_RA_troy_yan.dds|sn_RA_troy_kay.dds
+19925|2549|3|Trex|sn_ra_Ak47_trex.dds|23||
+19951|2523|0|Samuray||23||
+20016|2588|4|Terminatör|sn_ra_Ak47_ter.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+20410|2639|3|Neon|sn_RA_ak47_neon.dds|45|sn_RS_neon_yan.dds|tk_kay.dds
+20873|2738|3|Horoz|sn_RA_ak47_rooster.dds|45||sn_rs_200_rooster_kay.dds
+21045|2778|5|ZEPL2||45||
+21201|2824|3|Cehennem|sn_RA_ak47_hell.dds|61|sn_RA_ak47_hell_s.dds|sn_RA_ak47_hell_s.dds
+21263|2830|3|Raptor|sn_RA_ak47_raptor.dds|46|sn_RA_ak47_raptor_yan.dds|sn_raptor_efekt.dds
+22124|2926|3|Oyuncak|sn_RA_ak47_toy.dds|89|sn_RA_toy_yan.dds|sn_RA_toy_kay.dds
+22609|3018|3|Çukur|sn_RA_ak47_cukur.dds|45|sn_RA_cukur_yan.dds|gs3_kay.dds
+22648|3094|3|Çukur|sn_RA_ak47_ckr2.dds|23||
+23041|3067|3|Atlantis|sn_RA_ak47_aqua.dds|60||
+23292|3193|3|Dolunay|sn_RA_ak47_hw19.dds|45|sn_RA_hw19_yan.dds|sn_RA_hw19_kay.dds
+24366|3316|5|Yeni Yıl 20|sn_RA_ak47_ny20.dds|95||sn_RA_ny_efkt.dds
+25103|3613|3|SK_Achaemen_AK47||71||
+27667|4210|4|Galaktik|sn_RA_ak47_frozen.dds|94||ice_normalmap.dds
+28111|4284|3|Hayalet|sn_RA_ak47_ghost.dds|45|tk_yan.dds|sn_RA_trans_efekt.dds
+28126|4317|3|Türkiye|sn_RA_ak47_turk.dds|45|sn_RA_hw19_yan.dds|sn_RA_hw19_kay.dds
+29648|4610|6|Racer|sn_RA_ak47_ferro.dds|112|sn_RA_ter_efekt.dds|sn_RA_ferro_kay.dds
+30325|4839|6|Çanakkale|sn_RA_ak47_trelit.dds|113|dalgalanmaAB.dds|
+30527|4917|6|On Bir Ay|sn_RA_ak47_rmz.dds|45|sn_RA_rmz_yan.dds|sn_RA_rmz_kay.dds
+31158|5111|4|Futbol|sn_RA_ak47_euro.dds|16||
+31350|5146|3|Redfade|sn_RA_AK47_rf.dds|45||sn_RA_rf_kay.dds
+31370|5166|3|Alpha|sn_RA_AK47_alpha.dds|45||sn_RA_rf_kay.dds
+31381|5177|5|Racer Sarı||112||
+32435|5382|3|Lolipop|sn_RA_AK47_rnbw.dds|43||
+32456|5418|3|Red Skull|sn_RA_AK47_rdsk.dds|45|sn_RA_ter_yan.dds|sn_RA_rdsk_kay.dds
+32477|5439|3|Tekno|sn_RA_AK47_rc.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+32492|5454|5|On Bir Ay Kırmızı||45||
+32724|5518|3|Şakacı|sn_RA_AK47_joker.dds|45||fb3_kay.dds
+32729|5523|3|Sihir|sn_RA_AK47_magic.dds|45|tk_yan.dds|sn_RA_frozen_kay.dds
+32766|5567|6|Siha|sn_RA_ak47_siha.dds|37||
+32989|5747|6|Gotik|sn_RA_ak47_gotik.dds|33||
+33255|5827|3|Festival|sn_RA_ak47_art.dds|23||
+33257|5829|3|Boyut|sn_RA_ak47_decima.dds|23||
+33280|5852|3|Karnaval|sn_RA_ak47_dream.dds|23||
+33303|5875|3|Mağma|sn_RA_ak47_fire_b.dds|23||
+33313|5895|4|Terminatör Mavi||87||
+33682|5981|3|Kurabiye|sn_RA_ak47_bread.dds|37||
+33730|6130|6|Ark|sn_RA_ak47_iron.dds|119||
+35927|6625|4|Sokak|sn_RA_ak47_sokak.dds|23||
+36160|6686|4|Terminatör Turuncu||87||
+36491|6744|6|Siha Siyah||37||
+36684|6771|6|Siha Turkuaz||37||
+36877|6798|5|Siha Sarı||37||
+37522|7014|4|Dehşet|sn_RA_ak47_horror.dds|45|sn_RA_ak47_horror_yan.dds|
+38260|7142|5|Transform Mavi|sn_RA_ak47_trans_B.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+38380|7152|4|Transform Turuncu||59||
+38561|7215|4|Cartoon|sn_RA_ak47_car.dds|121||
+38996|7293|6|Son Samuray|sn_RA_ak47_samu.dds|55||
+39624|7433|4|Kristal|sn_RA_AK47_crystal.dds|45|sn_RA_crystal_yan.dds|
+39810|7491|6|Altın Ustası|sn_RA_AK47_goldfo.dds|23||
+40217|7607|4|Yeşil Kristal|sn_RA_AK47_crystalg.dds|45|sn_RA_crystalg_yan.dds|
+40405|7636|6|Gümüş Ustası|sn_RA_AK47_silfo.dds|23||
+41803|7966|6|Reaktör|sn_RA_AK47_reak.dds|45||sn_RA_reak_kay.dds
+41966|7994|4|Siber Güç|sn_RA_AK47_cforce.dds|126||sn_RA_cforce_kay.dds
+42255|8113|6|Mor Reaktör|sn_RA_AK47_reakp.dds|45||sn_RA_reak_kay.dds
+42407|8140|4|Beyaz Güç|sn_RA_AK47_wforce.dds|128||sn_RA_cforce_kay.dds
+42831|8258|4|Oni|sn_RA_AK47_oni.dds|45|sn_RA_AK47_oni_yan.dds|
+42964|8286|6|İstila|sn_RA_AK47_ist.dds|129||
+43231|8410|6|Mavi İstila|sn_RA_AK47_bist.dds|129||
+43552|8420|4|Hanya|sn_RA_AK47_hanya.dds|45|sn_RA_AK47_hanya_yan.dds|
+43850|8511|6|Koleksiyoncu|sn_RA_AK47_col.dds|45|sn_RA_AK47_col_yan.dds|
+44013|8538|4|Pow|sn_RA_AK47_pow.dds|121||
+44514|8610|4|Pembe Pow|sn_RA_AK47_powp.dds|121||
+44700|8672|6|Memories|sn_RA_AK47_hat.dds|45|sn_RA_hat_yan.dds|
+44919|8740|4|Zifiri|sn_RA_AK47_blk.dds|43||
+45080|8775|6|Haberci|sn_RA_AK47_rep.dds|129||
+45488|8862|4|Dore||130||
+45646|8901|6|Serap|sn_RA_AK47_repb.dds|129||
+46083|9058|4|Lunar|sn_RA_AK47_lun.dds|43||
+46240|9102|6|Onyx|sn_RA_AK47_onyx.dds|23||
+46754|9153|4|Lunar Beyaz|sn_RA_AK47_lunw.dds|43||
+46914|9181|6|Florit||23||
+47233|9307|4|Trickshot|sn_RA_AK47_tric.dds|121||
+47427|9391|6|Prime|sn_RA_AK47_prim.dds|94||ice_normalmap.dds
+47631|9486|6|Predator|sn_RA_AK47_pred.dds|94||ice_normalmap.dds
+47821|9514|4|Pink Trickshot|sn_RA_AK47_tricb.dds|121||
+48579|9658|4|Medic|sn_RA_AK47_medic.dds|43||
+48756|9688|6|Ivy|sn_RA_AK47_ivy.dds|129||
+49015|9851|4|Mavi Medic|sn_RA_AK47_medicb.dds|43||
+49192|9881|6|Beyaz Ivy|sn_RA_AK47_ivyw.dds|129||
+50888|10093|6|Muhafız|sn_RA_AK47_guard.dds|43||
+51136|10170|6|Yeşil Muhafız|sn_RA_AK47_guardg.dds|43||
+51326|10198|4|Porselen|sn_RA_AK47_por.dds|43||
+53625|10388|6|Komedyen|sn_RA_AK47_cmdy.dds|128||sn_RA_cmdy_kay.dds
+53814|10417|4|P. Porselen|sn_RA_AK47_porp.dds|43||
+54442|10566|5|Mor Ateş|sn_RA_ak47_pfire.dds|43||
+54455|10575|6|Neon Komedyen|sn_RA_AK47_cmdyn.dds|128||sn_RA_cmdy_kay.dds
+55231|10687|6|Kaos|sn_RA_AK47_chaos.dds|43||
+55676|10810|6|Mavi Kaos|sn_RA_AK47_chaosb.dds|43||
+56817|10955|6|8Bit|sn_RA_AK47_8bit.dds|45||sn_8bit_kay.dds
+57161|11121|6|8Bit Gri|sn_RA_AK47_8bitGri.dds|45||sn_8bitGri_kay.dds
+57425|11238|6|8Bit Mavi|sn_RA_AK47_8bitMvi.dds|45||sn_8bitMvi_kay.dds
+57617|11269|6|8Bit Siyah|sn_RA_AK47_8bitSyh.dds|45||sn_8bitSyh_kay.dds
+57809|11300|5|Teşkilat|sn_RA_AK47_tesk.dds|43||
+58019|11438|6|Şanslı Balık|sn_RA_AK47_lucky.dds|134|water_reflect.dds|
+58373|11585|6|Şanslı Balık M.|sn_RA_AK47_deep.dds|134|water_reflect.dds|
+58588|11632|6|Şanslı Balık K.|sn_RA_AK47_piranha.dds|134|water_reflect.dds|
+58829|11676|6|Şanslı Balık S.|sn_RA_AK47_trap.dds|134|water_reflect.dds|
+59297|11797|3|Pinky|sn_RA_AK47_pink.dds|43||
+60730|12004|3|Pinky Mavi|sn_RA_AK47_blue.dds|43||
+60920|12038|3|Pinky Sarı|sn_RA_AK47_yellow.dds|43||
+61122|12245|4|Tropik||43||
+62377|12399|4|Çilek||43||
+62533|12459|6|Çark|sn_RA_AK47_steam.dds|43||
+62641|12478|4|Çıkartma|sn_RA_AK47_stick.dds|137||
+63095|12607|4|Mono Çıkartma|sn_RA_AK47_stickb.dds|137||
+63196|12627|6|Mavi Çark|sn_RA_AK47_steamb.dds|43||
+63296|12646|6|Mor Çark|sn_RA_AK47_steamp.dds|43||
+63396|12665|6|Beyaz Çark|sn_RA_AK47_steamw.dds|43||
+63849|13027|4|Hologram||137||
+63950|13047|6|Adalet|sn_RA_AK47_just.dds|129||
+64320|13174|6|Yeşil Adalet||129||
+64420|13193|6|Kırmızı Adalet||129||
+64520|13212|6|Siyah Adalet|sn_RA_AK47_justb.dds|129||
+64620|13231|4|Pembe Hologram||138||
+65572|13412|5|ZSL Sezon 6|sn_RA_AK47_zsl26.dds|43||
+66257|13716|6|Sakura|sn_RA_AK47_sakura.dds|43||
+66376|13735|4|Vahşi Zümrüt|sn_RA_AK47_efury.dds|43||
+66480|13829|6|Mavi Sakura|sn_RA_AK47_sakurab.dds|43||
+66599|13848|4|Vahşi Yakut|sn_RA_AK47_rfury.dds|43||
+66702|13868|5|Hanedan||43||
+66744|13896|6|Mor Sakura|sn_RA_AK47_sakurap.dds|43||
+66862|13915|6|Beyaz Sakura|sn_RA_AK47_sakuraw.dds|43||
+67140|13985|4|Altın Kupa|sn_RA_ak47_gcup.dds|43||
+67648|14270|4|Siyah Altın Kupa|sn_RA_ak47_gcupb.dds|43||
+68161|14315|4|Kartel|sn_RA_AK47_cartel.dds|43||
+68849|14520|4|Kara Kartel|sn_RA_AK47_carn.dds|43||
+69638|14655|4|DJ|sn_RA_ak47_dj.dds|43||
+70208|14831|4|DJ Frost|sn_RA_ak47_djf.dds|43||
+70326|14892|4|N. City|sn_RA_ak47_ncity.dds|43||
+70981|15087|4|Yeşil N. City||43||
+71203|15192|4|Turuncu N. City||43||
+71287|15213|4|Mor N. City||43||
+W|25|2|FN FAL|sil_RA_FNFAL|sil_RA_FNFAL_fps.mdl
+22|25|0|Varsayilan|sil_RA_FNFAL.dds|23||
+2875|537|0|Kamuflaj||23||
+2876|538|0|Çamur||23||
+2877|539|0|Konsept 1||23||
+2878|540|0|Dijital Beyaz||23||
+2879|541|0|Mavi Turuncu||23||
+2880|542|0|Mor Yeşil||23||
+2881|543|0|Yeşil Ok||23||
+2882|544|0|Kırmızı Ok||23||
+2883|545|0|Yeşil Puzzle||23||
+2884|546|0|Sarı Puzzle||23||
+2885|547|0|Puzzle||23||
+2886|548|0|Kırmızı Puzzle||23||
+2887|549|0|Sulu Kırmızı||23||
+10909|1005|3|Sultan|sn_ra_fn_royal.dds|44||
+11299|1048|3|Kabus|sn_ra_fn_nightm.dds|45|sn_ra_fn_nightm_yan.dds|
+11482|1075|3|Mekatronik|sn_ra_fn_sci.dds|45|32_bw.dds|sn_ps_90_sci_kay.dds
+12482|1048|3|Kabus|sn_ra_fn_kabus.dds|45|sn_ra_fn_kabus_yan.dds|
+13784|1315|3|Raptor|sn_RA_FNFAL_raptor.dds|46|sn_RA_FNFAL_raptor_yan.dds|sn_raptor_efekt.dds
+15244|1378|3|Altın|sil_RA_FNFAL_gold.dds|55||
+15245|1379|2|Gümüş||56||
+15310|1447|0|Sevgililer Günü||23||
+15562|1503|4|Transform|sn_RA_FNFAL_trans.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+15856|1571|0|Kaplan||23||
+16401|1643|5|World Cup 2018||23||
+16410|1652|3|Galatasaray|sn_RA_FNFAL_gs1.dds|23||
+16903|1720|3|Galatasaray|sn_RA_fn_gs.dds|45||sn_RS_awp_gs_kay.dds
+16973|1749|3|Fenerbahçe|sn_RA_fn_fb.dds|23||
+17200|1821|3|Fenerbahçe|sn_RA_fnfal_fb2.dds|45||sn_fb2_efekt.dds
+17213|1836|3|Ejder|sn_RA_fnfal_ejder.dds|45|sn_RA_fnfal_ejder_sus.dds|sil_RA_ARX160R3_S1_lav.dds
+17227|1856|3|Yıldırım|sn_RA_fn_yld.dds|45|sn_RA_fn_yld_yan.dds|sil_RS_CHEYTAC_S1_blt.dds
+17242|1886|3|Horoz|sn_RA_fnfal_rooster.dds|45||sn_rs_200_rooster_kay.dds
+17887|1966|3|Korku|sn_RA_fnfal_hl18.dds|45|sn_RA_fnfal_hl18_yan.dds|sn_RS_awp_hl18_kay.dds
+18138|2005|3|Korsan|sn_RA_fnfal_korsan.dds|45||sn_korsan_kay.dds
+18399|2060|3|Cehennem|sn_RA_fnfal_hell.dds|61|sn_RA_fnfal_hell_s.dds|sn_RA_fnfal_hell_s.dds
+18579|2123|3|Zehir|sn_RA_fnfal_zehir.dds|45||sn_ra_47_zehir_lav.dds
+18598|2145|0|Red Limited||23||
+18613|2161|5|2019||23||
+18659|2184|3|Köpek Balığı|sil_RA_FNFAL_shark.dds|60|causticAB.dds|
+18963|2222|3|Graffiti|sil_RA_FNFAL_graf.dds|23||
+19233|2256|3|Beşiktaş|sn_RA_fnfal_bjkn.dds|23||
+19245|2268|3|Beşiktaş|sn_RA_fnfal_bjke.dds|63|sn_RS_awp_bjke_kay.dds|
+19257|2280|3|1907 Fenerbahçe|sn_RA_fnfal_fb3.dds|45|fb3_yan.dds|fb3_kay.dds
+19269|2292|3|Galatasaray|sil_RA_FNFAL_gs3.dds|71|gs3_yan.dds|gs3_kay.dds
+19287|2343|5|Sevgililer Günü 19||45||
+19330|2363|3|Osmanlı|sn_RA_fnfal_otto.dds|83|sn_RA_fnfal_otto_yan.dds|sn_RS_otto_kay.dds
+19654|2464|3|Truva|sn_RA_fnfal_troy.dds|45|sn_RA_troy_yan.dds|sn_RA_troy_kay.dds
+19934|2506|3|Trex|sn_RA_fnfal_trex.dds|23||
+19960|2532|0|Samuray||23||
+20028|2589|4|Terminatör|sn_RA_fnfal_ter.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+20439|2668|3|Neon|sn_RA_fnfal_neon.dds|45|sn_RS_neon_yan.dds|tk_kay.dds
+22125|2927|3|Oyuncak|sn_RA_fnfal_toy.dds|89|sn_RA_toy_yan.dds|sn_RA_toy_kay.dds
+22610|3019|3|Çukur|sn_RA_fnfal_cukur.dds|45|sn_RA_cukur_yan.dds|gs3_kay.dds
+22675|3121|3|Çukur|sn_RA_fnfal_ckr2.dds|23||
+23042|3068|3|Atlantis|sn_RA_fnfal_aqua.dds|60||
+23293|3194|3|Dolunay|sn_RA_fnfal_hw19.dds|45|sn_RA_hw19_yan.dds|sn_RA_hw19_kay.dds
+24367|3317|5|Yeni Yıl 20|sn_RA_fnfal_ny20.dds|95||sn_RA_ny_efkt.dds
+25113|3623|3|SK_Achaemen_FNFAL||71||
+27789|4220|4|Galaktik|sn_RA_fnfal_frozen.dds|94||ice_normalmap.dds
+28128|4319|3|Türkiye|sn_RA_fnfal_turk.dds|45|sn_RA_hw19_yan.dds|sn_RA_hw19_kay.dds
+29652|4614|6|Racer|sn_RA_fnfal_ferro.dds|112|sn_RA_ter_efekt.dds|sn_RA_ferro_kay.dds
+30062|4759|3|Zümrüt|sn_RA_fnfal_zumrut.dds|55||
+30063|4760|3|Safir|sn_RA_fnfal_safir.dds|55||
+30064|4761|3|Yakut|sn_RA_fnfal_yakut.dds|55||
+30361|4850|6|Çanakkale|sn_RA_fnfal_trelit.dds|113|dalgalanmaAB.dds|
+30520|4901|3|Zula Coin|sn_RA_fnfal_za.dds|45||sn_korsan_kay.dds
+30563|4928|6|On Bir Ay|sn_RA_fnfal_rmz.dds|45|sn_RA_rmz_yan.dds|sn_RA_rmz_kay.dds
+30758|5005|3|Hayalet|sn_RA_fnfal_ghost.dds|45|tk_yan.dds|sn_RA_trans_efekt.dds
+31160|5113|4|Futbol|sn_RA_fnfal_euro.dds|16||
+31343|5139|3|Redfade|sn_RA_FNFAL_rf.dds|45||sn_RA_rf_kay.dds
+31363|5159|3|Alpha|sn_RA_FNFAL_alpha.dds|45||sn_RA_rf_kay.dds
+31385|5181|5|Racer Sarı||112||
+32419|5366|3|Sihir|sn_RA_fnfal_magic.dds|45|tk_yan.dds|sn_RA_frozen_kay.dds
+32437|5384|3|Lolipop|sn_RA_FNFAL_rnbw.dds|43||
+32458|5420|3|Red Skull|sn_RA_FNFAL_rdsk.dds|45|sn_RA_ter_yan.dds|sn_RA_rdsk_kay.dds
+32479|5441|3|Tekno|sn_RA_FNFAL_rc.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+32528|5465|5|On Bir Ay Kırmızı||45||
+32709|5503|3|Şakacı|sn_RA_FNFAL_joker.dds|45||fb3_kay.dds
+32767|5568|6|Siha|sn_RA_fnfal_siha.dds|37||
+32990|5748|6|Gotik|sn_RA_fnfal_gotik.dds|33||
+33259|5831|3|Boyut|sn_RA_fnfal_decima.dds|23||
+33282|5854|3|Karnaval|sn_RA_fnfal_dream.dds|23||
+33314|5896|4|Terminatör Mavi||87||
+33640|5939|3|Festival|sn_RA_fnfal_art.dds|23||
+33661|5960|3|Mağma|sn_RA_fnfal_fireb.dds|23||
+33684|5983|3|Kurabiye|sn_RA_fnfal_bread.dds|37||
+33731|6131|6|Ark|sn_RA_fnfal_iron.dds|119||
+35928|6626|4|Sokak|sn_RA_fnfal_sokak.dds|23||
+36161|6687|4|Terminatör Turuncu||87||
+36492|6745|6|Siha Siyah||37||
+36685|6772|6|Siha Turkuaz||37||
+36878|6799|5|Siha Sarı||37||
+37524|7016|4|Dehşet|sn_RA_fnfal_horror.dds|45|sn_RA_fnfal_horror_yan.dds|
+38261|7143|5|Transform Mavi|sn_RA_FNFAL_trans_B.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+38381|7153|4|Transform Turuncu||59||
+38563|7217|4|Cartoon|sn_RA_fnfal_car.dds|121||
+38997|7294|6|Son Samuray|sn_RA_fnfal_samu.dds|55||
+39626|7435|4|Kristal|sn_RA_FNFAL_crystal.dds|45|sn_RA_crystal_yan.dds|
+39812|7493|6|Altın Ustası|sn_RA_FNFAL_goldfo.dds|23||
+40219|7609|4|Yeşil Kristal|sn_RA_FNFAL_crystalg.dds|45|sn_RA_crystalg_yan.dds|
+40407|7638|6|Gümüş Ustası|sn_RA_FNFAL_silfo.dds|23||
+41805|7968|6|Reaktör|sn_RA_FNFAL_reak.dds|45||sn_RA_reak_kay.dds
+41968|7996|4|Siber Güç|sn_RA_FNFAL_cforce.dds|126||sn_RA_cforce_kay.dds
+42257|8115|6|Mor Reaktör|sn_RA_FNFAL_reakp.dds|45||sn_RA_reak_kay.dds
+42409|8142|4|Beyaz Güç|sn_RA_FNFAL_wforce.dds|128||sn_RA_cforce_kay.dds
+42833|8260|4|Oni|sn_RA_FNFAL_oni.dds|45|sn_RA_FNFAL_oni_yan.dds|
+42966|8288|6|İstila|sn_RA_FNFAL_ist.dds|129||
+43233|8369|6|Mavi İstila|sn_RA_FNFAL_bist.dds|129||
+43554|8422|4|Hanya|sn_RA_FNFAL_hanya.dds|45|sn_RA_FNFAL_hanya_yan.dds|
+43852|8513|6|Koleksiyoncu|sn_RA_FNFAL_col.dds|45|sn_RA_FNFAL_col_yan.dds|
+44015|8540|4|Pow|sn_RA_FNFAL_pow.dds|121||
+44516|8612|4|Pembe Pow|sn_RA_FNFAL_powp.dds|121||
+44702|8674|6|Memories|sn_RA_FNFAL_hat.dds|45|sn_RA_hat_yan.dds|
+44921|8742|4|Zifiri|sn_RA_FNFAL_blk.dds|43||
+45082|8777|6|Haberci|sn_RA_FNFAL_rep.dds|129||
+45490|8864|4|Dore||130||
+45648|8903|6|Serap|sn_RA_FNFAL_repb.dds|129||
+46085|9060|4|Lunar|sn_RA_FNFAL_lun.dds|43||
+46242|9104|6|Onyx|sn_RA_FNFAL_onyx.dds|23||
+46756|9155|4|Lunar Beyaz|sn_RA_FNFAL_lunw.dds|43||
+46916|9183|6|Florit||23||
+47235|9309|4|Trickshot|sn_RA_FNFAL_tric.dds|121||
+47429|9393|6|Prime|sn_RA_FNFAL_prim.dds|94||ice_normalmap.dds
+47633|9488|6|Predator|sn_RA_FNFAL_pred.dds|94||ice_normalmap.dds
+47823|9516|4|Pink Trickshot|sn_RA_FNFAL_tricb.dds|121||
+48581|9660|4|Medic|sn_RA_FNFAL_medic.dds|43||
+48758|9690|6|Ivy|sn_RA_FNFAL_ivy.dds|129||
+49017|9853|4|Mavi Medic|sn_RA_FNFAL_medicb.dds|43||
+49194|9883|6|Beyaz Ivy|sn_RA_FNFAL_ivyw.dds|129||
+50890|10095|6|Muhafız|sn_RA_FNFAL_guard.dds|130||
+51138|10172|6|Yeşil Muhafız|sn_RA_FNFAL_guardg.dds|130||
+51328|10200|4|Porselen|sn_RA_FNFAL_por.dds|43||
+53816|10419|4|P. Porselen|sn_RA_FNFAL_porp.dds|43||
+W|26|2|HK G36|sil_RA_HKG36|sil_RA_HKG36_fps.mdl
+23|26|0|Varsayilan|sil_RA_HKG36.dds|23||
+2362|395|0|Konsept 1||23||
+2363|396|0|Konsept 17||23||
+2364|397|0|Konsept 18||23||
+2365|398|0|Gri Kahva Kamuflaj||23||
+2366|399|0|Gri Yeşil Kamuflaj||23||
+2367|400|0|Mavi Turuncu||23||
+2368|401|0|Mavi Kırmızı||23||
+2369|402|0|Yeşil Pençe||23||
+2370|403|0|Kırmızı Pençe||23||
+2371|404|0|Mor Yeşil||23||
+2372|405|0|Altın İşleme||23||
+2373|406|0|Örümcek||23||
+2374|407|0|Kurukafa||23||
+2375|408|0|Dijital Beyaz||23||
+2376|409|0|Zula||23||
+10910|1006|3|Sultan|sn_ra_g36_royal.dds|44||
+11300|1049|3|Kabus|sn_ra_hkg_nightm.dds|45|sn_ra_hkg_nightm_yan.dds|
+11483|1076|3|Mekatronik|sn_ra_hkg_sci.dds|45|32_bw.dds|sn_ps_90_sci_kay.dds
+12483|1049|3|Kabus|sn_ra_hkg_kabus.dds|45|sn_ra_hkg_kabus_yan.dds|
+15246|1380|3|Altın|sil_RA_HKG36_gold.dds|55||
+15247|1381|2|Gümüş||56||
+15857|1572|0|Kaplan||23||
+17243|1887|3|Horoz|sn_RA_g36_rooster.dds|45||sn_rs_200_rooster_kay.dds
+17888|1967|3|Korku|sn_RA_g36_hl18.dds|45|sn_RA_g36_hl18_yan.dds|sn_RS_awp_hl18_kay.dds
+18139|2006|3|Korsan|sn_RA_g36_korsan.dds|45||sn_korsan_kay.dds
+18580|2124|3|Zehir|sn_RA_g36_zehir.dds|45||sn_ra_47_zehir_lav.dds
+18599|2146|0|Red Limited||23||
+18660|2185|3|Köpek Balığı|sn_RA_g36_shark.dds|60|causticAB.dds|
+18964|2223|3|Graffiti|sn_RA_g36_graf.dds|23||
+19331|2364|3|Osmanlı|sn_RA_g36_otto.dds|83|sn_RA_g36_otto_yan.dds|sn_RS_otto_kay.dds
+19655|2465|3|Truva|sn_RA_g36_troy.dds|45|sn_RA_troy_yan.dds|sn_RA_troy_kay.dds
+19935|2507|3|Trex|sn_RA_g36_trex.dds|23||
+19961|2533|0|Samuray||23||
+20088|2594|4|Terminatör|sn_RA_g36_ter.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+20431|2660|3|Neon|sn_RA_g36_neon.dds|45|sn_RS_neon_yan.dds|tk_kay.dds
+21213|2825|3|Cehennem|sn_RA_g36_hell.dds|61|sn_RA_g36_hell_s.dds|sn_RA_g36_hell_s.dds
+21275|2831|3|Raptor|sn_RA_g36_raptor.dds|46|sn_RA_g36_raptor_yan.dds|sn_raptor_efekt.dds
+21593|2861|4|Transform|sn_RA_g36_trans.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+21691|2896|3|Ejder|sn_RA_g36_ejder.dds|45|sn_RA_g36_ejder_sus.dds|sil_RA_ARX160R3_S1_lav.dds
+22126|2928|3|Oyuncak|sn_RA_g36_toy.dds|89|sn_RA_toy_yan.dds|sn_RA_toy_kay.dds
+22611|3020|3|Çukur|sn_RA_g36_cukur.dds|45|sn_RA_cukur_yan.dds|gs3_kay.dds
+22668|3114|3|Çukur|sn_RA_g36_ckr2.dds|23||
+23043|3069|3|Atlantis|sn_RA_g36_aqua.dds|60||
+23294|3195|3|Dolunay|sn_RA_g36_hw19.dds|45|sn_RA_hw19_yan.dds|sn_RA_hw19_kay.dds
+24368|3318|5|Yeni Yıl 20|sn_RA_g36_ny20.dds|95||sn_RA_ny_efkt.dds
+25114|3624|3|SK_Achaemen_G36||71||
+27801|4221|4|Galaktik|sn_RA_g36_frozen.dds|94||ice_normalmap.dds
+28129|4320|3|Türkiye|sn_RA_g36_turk.dds|45|sn_RA_hw19_yan.dds|sn_RA_hw19_kay.dds
+33319|5901|4|Terminatör Mavi||87||
+36166|6692|4|Terminatör Turuncu||87||
+W|52|2|TAR-21|sil_RA_TAR21|sil_RA_TAR21_fps.mdl
+5186|52|0|Varsayilan|sil_RA_TAR21.dds|23||
+10915|1011|3|Sultan|sn_ra_tar_royal.dds|44||
+11305|1054|3|Kabus|sn_ra_tar_nightm.dds|45|sn_ra_tar_nightm_yan.dds|
+11488|1081|3|Mekatronik|sn_ra_tar_sci.dds|45|32_bw.dds|sn_ps_90_sci_kay.dds
+12488|1054|3|Kabus|sn_ra_tar_kabus.dds|45|sn_ra_tar_kabus_yan.dds|
+12524|1207|0|Dijital Yeşil||23||
+12525|1208|0|Yeşil Ok||23||
+12526|1209|0|Beyaz Kamuflaj 2||23||
+12527|1210|0|Dijital Beyaz||23||
+12528|1211|0|Kış Askeri||23||
+12529|1212|0|Çalı||23||
+12530|1213|0|Kamuflaj||23||
+12531|1214|0|Çamur||23||
+15254|1388|3|Altın|sil_RA_TAR21_gold.dds|55||
+15255|1389|2|Gümüş||56||
+15858|1573|0|Kaplan||23||
+W|59|2|AUG A3|sil_RA_AUG|sil_RA_AUG_fps.mdl
+11088|1029|0|Varsayilan|sil_RA_AUG.dds|23||
+12497|1180|3|Mekatronik|sn_ra_aug_sci.dds|45|32_bw.dds|sn_ps_90_sci_kay.dds
+12506|1189|0|Dijital Yeşil||23||
+12507|1190|0|Yeşil Ok||23||
+12508|1191|0|Askeri Kamuflaj||23||
+12509|1192|0|Kırmızı Ok||23||
+12510|1193|0|Kamuflaj||23||
+12511|1194|0|Turuncu Benek||23||
+12512|1195|0|Mavi Benek||23||
+12513|1196|0|Kırmızı Benek||23||
+12514|1197|0|Çamur||23||
+13023|1254|3|Sultan|sn_ra_aug_royal.dds|44||
+13024|1255|3|Kabus|sn_ra_aug_nightm.dds|45|sn_ra_aug_nightm_yan.dds|
+13025|1255|3|Kabus|sn_ra_aug_kabus.dds|45|sn_ra_aug_kabus_yan.dds|
+13787|1318|3|Raptor|sn_RA_AUG_raptor.dds|46|sn_RA_AUG_raptor_yan.dds|sn_raptor_efekt.dds
+15258|1392|3|Altın|sil_RA_AUG_gold.dds|55||
+15259|1393|2|Gümüş||56||
+15742|1518|4|Transform|sn_RA_AUG_trans.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+15796|1555|5|ZWC 18 Şampiyonu||23||
+15859|1574|0|Kaplan||23||
+16403|1645|5|World Cup 2018||23||
+16413|1655|3|Galatasaray|sn_RA_AUG_gs1.dds|23||
+16885|1702|0|Kobra||23||
+16905|1722|3|Galatasaray|sn_RA_aug_gs.dds|45||sn_RS_awp_gs_kay.dds
+16976|1752|3|Fenerbahçe|sn_RA_aug_fb.dds|23||
+17202|1823|3|Fenerbahçe|sn_RA_aug_fb2.dds|45||sn_fb2_efekt.dds
+17216|1839|3|Ejder|sn_RA_aug_ejder.dds|45|sn_RA_aug_ejder_sus.dds|sil_RA_ARX160R3_S1_lav.dds
+17231|1860|3|Yıldırım|sn_RA_aug_yld.dds|45|sn_RA_aug_yld_yan.dds|sil_RS_CHEYTAC_S1_blt.dds
+17246|1890|3|Horoz|sn_RA_aug_rooster.dds|45||sn_rs_200_rooster_kay.dds
+17891|1970|3|Korku|sn_RA_aug_hl18.dds|45|sn_RA_aug_hl18_yan.dds|sn_RS_awp_hl18_kay.dds
+18136|2003|3|Korsan|sn_RA_aug_korsan.dds|45||sn_korsan_kay.dds
+18185|2034|5|ZEPL 18||23||
+18397|2058|3|Cehennem|sn_RA_aug_hell.dds|61|sn_RA_aug_hell_s.dds|sn_RA_aug_hell_s.dds
+18577|2121|3|Zehir|sn_RA_aug_zehir.dds|45||sn_ra_47_zehir_lav.dds
+18597|2144|0|Red Limited||23||
+18651|2176|3|Köpek Balığı|sn_RA_aug_shark.dds|60|causticAB.dds|
+18955|2214|3|Graffiti|sil_ra_aug_graf.dds|23||
+19236|2259|3|Beşiktaş|sn_RA_aug_bjkn.dds|23||
+19248|2271|3|Beşiktaş|sn_RA_aug_bjke.dds|63|sn_RS_awp_bjke_kay.dds|
+19260|2283|3|1907 Fenerbahçe|sn_RA_aug_fb3.dds|45|fb3_yan.dds|fb3_kay.dds
+19272|2295|3|Galatasaray|sil_ra_aug_gs3.dds|71|gs3_yan.dds|gs3_kay.dds
+19322|2355|3|Osmanlı|sn_RA_aug_otto.dds|83|sn_RA_aug_otto_yan.dds|sn_RS_otto_kay.dds
+19610|2417|5|Kadınlar Günü|sn_RA_aug_women.dds|45|women_yan.dds|women_kay.dds
+19646|2456|3|Truva|sn_RA_AUG_troy.dds|45|sn_RA_troy_yan.dds|sn_RA_troy_kay.dds
+19926|2498|3|Trex|sn_RA_aug_trex.dds|23||
+19952|2524|0|Samuray||23||
+20208|2604|4|Terminatör|sn_RA_aug_ter.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+20411|2640|3|Neon|sn_RA_aug_neon.dds|45|sn_RS_neon_yan.dds|tk_kay.dds
+20443|2672|5|ZSL Sezon 3||45||
+21046|2779|5|ZEPL2||45||
+22135|2937|3|Oyuncak|sn_RA_aug_toy.dds|89|sn_RA_toy_yan.dds|sn_RA_toy_kay.dds
+22619|3028|3|Çukur|sn_RA_aug_cukur.dds|45|sn_RA_cukur_yan.dds|gs3_kay.dds
+22649|3095|3|Çukur|sn_RA_aug_ckr2.dds|23||
+23051|3077|3|Atlantis|sn_RA_aug_aqua.dds|60||
+23302|3203|3|Dolunay|sn_RA_aug_hw19.dds|45|sn_RA_hw19_yan.dds|sn_RA_hw19_kay.dds
+23320|3221|5|ZSL Sezon 4||45||
+24376|3326|5|Yeni Yıl 20|sn_RA_aug_ny20.dds|95||sn_RA_ny_efkt.dds
+25104|3614|3|SK_Achaemen_AUG||71||
+25861|2604|4|SK_Frozen_AUG||23||
+27681|4211|4|Galaktik|sn_RA_AUG_frozen.dds|94||ice_normalmap.dds
+28103|4276|3|Kehribar|sn_RA_AUG_amber.dds|45|fb3_yan.dds|sn_RS_awp_gs_kay.dds
+28120|4293|3|Sihir|sn_RA_AUG_magic.dds|45|tk_yan.dds|sn_RA_frozen_kay.dds
+28125|4382|3|Türkiye|sn_RA_AUG_turk.dds|45|sn_RA_hw19_yan.dds|sn_RA_hw19_kay.dds
+28168|4477|4|Transform Kırmızı|sn_RA_AUG_trans_R.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+28207|4493|4|Transform Yeşil|sn_RA_AUG_trans_G.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt_G.dds
+29649|4611|6|Racer|sn_RA_aug_ferro.dds|112|sn_RA_ter_efekt.dds|sn_RA_ferro_kay.dds
+30030|4719|5|Sevgililer Günü 19||45||
+30044|4739|5|Katana||45||
+30047|4744|3|Zümrüt|sn_RA_AUG_zumrut.dds|55||
+30048|4745|3|Safir|sn_RA_AUG_safir.dds|55||
+30049|4746|3|Yakut|sn_RA_AUG_yakut.dds|55||
+30339|4848|6|Çanakkale|sn_RA_AUG_trelit.dds|113|dalgalanmaAB.dds|
+30518|4899|3|Zula Coin|sn_RA_aug_za.dds|45||sn_korsan_kay.dds
+30541|4926|6|On Bir Ay|sn_RA_AUG_rmz.dds|45|sn_RA_rmz_yan.dds|sn_RA_rmz_kay.dds
+30757|5004|3|Hayalet|sn_RA_aug_ghost.dds|45|tk_yan.dds|sn_RA_trans_efekt.dds
+31159|5112|4|Futbol|sn_RA_AUG_euro.dds|16||
+31341|5137|3|Redfade|sn_RA_AUG_rf.dds|45||sn_RA_rf_kay.dds
+31361|5157|3|Alpha|sn_RA_AUG_alpha.dds|45||sn_RA_rf_kay.dds
+31382|5178|5|Racer Sarı||112||
+32436|5383|3|Lolipop|sn_RA_AUG_rnbw.dds|43||
+32457|5419|3|Red Skull|sn_RA_AUG_rdsk.dds|45|sn_RA_ter_yan.dds|sn_RA_rdsk_kay.dds
+32478|5440|3|Tekno|sn_RA_AUG_rc.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+32506|5463|5|On Bir Ay Kırmızı||45||
+32707|5501|3|Şakacı|sn_RA_AUG_joker.dds|45||fb3_kay.dds
+32765|5566|6|Siha|sn_RA_AUG_siha.dds|37||
+32988|5746|6|Gotik|sn_RA_AUG_gotik.dds|33||
+33256|5828|3|Festival|sn_RA_aug_art.dds|23||
+33258|5830|3|Boyut|sn_RA_aug_decima.dds|23||
+33281|5853|3|Karnaval|sn_RA_aug_dream.dds|23||
+33304|5876|3|Mağma|sn_RA_aug_fire_b.dds|23||
+33329|5911|4|Terminatör Mavi||87||
+33683|5982|3|Kurabiye|sn_RA_aug_bread.dds|37||
+33729|6122|6|Ark|sn_RA_AUG_iron.dds|119||
+35482|6326|5|22 Rek. İlkB. Şamp.||23||
+35485|6329|5|21 Rek. Kış Lideri||23||
+35923|6329|5|22 Rek. İlkB. Lideri||23||
+35926|6624|4|Sokak|sn_RA_AUG_sokak.dds|23||
+36176|6702|4|Terminatör Turuncu||87||
+36490|6743|6|Siha Siyah||37||
+36683|6770|6|Siha Turkuaz||37||
+36876|6797|5|Siha Sarı||37||
+37517|7009|4|Dehşet|sn_RA_aug_horror.dds|45|sn_RA_aug_horror_yan.dds|
+37980|7094|5|Transform Mavi|sn_RA_AUG_trans_B.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt_G.dds
+38120|7118|4|Transform Turuncu||59||
+38533|7163|5|Arjantin||23||
+38534|7164|5|Brezilya||23||
+38535|7165|5|Fransa||23||
+38536|7166|5|Almanya||23||
+38537|7167|5|İran||23||
+38562|7216|4|Cartoon|sn_RA_aug_car.dds|121||
+38995|7292|6|Son Samuray|sn_RA_AUG_samu.dds|55||
+39398|7351|4|Kar|sn_RA_AUG_snow.dds|23||
+39596|7402|3|Türkiye|sn_RA_aug_fltr.dds|23||
+39600|7406|5|Yunanistan||23||
+39625|7434|4|Kristal|sn_RA_AUG_crystal.dds|45|sn_RA_crystal_yan.dds|
+39811|7492|6|Altın Ustası|sn_RA_AUG_goldfo.dds|23||
+40218|7608|4|Yeşil Kristal|sn_RA_AUG_crystalg.dds|45|sn_RA_crystalg_yan.dds|
+40406|7637|6|Gümüş Ustası|sn_RA_AUG_silfo.dds|23||
+41465|7719|5|Hırvatistan||23||
+41469|7723|5|Polonya||23||
+41477|7745|5|Azerbaycan||23||
+41804|7967|6|Reaktör|sn_RA_AUG_reak.dds|45||sn_RA_reak_kay.dds
+41967|7995|4|Siber Güç|sn_RA_AUG_cforce.dds|126||sn_RA_cforce_kay.dds
+42256|8114|6|Mor Reaktör|sn_RA_AUG_reakp.dds|45||sn_RA_reak_kay.dds
+42408|8141|4|Beyaz Güç|sn_RA_AUG_wforce.dds|128||sn_RA_cforce_kay.dds
+42706|8198|5|Nemesis||129||
+42832|8259|4|Oni|sn_RA_AUG_oni.dds|45|sn_RA_AUG_oni_yan.dds|
+42965|8287|6|İstila|sn_RA_AUG_ist.dds|129||
+43232|8368|6|Mavi İstila|sn_RA_AUG_bist.dds|129||
+43553|8421|4|Hanya|sn_RA_AUG_hanya.dds|45|sn_RA_AUG_hanya_yan.dds|
+43851|8512|6|Koleksiyoncu|sn_RA_AUG_col.dds|45|sn_RA_AUG_col_yan.dds|
+44014|8539|4|Pow|sn_RA_AUG_pow.dds|121||
+44515|8611|4|Pembe Pow|sn_RA_AUG_powp.dds|121||
+44696|8666|5|VIP||23||
+44701|8673|6|Memories|sn_RA_AUG_hat.dds|45|sn_RA_hat_yan.dds|
+44888|8731|3|Kurt|sn_RA_aug_wolf.dds|45||sn_MK_wolf_kay.dds
+44920|8741|4|Zifiri|sn_RA_AUG_blk.dds|43||
+45081|8776|6|Haberci|sn_RA_AUG_rep.dds|129||
+45489|8863|4|Dore||130||
+45647|8902|6|Serap|sn_RA_AUG_repb.dds|129||
+46020|8881|5|100. Yıl||23||
+46084|9059|4|Lunar|sn_RA_AUG_lun.dds|43||
+46241|9103|6|Onyx|sn_RA_AUG_onyx.dds|23||
+46755|9154|4|Lunar Beyaz|sn_RA_AUG_lunw.dds|43||
+46915|9182|6|Florit||23||
+47234|9308|4|Trickshot|sn_RA_AUG_tric.dds|121||
+47428|9392|6|Prime|sn_RA_AUG_prim.dds|94||ice_normalmap.dds
+47632|9487|6|Predator|sn_RA_AUG_pred.dds|94||ice_normalmap.dds
+47822|9515|4|Pink Trickshot|sn_RA_AUG_tricb.dds|121||
+48369|9607|5|Rek. Lider|sn_RA_AUG_rlead.dds|43||
+48402|9614|5|Rek. Şampiyon|sn_RA_AUG_rchamp.dds|43||
+48435|9621|5|TDM Lider|sn_RA_AUG_tlead.dds|43||
+48468|9628|5|TDM Şampiyon|sn_RA_AUG_tchamp.dds|43||
+48580|9659|4|Medic|sn_RA_AUG_medic.dds|43||
+48757|9689|6|Ivy|sn_RA_AUG_ivy.dds|129||
+49016|9852|4|Mavi Medic|sn_RA_AUG_medicb.dds|43||
+49193|9882|6|Beyaz Ivy|sn_RA_AUG_ivyw.dds|129||
+50889|10094|6|Muhafız|sn_RA_AUG_guard.dds|130||
+51137|10171|6|Yeşil Muhafız|sn_RA_AUG_guardg.dds|130||
+51327|10199|4|Porselen|sn_RA_AUG_por.dds|43||
+53626|10389|6|Komedyen|sn_RA_AUG_cmdy.dds|128||sn_RA_cmdy_kay.dds
+53815|10418|4|P. Porselen|sn_RA_AUG_porp.dds|43||
+54443|10567|5|Mor Ateş|sn_RA_aug_pfire.dds|43||
+54446|10570|5|Teşkilat|sn_RA_aug_tesk.dds|43||
+54456|10576|6|Neon Komedyen|sn_RA_AUG_cmdyn.dds|128||sn_RA_cmdy_kay.dds
+55232|10688|6|Kaos|sn_RA_AUG_chaos.dds|43||
+55677|10811|6|Mavi Kaos|sn_RA_AUG_chaosb.dds|43||
+56818|10956|6|8Bit|sn_RA_AUG_8bit.dds|45||sn_8bit_kay.dds
+57009|10986|4|Pop|sn_RA_AUG_pop.dds|128||sn_RA_pop_kay.dds
+57162|11122|6|8Bit Gri|sn_RA_AUG_8bitGri.dds|45||sn_8bitGri_kay.dds
+57353|11163|4|Pop Mor||128||
+57426|11239|6|8Bit Mavi|sn_RA_AUG_8bitMvi.dds|45||sn_8bitMvi_kay.dds
+57618|11270|6|8Bit Siyah|sn_RA_AUG_8bitSyh.dds|45||sn_8bitSyh_kay.dds
+58013|11336|5|10. Yıl|sn_RA_aug_10year.dds|45|sn_RA_aug_10year_yan.dds|sn_RS_10year_kay.dds
+58020|11439|6|Şanslı Balık|sn_RA_AUG_lucky.dds|134|water_reflect.dds|
+58237|11471|5|Zula 2025|sn_RA_aug_z2025v1.dds|94||ice_normalmap.dds
+58243|11477|5|Zula 2025||43||
+58374|11586|6|Şanslı Balık M.|sn_RA_AUG_deep.dds|134|water_reflect.dds|
+58589|11633|6|Şanslı Balık K.|sn_RA_AUG_piranha.dds|134|water_reflect.dds|
+58830|11677|6|Şanslı Balık S.|sn_RA_AUG_trap.dds|134|water_reflect.dds|
+59194|11780|6|Lanet|sn_RA_AUG_curse.dds|23||
+59298|11798|3|Pinky|sn_RA_AUG_pink.dds|43||
+59488|11861|5|Kıvılcım|sn_RA_AUG_spark.dds|94||
+59494|11867|5|Statik|sn_RA_AUG_static.dds|94||
+60282|11926|6|Lanet Siyah|sn_RA_AUG_curseb.dds|23||
+60384|11943|6|Lanet Gri|sn_RA_AUG_curseg.dds|23||
+60486|11960|6|Lanet Mavi|sn_RA_AUG_cursedb.dds|23||
+60588|11977|6|Lanet Kırmızı|sn_RA_AUG_curser.dds|23||
+60731|12005|3|Pinky Mavi|sn_RA_AUG_blue.dds|43||
+60921|12039|3|Pinky Sarı|sn_RA_AUG_yellow.dds|43||
+61152|12267|6|Obsidyen|sn_RA_AUG_obs.dds|45||sn_curse_kay.dds
+62019|12295|6|Yeşil Obsidyen|sn_RA_AUG_obsg.dds|45||sn_obsg_kay.dds
+62185|12367|6|Sarı Obsidyen|sn_RA_AUG_obsy.dds|45||sn_obsy_kay.dds
+62281|12383|6|Siyah Obsidyen|sn_RA_AUG_obsb.dds|45||sn_obsb_kay.dds
+65573|13413|5|ZSL Sezon 6|sn_RS_AUG_zsl26.dds|43||
+66193|13580|5|Gök Ejderi|sn_RA_aug_skydra.dds|43||
+67240|14005|5|Kolombiya|sn_RA_aug_flcol.dds|23||
+67241|14006|5|İngiltere|sn_RA_aug_fleng.dds|23||
+67242|14007|5|Meksika|sn_RA_aug_flmex.dds|23||
+67243|14008|5|Portekiz|sn_RA_aug_flpor.dds|23||
+67244|14009|5|İspanya|sn_RA_aug_flesp.dds|23||
+68398|14359|4|Kartel|sn_RA_aug_cartel.dds|43||
+68407|14360|6|Black Widow|sn_RA_aug_bwidow.dds|45|sn_RA_aug_bwidow_yan.dds|
+68428|14450|6|Yeşil B. Widow|sn_RA_aug_bwg.dds|45|sn_RA_aug_bwg_yan.dds|
+68568|14473|6|Turkuaz B. Widow|sn_RA_aug_bwt.dds|45|sn_RA_aug_bwt_yan.dds|
+68708|14496|6|Turuncu B. Widow|sn_RA_aug_bwo.dds|45|sn_RA_aug_bwo_yan.dds|
+68848|14519|4|Kara Kartel|sn_RA_aug_carn.dds|43||
+68969|14542|5|Hiçlik||45||
+69512|14628|6|Bozkurt|sn_RA_aug_bkurt.dds|128|sn_RA_bkurt_yan.dds|
+69633|14650|4|DJ|sn_RA_aug_dj.dds|43||
+69843|14760|6|Alev Bozkurt|sn_RA_aug_bkurta.dds|87|sn_RA_bkurta_yan.dds|
+69963|14782|6|Kızıl Bozkurt|sn_RA_aug_bkurtk.dds|87|sn_RA_bkurtk_yan.dds|
+70083|14804|6|Safir Bozkurt|sn_RA_aug_bkurts.dds|87|sn_RA_bkurts_yan.dds|
+70203|14826|4|DJ Frost|sn_RA_aug_djf.dds|43||
+70327|14893|4|N. City|sn_RA_aug_ncity.dds|43||
+70442|14913|6|N. Glitch|sil_RA_aug_nglitch.dds|45||sn_RA_nglitch_kay.dds
+70612|15014|6|Siyah N. Glitch||45||
+70735|15036|6|Sarı N. Glitch||45||
+70858|15058|6|Yeşil N. Glitch||45||
+70982|15088|4|Yeşil N. City||43||
+71204|15193|4|Turuncu N. City||43||
+71288|15214|4|Mor N. City||43||
+W|66|2|M6A2|sil_RA_m6a2|sil_RA_m6a2_fps.mdl
+52|206|0|Varsayilan|sil_RA_m6a2.dds|23||
+153|209|0|Kanuni||23||
+15260|1394|3|Altın|sil_RA_m6a2_gold.dds|55||
+15261|1395|2|Gümüş||56||
+16836|1697|3|Sultan|sn_ra_m468_royal.dds|44||
+16848|1698|3|Raptor|sn_RA_M468_raptor.dds|46|sn_RA_M468_raptor_yan.dds|sn_raptor_efekt.dds
+16861|1699|3|Mekatronik|sn_ra_m468_sci.dds|45|32_bw.dds|sn_ps_90_sci_kay.dds
+16873|1700|3|Kabus|sn_ra_m468_nightm.dds|45|sn_ra_m468_nightm_yan.dds|
+16884|1701|3|Kabus|sn_ra_m468_kabus.dds|45|sn_ra_m468_kabus_yan.dds|
+17247|1891|3|Horoz|sn_RA_m468_rooster.dds|45||sn_rs_200_rooster_kay.dds
+18144|2011|3|Korsan|sn_RA_m468_korsan.dds|45||sn_korsan_kay.dds
+18403|2066|3|Cehennem|sil_RA_m468_hell.dds|61|sil_RA_m468_hell_s.dds|sil_RA_m468_hell_s.dds
+18496|2106|0|Nar||23||
+18504|2114|0|Karpuz||23||
+18583|2127|3|Zehir|sn_RA_m468_zehir.dds|45||sn_ra_47_zehir_lav.dds
+18602|2149|0|Red Limited||23||
+18616|2164|5|2019||23||
+18617|2165|0|Dijital Sarı||23||
+18618|2166|0|Dijital Mor||23||
+18619|2167|0|Yeşil Ok||23||
+18620|2168|0|Kırmızı Ok||23||
+18621|2169|0|Mavi Ok||23||
+18669|2194|3|Köpek Balığı|sil_RA_m468_shark.dds|60|causticAB.dds|
+18973|2232|3|Graffiti|sil_RA_m468_graf.dds|23||
+19286|2342|5|Sevgililer Günü 19||45||
+19340|2373|3|Osmanlı|sn_RA_m468_otto.dds|83|sn_RA_m468_otto_yan.dds|sn_RS_otto_kay.dds
+19664|2474|3|Truva|sn_RA_m468_troy.dds|45|sn_RA_troy_yan.dds|sn_RA_troy_kay.dds
+19944|2516|3|Trex|sn_RA_m468_trex.dds|23||
+19970|2542|0|Samuray||23||
+20364|2617|4|Terminatör|sn_RA_m468_ter.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+20441|2670|3|Neon|sn_RA_m468_neon.dds|45|sn_RS_neon_yan.dds|tk_kay.dds
+22136|2938|3|Oyuncak|sn_RA_m468_toy.dds|89|sn_RA_toy_yan.dds|sn_RA_toy_kay.dds
+22620|3029|3|Çukur|sn_RA_m468_cukur.dds|45|sn_RA_cukur_yan.dds|gs3_kay.dds
+22677|3123|3|Çukur|sn_RA_m468_ckr2.dds|23||
+23052|3078|3|Atlantis|sn_RA_m468_aqua.dds|60||
+23079|3125|4|Transform||59||
+23303|3204|3|Dolunay|sn_RA_m468_hw19.dds|45|sn_RA_hw19_yan.dds|sn_RA_hw19_kay.dds
+23325|3238|3|Yıldırım||45||
+23673|3238|3|Ejderha||45||
+24377|3327|5|Yeni Yıl 20|sn_RA_m468_ny20.dds|95||sn_RA_ny_efkt.dds
+25124|3634|3|SK_Achaemen_M6LWRC||71||
+27910|4230|4|Galaktik|sn_RA_m468_frozen.dds|94||ice_normalmap.dds
+28123|4296|3|Hayalet|sn_RA_m468_ghost.dds|45|tk_yan.dds|sn_RA_trans_efekt.dds
+28894|4572|4|Transform Kırmızı|sn_RS_m468_trans_R.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+28983|4571|4|Transform Yeşil|sn_RS_m468_trans_G.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+29906|4640|6|Racer|sn_RA_m468_ferro.dds|112|sn_RA_ter_efekt.dds|sn_RA_ferro_kay.dds
+30043|4738|5|Katana||45||
+30065|4762|3|Zümrüt|sn_RA_m468_zumrut.dds|55||
+30066|4763|3|Safir|sn_RA_m468_safir.dds|55||
+30067|4764|3|Yakut|sn_RA_m468_yakut.dds|55||
+30383|4852|6|Çanakkale|sn_RA_m468_trelit.dds|113|dalgalanmaAB.dds|
+30526|4907|3|Zula Coin|sn_RA_m468_za.dds|45||sn_korsan_kay.dds
+30596|4931|6|On Bir Ay|sn_RA_m468_rmz.dds|45|sn_RA_rmz_yan.dds|sn_RA_rmz_kay.dds
+31163|5116|4|Futbol|sn_RA_m468_euro.dds|16||
+31349|5145|3|Redfade|sn_RA_m468_rf.dds|45||sn_RA_rf_kay.dds
+31369|5165|3|Alpha|sn_RA_m468_alpha.dds|45||sn_RA_rf_kay.dds
+31631|5207|5|Racer Sarı||112||
+32427|5374|3|Sihir|sn_RA_m468_magic.dds|45|tk_yan.dds|sn_RA_frozen_kay.dds
+32448|5395|3|Lolipop|sn_RA_m468_rnbw.dds|43||
+32469|5431|3|Red Skull|sn_RA_m468_rdsk.dds|45|sn_RA_ter_yan.dds|sn_RA_rdsk_kay.dds
+32490|5452|3|Tekno|sn_RA_m468_rc.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+32561|5468|5|On Bir Ay Kırmızı||45||
+32737|5531|3|Şakacı|sn_RA_m468_joker.dds|45||fb3_kay.dds
+32770|5571|6|Siha|sn_RA_m468_siha.dds|37||
+32993|5751|6|Gotik|sn_RA_m468_gotik.dds|33||
+33276|5848|3|Boyut|sn_RA_m468_decima.dds|23||
+33299|5871|3|Karnaval|sn_RA_m468_dream.dds|23||
+33342|5924|4|Terminatör Mavi||87||
+33657|5956|3|Festival|sn_RA_m468_art.dds|23||
+33678|5977|3|Mağma|sn_RA_m468_fireb.dds|23||
+33701|6000|3|Kurabiye|sn_RA_m468_bread.dds|37||
+33734|6134|6|Ark|sn_RA_m468_iron.dds|119||
+35931|6629|4|Sokak|sn_RA_m468_sokak.dds|23||
+36189|6715|4|Terminatör Turuncu||87||
+36495|6748|6|Siha Siyah||37||
+36688|6775|6|Siha Turkuaz||37||
+36881|6802|5|Siha Sarı||37||
+37532|7024|4|Dehşet|sn_RA_m6a2_horror.dds|45|sn_RA_m6a2_horror_yan.dds|
+38082|7115|5|Transform Mavi|sn_RA_m468_trans_B.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+38222|7139|4|Transform Turuncu||59||
+38569|7223|4|Cartoon|sn_RA_m468_car.dds|121||
+39000|7297|6|Son Samuray|sn_RA_m468_samu.dds|55||
+W|67|2|FAMAS|sil_RA_FAMAS|sil_RA_FAMAS_fps.mdl
+53|100|0|Varsayilan|sil_RA_FAMAS.dds|23||
+5112|727|0|Kamuflaj||23||
+5113|728|0|Askeri Kamuflaj||23||
+5114|729|0|Çamur||23||
+5115|730|0|Kış Askeri||23||
+5116|731|0|Kahverengi||23||
+5117|732|0|Saf Kırmızı||23||
+5118|733|0|Saf Mavi||23||
+5119|734|0|Saf Sarı||23||
+5120|735|0|Saf Yeşil||23||
+5121|736|3|Tehlike||45||
+5308|844|0|Gökkuşağı||23||
+11091|1034|5|IDCGames||23||
+15262|1396|3|Altın|sil_RA_FAMAS_gold.dds|55||
+15263|1397|2|Gümüş||56||
+37523|7015|4|Dehşet|sn_RA_famas_horror.dds|45|sn_RA_famas_horror_yan.dds|
+W|68|2|ARX 160|sil_RA_ARX160|sil_RA_ARX160_fps.mdl
+54|159|0|Varsayilan|sil_RA_ARX160.dds|18||
+142|268|3|Ejder|sil_RA_ARX160R3_S1.dds|45|sil_RA_ARX160R3_S1_sus.dds|sil_RA_ARX160R3_S1_lav.dds
+5122|737|0|Kamuflaj||23||
+5123|738|0|Çamur||23||
+5124|739|0|Askeri Kamuflaj||23||
+5125|740|0|Kahverengi||23||
+5126|741|0|Kış Askeri||23||
+5127|742|0|Turuncu Benek||23||
+5128|743|0|Mavi Benek||23||
+5129|744|0|Kırmızı Benek||23||
+5130|745|5|Meksika|sn_RA_arx_mexico.dds|23||
+37799|7051|4|Dehşet|sn_RA_arx_horror.dds|45|sn_RA_arx_horror_yan.dds|
+W|83|2|HK417 M|sil_RA_hk417_m|sil_RA_hk417_m_fps.mdl
+68|88|0|Varsayilan|sil_RA_hk417_m.dds|23||
+13791|1322|3|Raptor|sn_RA_HK417_raptor.dds|46|sn_RA_HK417_raptor_yan.dds|sn_raptor_efekt.dds
+15276|1410|3|Altın|sil_RA_hk417_gold.dds|55||
+15277|1411|2|Gümüş||56||
+15598|1506|4|Transform|sn_RA_HK417_trans.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+15860|1575|0|Kaplan||23||
+18141|2008|3|Korsan|sn_RA_hk417_korsan.dds|45||sn_korsan_kay.dds
+18401|2063|3|Cehennem|sn_RA_hk417_hell.dds|61|sn_RA_hk417_hell_s.dds|sn_RA_hk417_hell_s.dds
+18497|2107|0|Nar||23||
+18505|2115|0|Karpuz||23||
+18663|2188|3|Köpek Balığı|sn_RA_hk417_shark.dds|60|causticAB.dds|
+18967|2226|3|Graffiti|sn_RA_hk417_graf.dds|23||
+19334|2367|3|Osmanlı|sn_RA_hk417_otto.dds|83|sn_RA_hk417_otto_yan.dds|sn_RS_otto_kay.dds
+19658|2468|3|Truva|sn_RA_hk417_troy.dds|45|sn_RA_troy_yan.dds|sn_RA_troy_kay.dds
+19938|2510|3|Trex|sn_RA_hk417_trex.dds|23||
+19964|2536|0|Samuray||23||
+20064|2592|4|Terminatör|sn_RA_hk417_ter.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+20442|2671|3|Neon|sn_RA_hk417_neon.dds|45|sn_RS_neon_yan.dds|tk_kay.dds
+20880|2745|3|Horoz|sn_RA_hk417_rooster.dds|45||sn_rs_200_rooster_kay.dds
+21068|2795|3|Yıldırım|sn_RA_hk417_yld.dds|45|sn_RA_hk417_yld_yan.dds|sil_RS_CHEYTAC_S1_blt.dds
+21078|2804|3|Zehir|sn_RA_hk417_zehir.dds|45||sn_ra_47_zehir_lav.dds
+21372|2839|3|Mekatronik|sn_RA_hk417_sci.dds|45|32_bw.dds|sn_ps_90_sci_kay.dds
+21468|2847|3|Kabus|sn_RA_hk417_kabus.dds|45|sn_RA_hk417_kabus_yan.dds|
+21469|2847|3|Kabus|sn_RA_hk417_nightm.dds|45|sn_RA_hk417_nightm_yan.dds|
+21692|2897|3|Ejder|sn_RA_hk417_ejder.dds|45|sn_RA_hk417_ejder_sus.dds|sil_RA_ARX160R3_S1_lav.dds
+22122|2924|3|Oyuncak|sn_RA_hk417_toy.dds|89|sn_RA_toy_yan.dds|sn_RA_toy_kay.dds
+22607|3016|3|Çukur|sn_RA_hk417_cukur.dds|45|sn_RA_cukur_yan.dds|gs3_kay.dds
+22678|3103|3|Çukur|sn_RA_hk417_ckr2.dds|23||
+23039|3065|3|Atlantis|sn_RA_hk417_aqua.dds|60||
+23290|3191|3|Dolunay|sn_RA_hk417_hw19.dds|45|sn_RA_hw19_yan.dds|sn_RA_hw19_kay.dds
+24364|3314|5|Yeni Yıl 20|sn_RA_hk417_ny20.dds|95||sn_RA_ny_efkt.dds
+25117|3627|3|SK_Achaemen_HK417Pro||71||
+27837|4223|4|Galaktik|sn_RA_hk417_frozen.dds|94||ice_normalmap.dds
+28121|4294|3|Zula Coin|sn_RA_hk417_za.dds|45||sn_korsan_kay.dds
+28130|4321|3|Türkiye|sn_RA_hk417_turk.dds|45|sn_RA_hw19_yan.dds|sn_RA_hw19_kay.dds
+28856|4533|4|Transform Kırmızı|sn_RS_hk417_trans_R.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+28945|4538|4|Transform Yeşil|sn_RS_hk417_trans_G.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+29655|4617|6|Racer|sn_RA_hk417_ferro.dds|112|sn_RA_ter_efekt.dds|sn_RA_ferro_kay.dds
+30416|4855|6|Çanakkale|sn_RA_hk417_trelit.dds|113|dalgalanmaAB.dds|
+30629|4934|6|On Bir Ay|sn_RA_hk417_rmz.dds|45|sn_RA_rmz_yan.dds|sn_RA_rmz_kay.dds
+30762|5009|3|Hayalet|sn_RA_hk417_ghost.dds|45|tk_yan.dds|sn_RA_trans_efekt.dds
+31165|5118|4|Futbol|sn_RA_hk417_euro.dds|16||
+31352|5148|3|Redfade|sn_RA_HK417_rf.dds|45||sn_RA_rf_kay.dds
+31372|5168|3|Alpha|sn_RA_HK417_alpha.dds|45||sn_RA_rf_kay.dds
+31388|5184|5|Racer Sarı||112||
+32447|5394|3|Lolipop|sn_RA_HK417_rnbw.dds|43||
+32468|5430|3|Red Skull|sn_RA_HK417_rdsk.dds|45|sn_RA_ter_yan.dds|sn_RA_rdsk_kay.dds
+32489|5451|3|Tekno|sn_RA_HK417_rc.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+32594|5471|5|On Bir Ay Kırmızı||45||
+32716|5510|3|Şakacı|sn_RA_HK417_joker.dds|45||fb3_kay.dds
+32718|5512|3|Sihir|sn_RA_HK417_magic.dds|45|tk_yan.dds|sn_RA_frozen_kay.dds
+32772|5573|6|Siha|sn_RA_hk417_siha.dds|37||
+32995|5753|6|Gotik|sn_RA_hk417_gotik.dds|33||
+33278|5850|3|Boyut|sn_RA_hk417_decima.dds|23||
+33301|5873|3|Karnaval|sn_RA_hk417_dream.dds|23||
+33317|5899|4|Terminatör Mavi||87||
+33659|5958|3|Festival|sn_RA_hk417_art.dds|23||
+33680|5979|3|Mağma|sn_RA_hk417_fireb.dds|23||
+33703|6002|3|Kurabiye|sn_RA_hk417_bread.dds|37||
+33736|6136|6|Ark|sn_RA_hk417_iron.dds|119||
+35933|6631|4|Sokak|sn_RA_hk417_sokak.dds|23||
+36164|6690|4|Terminatör Turuncu||87||
+36497|6750|6|Siha Siyah||37||
+36690|6777|6|Siha Turkuaz||37||
+36883|6804|5|Siha Sarı||37||
+37528|7020|4|Dehşet|sn_RA_hk417_horror.dds|45|sn_RA_hk417_horror_yan.dds|
+38044|7112|5|Transform Mavi|sn_RA_hk417_trans_B.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+38184|7136|4|Transform Turuncu||59||
+38567|7221|4|Cartoon|sn_RA_hk417_car.dds|121||
+39002|7299|6|Son Samuray|sn_RA_hk417_samu.dds|55||
+W|106|2|Fateh|sil_RA_Fateh|sil_RA_Fateh_fps.mdl
+13068|1285|0|Varsayilan|sil_RA_Fateh.dds|23||
+15280|1414|3|Altın|sil_RA_Fateh_gold.dds|55||
+15281|1415|2|Gümüş||56||
+15302|1436|0|Kamuflaj||23||
+15303|1437|0|Kırmızı||23||
+15304|1438|0|Yeşil||23||
+15305|1439|3|Kabus|sn_ra_fateh_nightm.dds|45|sn_ra_fateh_nightm_yan.dds|
+15306|1439|3|Kabus|sn_ra_fateh_kabus.dds|45|sn_ra_fateh_kabus_yan.dds|
+15307|1440|3|Mekatronik|sn_ra_fateh_sci.dds|45|32_bw.dds|sn_ps_90_sci_kay.dds
+15308|1441|3|Raptor|sn_ra_fateh_raptor.dds|46|sn_ra_fateh_raptor_yan.dds|sn_raptor_efekt.dds
+15610|1507|4|Transform|sn_RA_fateh_trans.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+15861|1576|0|Kaplan||23||
+17220|1843|3|Ejder|sn_RA_fateh_ejder.dds|45|sn_RA_fateh_ejder_sus.dds|sil_RA_ARX160R3_S1_lav.dds
+17234|1863|3|Yıldırım|sn_RA_fateh_yld.dds|45|sn_RA_fateh_yld_yan.dds|sil_RS_CHEYTAC_S1_blt.dds
+17251|1895|3|Horoz|sn_RA_fateh_rooster.dds|45||sn_rs_200_rooster_kay.dds
+17257|1933|5|Z.S.L S1||45||
+17262|1940|5|Z.I.C 18||45||
+17894|1973|3|Korku|sn_RA_fateh_hl18.dds|45|sn_RA_fateh_hl18_yan.dds|sn_RS_awp_hl18_kay.dds
+18137|2004|3|Korsan|sn_RA_fateh_korsan.dds|45||sn_korsan_kay.dds
+18190|2039|5|ZEPL 18||23||
+18398|2059|3|Cehennem|sn_RA_fateh_hell.dds|61|sn_RA_fateh_hell_s.dds|sn_RA_fateh_hell_s.dds
+18490|2098|5|ZSL Sezon 2||45||
+18498|2108|0|Nar||23||
+18506|2116|0|Karpuz||23||
+18578|2122|3|Zehir|sn_RA_fateh_zehir.dds|45||sn_ra_47_zehir_lav.dds
+18658|2183|3|Köpek Balığı|sn_RA_fateh_shark.dds|60|causticAB.dds|
+18962|2221|3|Graffiti|sn_RA_fateh_graf.dds|23||
+19329|2362|3|Osmanlı|sn_RA_fateh_otto.dds|83|sn_RA_fateh_otto_yan.dds|sn_RS_otto_kay.dds
+19653|2463|3|Truva|sn_RA_fateh_troy.dds|45|sn_RA_troy_yan.dds|sn_RA_troy_kay.dds
+19933|2505|3|Trex|sn_RA_fateh_trex.dds|23||
+19959|2531|0|Samuray||23||
+20076|2593|4|Terminatör|sn_RA_fateh_ter.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+20412|2641|3|Neon|sn_RA_fateh_neon.dds|45|sn_RS_neon_yan.dds|tk_kay.dds
+22143|2945|3|Oyuncak|sn_RA_fateh_toy.dds|89|sn_RA_toy_yan.dds|sn_RA_toy_kay.dds
+22627|3036|3|Çukur|sn_RA_fateh_cukur.dds|45|sn_RA_cukur_yan.dds|gs3_kay.dds
+22650|3096|3|Çukur|sn_RA_fateh_ckr2.dds|23||
+23059|3085|3|Atlantis|sn_RA_fateh_aqua.dds|60||
+23310|3211|3|Dolunay|sn_RA_fateh_hw19.dds|45|sn_RA_hw19_yan.dds|sn_RA_hw19_kay.dds
+24384|3334|5|Yeni Yıl 20|sn_RA_fateh_ny20.dds|95||sn_RA_ny_efkt.dds
+25112|3622|3|SK_Achaemen_Fateh||71||
+27777|4219|4|Galaktik|sn_RA_fateh_frozen.dds|94||ice_normalmap.dds
+28127|4318|3|Türkiye|sn_RA_fateh_turk.dds|45|sn_RA_hw19_yan.dds|sn_RA_hw19_kay.dds
+33318|5900|4|Terminatör Mavi||87||
+36165|6691|4|Terminatör Turuncu||87||
+W|109|2|Khaybar|sil_RA_Khaybar|sil_RA_Khaybar_fps.mdl
+13070|1286|0|Varsayilan|sil_RA_Khaybar.dds|23||
+15282|1416|3|Altın|sil_RA_Khaybar_gold.dds|55||
+15283|1417|2|Gümüş||56||
+15622|1508|4|Transform|sn_RA_Khaybar_trans.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+W|115|2|MPT-76|sil_RA_MPT76|sil_RA_MPT76_fps.mdl
+90|216|0|Varsayilan|sil_RA_MPT76.dds|23||
+154|263|0|Samba||23||
+155|220|3|Türkiye|sil_RA_MPT76_S2.dds|23||
+156|218|0|Fırtına||23||
+2402|435|0|Mavi Mor||23||
+2403|436|0|Çamur||23||
+2404|437|0|Mavi Kanal||23||
+2405|438|0|Dijital Mor||23||
+2406|439|0|Dijital Sarı||23||
+2407|440|0|Paslı||23||
+2408|441|0|Paslı 2||23||
+2409|443|0|Mavi Ok||23||
+2410|444|0|Kırmızı Ok||23||
+2411|445|0|Yeşil Ok||23||
+2412|446|0|Siyah Ok||23||
+2413|447|0|Mavi Beyaz||23||
+2414|448|0|Mavi Siyah||23||
+2415|449|0|Turuncu||23||
+2416|450|0|Kırmızı Şerit||23||
+2417|451|0|Yeşil Şerit||23||
+2418|452|0|Mavi Şerit||23||
+2419|453|0|Turuncu Şerit||23||
+2420|454|0|Duman||23||
+5694|879|3|Horoz|sn_RA_mpt_rooster.dds|45|sn_RA_mpt_rooster_yan.dds|sn_rs_200_rooster_kay.dds
+10912|1008|3|Sultan|sn_ra_mpt_royal.dds|44||
+11302|1051|3|Kabus|sn_ra_mpt_nightm.dds|45|sn_ra_mpt_nightm_yan.dds|
+11485|1078|3|Mekatronik|sn_ra_mpt_sci.dds|45|32_bw.dds|sn_ps_90_sci_kay.dds
+11645|1098|5|Brezilya||23||
+11646|1099|5|Avrupa||23||
+11647|1100|5|İran||23||
+11648|1101|5|Latin Amerika||23||
+11649|1102|5|Tayland||23||
+12478|1152|5|Filipinler||23||
+12485|1051|3|Kabus|sn_ra_mpt_kabus.dds|45|sn_ra_mpt_kabus_yan.dds|
+13792|1323|3|Raptor|sn_RA_MPT76_raptor.dds|46|sn_RA_MPT76_raptor_yan.dds|sn_raptor_efekt.dds
+15286|1420|3|Altın|sil_RA_MPT76_gold.dds|55||
+15287|1421|2|Gümüş||56||
+15634|1509|4|Transform|sn_RA_MPT76_trans.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+15862|1577|0|Kaplan||23||
+16416|1658|3|Galatasaray|sn_RA_MPT76_gs1.dds|23||
+16910|1727|3|Galatasaray|sn_RA_mpt_gs.dds|45||sn_RS_awp_gs_kay.dds
+16979|1755|3|Fenerbahçe|sn_RA_mpt76_fb.dds|23||
+17207|1828|3|Fenerbahçe|sn_RA_mpt76_fb2.dds|45||sn_fb2_efekt.dds
+17896|1975|3|Korku|sn_RA_mpt_hl18.dds|45|sn_RA_mpt_hl18_yan.dds|sn_RS_awp_hl18_kay.dds
+17901|1987|5|Şanlı Türkiye||23||
+18145|2012|3|Korsan|sn_RA_mpt76_korsan.dds|45||sn_korsan_kay.dds
+18404|2067|3|Cehennem|sn_RA_mpt76_hell.dds|61|sn_RA_mpt76_hell_s.dds|sn_RA_mpt76_hell_s.dds
+18584|2128|3|Zehir|sn_RA_mpt76_zehir.dds|45||sn_ra_47_zehir_lav.dds
+18603|2150|0|Red Limited||23||
+18671|2196|3|Köpek Balığı|sn_RA_mpt76_shark.dds|60|causticAB.dds|
+18975|2234|3|Graffiti|sn_RA_mpt76_graf.dds|23||
+19240|2263|3|Beşiktaş|sil_RA_MPT76_bjkn.dds|23||
+19252|2275|3|Beşiktaş|sn_RA_mpt_bjke.dds|63|sn_RS_awp_bjke_kay.dds|
+19264|2287|3|1907 Fenerbahçe|sn_RA_mpt_fb3.dds|45|fb3_yan.dds|fb3_kay.dds
+19276|2299|3|Galatasaray|sn_RA_mpt76_gs3.dds|71|gs3_yan.dds|gs3_kay.dds
+19342|2375|3|Osmanlı|sn_RA_mpt76_otto.dds|83|sn_RA_mpt76_otto_yan.dds|sn_RS_otto_kay.dds
+19666|2476|3|Truva|sn_RA_mpt76_troy.dds|45|sn_RA_troy_yan.dds|sn_RA_troy_kay.dds
+19946|2518|3|Trex|sn_RA_mpt76_trex.dds|23||
+19972|2544|0|Samuray||23||
+20100|2595|4|Terminatör|sn_RA_mpt76_ter.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+20423|2652|3|Neon|sn_RA_mpt76_neon.dds|45|sn_RS_neon_yan.dds|tk_kay.dds
+21069|2796|3|Yıldırım|sn_RA_mpt76_yld.dds|45|sn_RA_mpt76_yld_yan.dds|sil_RS_CHEYTAC_S1_blt.dds
+21694|2898|3|Ejder|sn_RA_mpt76_ejder.dds|45|sn_RA_mpt76_ejder_sus.dds|sil_RA_ARX160R3_S1_lav.dds
+22144|2946|3|Oyuncak|sn_RA_mpt76_toy.dds|89|sn_RA_toy_yan.dds|sn_RA_toy_kay.dds
+22628|3037|3|Çukur|sn_RA_mpt76_cukur.dds|45|sn_RA_cukur_yan.dds|gs3_kay.dds
+22660|3106|3|Çukur|sn_RA_mpt76_ckr2.dds|23||
+23060|3086|3|Atlantis|sn_RA_mpt76_aqua.dds|60||
+23311|3212|3|Dolunay|sn_RA_mpt76_hw19.dds|45|sn_RA_hw19_yan.dds|sn_RA_hw19_kay.dds
+24385|3335|5|Yeni Yıl 20|sn_RA_mpt76_ny20.dds|95||sn_RA_ny_efkt.dds
+25099|3605|5|Kadınlar Günü|sn_RA_mpt76_kg20.dds|95|sn_RS_neon_yan.dds|sn_ra_kg20_kay.dds
+25127|3637|3|SK_Achaemen_MPT76||71||
+25505|3716|5|ZSL Sezon 5||45||
+27958|4234|4|Galaktik|sn_RA_MPT76_frozen.dds|94||ice_normalmap.dds
+28104|4277|3|Kehribar|sn_RA_MPT76_amber.dds|45|fb3_yan.dds|sn_RS_awp_gs_kay.dds
+28118|4291|3|Şakacı|sn_RA_MPT76_joker.dds|45||fb3_kay.dds
+28133|4324|3|Türkiye|sn_RA_MPT76_turk.dds|45|sn_RA_hw19_yan.dds|sn_RA_hw19_kay.dds
+28907|4575|4|Transform Kırmızı|sn_RS_mpt76_trans_R.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+28996|4574|4|Transform Yeşil|sn_RS_mpt76_trans_G.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+29660|4622|6|Racer|sn_RA_MPT76_ferro.dds|112|sn_RA_ter_efekt.dds|sn_RA_ferro_kay.dds
+30031|4720|5|Sevgililer Günü 19||45||
+30039|4734|5|Katana||45||
+30056|4753|3|Zümrüt|sn_RA_mpt76_zumrut.dds|55||
+30057|4754|3|Safir|sn_RA_mpt76_safir.dds|55||
+30058|4755|3|Yakut|sn_RA_mpt76_yakut.dds|55||
+30394|4853|6|Çanakkale|sn_RA_MPT76_trelit.dds|113|dalgalanmaAB.dds|
+30607|4932|6|On Bir Ay|sn_RA_MPT76_rmz.dds|45|sn_RA_rmz_yan.dds|sn_RA_rmz_kay.dds
+31173|5126|4|Futbol|sn_RA_MPT76_euro.dds|16||
+31355|5151|3|Redfade|sn_RA_MPT76_rf.dds|45||sn_RA_rf_kay.dds
+31375|5171|3|Alpha|sn_RA_MPT76_alpha.dds|45||sn_RA_rf_kay.dds
+31393|5189|5|Racer Sarı||112||
+32441|5388|3|Lolipop|sn_RA_MPT76_rnbw.dds|43||
+32462|5424|3|Red Skull|sn_RA_MPT76_rdsk.dds|45|sn_RA_ter_yan.dds|sn_RA_rdsk_kay.dds
+32483|5445|3|Tekno|sn_RA_MPT76_rc.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+32572|5469|5|On Bir Ay Kırmızı||45||
+32721|5515|3|Hayalet|sn_RA_MPT76_ghost.dds|45|tk_yan.dds|sn_RA_trans_efekt.dds
+32731|5525|3|Sihir|sn_RA_MPT76_magic.dds|45|tk_yan.dds|sn_RA_frozen_kay.dds
+32780|5581|6|Siha|sn_RA_MPT76_siha.dds|37||
+33003|5761|6|Gotik|sn_RA_MPT76_gotik.dds|33||
+33263|5835|3|Boyut|sn_RA_mpt76_decima.dds|23||
+33286|5858|3|Karnaval|sn_RA_mpt76_dream.dds|23||
+33320|5902|4|Terminatör Mavi||87||
+33644|5943|3|Festival|sn_RA_mpt76_art.dds|23||
+33665|5964|3|Mağma|sn_RA_mpt76_fireb.dds|23||
+33688|5987|3|Kurabiye|sn_RA_mpt76_bread.dds|37||
+33744|6144|6|Ark|sn_RA_MPT76_iron.dds|119||
+35941|6639|4|Sokak|sn_RA_MPT76_sokak.dds|23||
+36167|6693|4|Terminatör Turuncu||87||
+36505|6758|6|Siha Siyah||37||
+36698|6785|6|Siha Turkuaz||37||
+36891|6812|5|Siha Sarı||37||
+37533|7025|4|Dehşet|sn_RA_mpt76_horror.dds|45|sn_RA_mpt76_horror_yan.dds|
+38095|7116|5|Transform Mavi|sn_RA_mpt76_trans_B.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+38235|7140|4|Transform Turuncu||59||
+38571|7225|4|Cartoon|sn_RA_mpt76_car.dds|121||
+39010|7307|6|Son Samuray|sn_RA_mpt76_samu.dds|55||
+39405|7358|4|Kar|sn_RA_MPT76_snow.dds|23||
+39629|7438|4|Kristal|sn_RA_MPT76_crystal.dds|45|sn_RA_crystal_yan.dds|
+39815|7496|6|Altın Ustası|sn_RA_MPT76_goldfo.dds|23||
+40222|7612|4|Yeşil Kristal|sn_RA_MPT76_crystalg.dds|45|sn_RA_crystalg_yan.dds|
+40410|7641|6|Gümüş Ustası|sn_RA_MPT76_silfo.dds|23||
+41808|7971|6|Reaktör|sn_RA_MPT76_reak.dds|45||sn_RA_reak_kay.dds
+41971|7999|4|Siber Güç|sn_RA_MPT76_cforce.dds|126||sn_RA_cforce_kay.dds
+42260|8118|6|Mor Reaktör|sn_RA_MPT76_reakp.dds|45||sn_RA_reak_kay.dds
+42412|8145|4|Beyaz Güç|sn_RA_MPT76_wforce.dds|128||sn_RA_cforce_kay.dds
+42836|8263|4|Oni|sn_RA_MPT76_oni.dds|45|sn_RA_MPT76_oni_yan.dds|
+42969|8291|6|İstila|sn_RA_MPT76_ist.dds|129||
+43236|8372|6|Mavi İstila|sn_RA_MPT76_bist.dds|129||
+43557|8425|4|Hanya|sn_RA_MPT76_hanya.dds|45|sn_RA_MPT76_hanya_yan.dds|
+43855|8515|6|Koleksiyoncu|sn_RA_MPT76_col.dds|45|sn_RA_MPT76_col_yan.dds|
+44018|8542|4|Pow|sn_RA_MPT76_pow.dds|121||
+44519|8615|4|Pembe Pow|sn_RA_MPT76_powp.dds|121||
+44705|8677|6|Memories|sn_RA_MPT76_hat.dds|45|sn_RA_hat_yan.dds|
+44924|8744|4|Zifiri|sn_RA_MPT76_blk.dds|43||
+45085|8779|6|Haberci|sn_RA_MPT76_rep.dds|129||
+45493|8866|4|Dore||130||
+45651|8905|6|Serap|sn_RA_MPT76_repb.dds|129||
+46021|8882|5|100. Yıl||23||
+46088|9062|4|Lunar|sn_RA_MPT76_lun.dds|43||
+46245|9106|6|Onyx|sn_RA_MPT76_onyx.dds|23||
+46759|9157|4|Lunar Beyaz|sn_RA_MPT76_lunw.dds|43||
+46919|9185|6|Florit||23||
+47238|9311|4|Trickshot|sn_RA_MPT76_tric.dds|121||
+47432|9395|6|Prime|sn_RA_MPT76_prim.dds|94||ice_normalmap.dds
+47636|9490|6|Predator|sn_RA_MPT76_pred.dds|94||ice_normalmap.dds
+47826|9518|4|Pink Trickshot|sn_RA_MPT76_tricb.dds|121||
+48374|9612|5|Rek. Lider|sn_RA_MPT76_rlead.dds|43||
+48407|9619|5|Rek. Şampiyon|sn_RA_MPT76_rchamp.dds|43||
+48440|9626|5|TDM Lider|sn_RA_MPT76_tlead.dds|43||
+48473|9633|5|TDM Şampiyon|sn_RA_MPT76_tchamp.dds|43||
+48584|9662|4|Medic|sn_RA_MPT76_medic.dds|43||
+48761|9692|6|Ivy|sn_RA_MPT76_ivy.dds|129||
+49020|9855|4|Mavi Medic|sn_RA_MPT76_medicb.dds|43||
+49197|9885|6|Beyaz Ivy|sn_RA_MPT76_ivyw.dds|129||
+50893|10098|6|Muhafız|sn_RA_MPT76_guard.dds|130||
+51141|10174|6|Yeşil Muhafız|sn_RA_MPT76_guardg.dds|130||
+51331|10202|4|Porselen|sn_RA_MPT76_por.dds|43||
+53629|10392|6|Komedyen|sn_RA_MPT76_cmdy.dds|128||sn_RA_cmdy_kay.dds
+53819|10421|4|P. Porselen|sn_RA_MPT76_porp.dds|43||
+54459|10579|6|Neon Komedyen|sn_RA_MPT76_cmdyn.dds|128||sn_RA_cmdy_kay.dds
+55234|10690|6|Kaos|sn_RA_MPT76_chaos.dds|43||
+55674|10808|5|Mor Ateş|sn_RA_mpt76_pfire.dds|43||
+55679|10813|6|Mavi Kaos|sn_RA_MPT76_chaosb.dds|43||
+56820|10958|6|8Bit|sn_RA_MPT76_8bit.dds|45||sn_8bit_kay.dds
+57010|10987|4|Pop|sn_RA_MPT76_pop.dds|128||sn_RA_pop_kay.dds
+57164|11124|6|8Bit Gri|sn_RA_MPT76_8bitGri.dds|45||sn_8bitGri_kay.dds
+57354|11164|4|Pop Mor||128||
+57428|11241|6|8Bit Mavi|sn_RA_MPT76_8bitMvi.dds|45||sn_8bitMvi_kay.dds
+57620|11272|6|8Bit Siyah|sn_RA_MPT76_8bitSyh.dds|45||sn_8bitSyh_kay.dds
+57811|11302|5|Teşkilat|sn_RA_MPT76_tesk.dds|43||
+58015|11338|5|10. Yıl|sn_RA_mpt76_10year.dds|45|sn_RA_mpt76_10year_yan.dds|sn_RS_10year_kay.dds
+58022|11441|6|Şanslı Balık|sn_RA_MPT76_lucky.dds|134|water_reflect.dds|
+58239|11473|5|Zula 2025|sn_RA_mpt76_z2025v1.dds|94||ice_normalmap.dds
+58245|11479|5|Zula 2025||43||
+58376|11588|6|Şanslı Balık M.|sn_RA_MPT76_deep.dds|134|water_reflect.dds|
+58591|11635|6|Şanslı Balık K.|sn_RA_MPT76_piranha.dds|134|water_reflect.dds|
+58832|11679|6|Şanslı Balık S.|sn_RA_MPT76_trap.dds|134|water_reflect.dds|
+59196|11782|6|Lanet|sn_RA_MPT76_curse.dds|23||
+59300|11800|3|Pinky|sn_RA_MPT76_pink.dds|43||
+59489|11862|5|Kıvılcım|sn_RA_MPT76_spark.dds|94||
+59495|11868|5|Statik|sn_RA_MPT76_static.dds|94||
+60284|11928|6|Lanet Siyah|sn_RA_MPT76_curseb.dds|23||
+60386|11945|6|Lanet Gri|sn_RA_MPT76_curseg.dds|23||
+60488|11962|6|Lanet Mavi|sn_RA_MPT76_cursedb.dds|23||
+60590|11979|6|Lanet Kırmızı|sn_RA_MPT76_curser.dds|23||
+60733|12007|3|Pinky Mavi|sn_RA_MPT76_blue.dds|43||
+60923|12041|3|Pinky Sarı|sn_RA_MPT76_yellow.dds|43||
+61153|12268|6|Obsidyen|sn_RA_MPT76_obs.dds|45||sn_curse_kay.dds
+62020|12296|6|Yeşil Obsidyen|sn_RA_MPT76_obsg.dds|45||sn_obsg_kay.dds
+62186|12368|6|Sarı Obsidyen|sn_RA_MPT76_obsy.dds|45||sn_obsy_kay.dds
+62282|12384|6|Siyah Obsidyen|sn_RA_MPT76_obsb.dds|45||sn_obsb_kay.dds
+62485|12445|5|Aurora|sn_RA_MPT76_aur.dds|43||
+62535|12461|6|Çark|sn_RA_MPT76_steam.dds|43||
+62643|12480|4|Çıkartma|sn_RA_MPT76_stick.dds|137||
+63097|12609|4|Mono Çıkartma|sn_RA_MPT76_stickb.dds|137||
+63198|12629|6|Mavi Çark|sn_RA_MPT76_steamb.dds|43||
+63298|12648|6|Mor Çark|sn_RA_MPT76_steamp.dds|43||
+63398|12667|6|Beyaz Çark|sn_RA_MPT76_steamw.dds|43||
+63851|13029|4|Hologram||137||
+63952|13049|6|Adalet|sn_RA_MPT76_just.dds|129||
+64322|13176|6|Yeşil Adalet||129||
+64422|13195|6|Kırmızı Adalet||129||
+64522|13214|6|Siyah Adalet|sn_RA_MPT76_justb.dds|129||
+64622|13233|4|Pembe Hologram||138||
+65373|13375|6|Tork|sn_RA_MPT76_torq.dds|43||
+65480|13393|4|Kar Kutusu|sn_RA_MPT76_sbox.dds|128||
+65593|13451|6|Sarı Tork|sn_RA_MPT76_torqy.dds|43||
+65692|13469|6|Siyah Tork|sn_RA_MPT76_torqb.dds|43||
+65791|13487|6|Mor Tork|sn_RA_MPT76_torqp.dds|43||
+65890|13505|4|Bordo Kar K.|sn_RA_MPT76_sboxbr.dds|128||
+65983|13523|4|Siyah Kar K.|sn_RA_MPT76_sboxb.dds|128||
+66076|13541|4|Pembe Kar K.|sn_RA_MPT76_sboxp.dds|128||
+66263|13722|6|Sakura|sn_RA_MPT76_sakura.dds|43||
+66378|13737|4|Vahşi Zümrüt|sn_RA_MPT76_efury.dds|43||
+66486|13835|6|Mavi Sakura|sn_RA_MPT76_sakurab.dds|43||
+66601|13850|4|Vahşi Yakut|sn_RA_MPT76_rfury.dds|43||
+66750|13902|6|Mor Sakura|sn_RA_MPT76_sakurap.dds|43||
+66868|13921|6|Beyaz Sakura|sn_RA_MPT76_sakuraw.dds|43||
+67014|13965|6|Cyber Kick|sn_RA_MPT76_ckick.dds|43||
+67143|13988|4|Altın Kupa|sn_RA_mpt76_gcup.dds|43||
+67268|14211|6|Beyaz Cyber Kick|sn_RA_MPT76_ckickw.dds|43||
+67395|14231|6|Kırmızı Cyber Kick|sn_RA_MPT76_ckickr.dds|43||
+67522|14251|6|Pembe Cyber Kick|sn_RA_MPT76_ckickp.dds|43||
+67651|14273|4|Siyah Altın Kupa|sn_RA_mpt76_gcupb.dds|43||
+68163|14317|4|Kartel|sn_RA_MPT76_cartel.dds|43||
+68274|14337|6|Black Widow|sn_RA_mpt76_bwidow.dds|45|sn_RA_mpt76_bwidow_yan.dds|
+68429|14451|6|Yeşil B. Widow|sn_RA_mpt76_bwg.dds|45|sn_RA_mpt76_bwg_yan.dds|
+68569|14474|6|Turkuaz B. Widow|sn_RA_mpt76_bwt.dds|45|sn_RA_mpt76_bwt_yan.dds|
+68709|14497|6|Turuncu B. Widow|sn_RA_mpt76_bwo.dds|45|sn_RA_mpt76_bwo_yan.dds|
+68851|14522|4|Kara Kartel|sn_RA_MPT76_carn.dds|43||
+69513|14629|6|Bozkurt|sn_RA_mpt76_bkurt.dds|128|sn_RA_bkurt_yan.dds|
+69634|14651|4|DJ|sn_RA_mpt76_dj.dds|43||
+69844|14761|6|Alev Bozkurt|sn_RA_mpt76_bkurta.dds|87|sn_RA_bkurta_yan.dds|
+69964|14783|6|Kızıl Bozkurt|sn_RA_mpt76_bkurtk.dds|87|sn_RA_bkurtk_yan.dds|
+70084|14805|6|Safir Bozkurt|sn_RA_mpt76_bkurts.dds|87|sn_RA_bkurts_yan.dds|
+70204|14827|4|DJ Frost|sn_RA_mpt76_djf.dds|43||
+70334|14900|4|N. City|sil_RA_mpt76_ncity.dds|43||
+70446|14916|6|N. Glitch|sn_RA_mpt76_nglitch.dds|45||sn_RA_nglitch_kay.dds
+70616|15017|6|Siyah N. Glitch||45||
+70739|15039|6|Sarı N. Glitch||45||
+70862|15061|6|Yeşil N. Glitch||45||
+70989|15095|4|Yeşil N. City||43||
+71211|15200|4|Turuncu N. City||43||
+71295|15221|4|Mor N. City||43||
+W|166|2|Groza|sil_RA_Groza|sil_RA_Groza_fps.mdl
+30756|5003|0|Varsayilan|sil_RA_groza.dds|23||
+30765|5016|4|Galaktik|sn_RA_groza_frozen.dds|94||ice_normalmap.dds
+30766|5017|4|Terminatör|sn_RA_groza_ter.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+30767|5018|3|Atlantis|sn_RA_groza_aqua.dds|60||
+30768|5019|3|Çukur|sn_RA_groza_ckr2.dds|23||
+30769|5020|3|Ejder|sn_RA_groza_ejder.dds|45|sn_RA_groza_ejder_sus.dds|sil_RA_ARX160R3_S1_lav.dds
+30770|5021|3|Altın|sn_RA_groza_gold.dds|55||
+30771|5022|3|Graffiti|sn_RA_groza_grafiti.dds|23||
+30772|5023|3|Cehennem|sn_RA_groza_hell.dds|61|sn_RA_m4_hell_s.dds|sn_RA_m4_hell_s.dds
+30773|5024|3|Dolunay|sn_RA_groza_hw19.dds|45|sn_RA_hw19_yan.dds|sn_RA_hw19_kay.dds
+30774|5025|3|Yıldırım|sn_RA_groza_yld.dds|45|sn_RA_groza_yld_yan.dds|sil_RS_CHEYTAC_S1_blt.dds
+30775|5026|3|Mekatronik|sn_RA_groza_sci.dds|45|32_bw.dds|sn_ps_90_sci_kay.dds
+30776|5027|3|Neon|sn_RA_groza_neon.dds|45|sn_RS_neon_yan.dds|tk_kay.dds
+30777|5028|3|Kabus|sn_RA_groza_kabus.dds|45|sn_RA_groza_kabus_yan.dds|
+30778|5029|3|Osmanlı|sn_RA_groza_otto.dds|83|sn_RA_groza_otto_yan.dds|sn_RS_otto_kay.dds
+30779|5030|3|Korsan|sn_RA_groza_korsan.dds|45||sn_korsan_kay.dds
+30780|5031|3|Zehir|sn_RA_groza_zehir.dds|45||sn_ra_47_zehir_lav.dds
+30781|5032|3|Raptor|sn_RA_groza_raptor.dds|46|sn_RS_steyr_raptor_yan.dds|sn_raptor_efekt.dds
+30782|5033|3|Horoz|sn_RA_groza_rooster.dds|45||sn_rs_200_rooster_kay.dds
+30783|5034|3|Sultan|sn_RA_groza_royal.dds|44||
+30784|5035|3|Köpek Balığı|sn_RA_groza_shark.dds|60|causticAB.dds|
+30785|5036|3|Oyuncak|sn_RA_groza_toy.dds|89|sn_RA_toy_yan.dds|sn_RA_toy_kay.dds
+30786|5037|3|Türkiye|sn_RA_groza_turk.dds|45|sn_RA_hw19_yan.dds|sn_RA_hw19_kay.dds
+30787|5038|4|Transform|sn_RA_groza_trans.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+30788|5039|3|Trex|sn_RA_groza_trex.dds|23||
+30789|5040|3|Truva|sn_RA_groza_troy.dds|45|sn_RA_troy_yan.dds|sn_RA_troy_kay.dds
+31080|5070|6|Racer|sn_RA_groza_ferro.dds|112|sn_RA_ter_efekt.dds|sn_RA_ferro_kay.dds
+31094|5071|6|Çanakkale|sn_RA_groza_trelit.dds|113|dalgalanmaAB.dds|
+31104|5072|6|On Bir Ay|sn_RA_groza_rmz.dds|45|sn_RA_rmz_yan.dds|sn_RA_rmz_kay.dds
+31174|5127|4|Futbol|sn_RA_groza_euro.dds|16||
+31646|5219|5|Racer Sarı||112||
+32675|5480|5|On Bir Ay Kırmızı||45||
+32725|5519|3|Şakacı|sn_RA_groza_joker.dds|45||fb3_kay.dds
+32727|5521|3|Zula Coin|sn_RA_groza_za.dds|45||sn_korsan_kay.dds
+32730|5524|3|Sihir|sn_RA_groza_magic.dds|45|tk_yan.dds|sn_RA_frozen_kay.dds
+32734|5528|3|Lolipop|sn_RA_groza_rnbw.dds|43||
+32760|5545|3|Hayalet|sn_RA_groza_ghost.dds|45|tk_yan.dds|sn_RA_trans_efekt.dds
+32781|5582|6|Siha|sn_RA_groza_siha.dds|37||
+32958|5603|3|Redfade|sn_RA_groza_rf.dds|45||sn_RA_rf_kay.dds
+32959|5604|3|Alpha|sn_RA_groza_alpha.dds|45||sn_RA_rf_kay.dds
+32960|5605|3|Red Skull|sn_RA_groza_rdsk.dds|45|sn_RA_ter_yan.dds|sn_RA_rdsk_kay.dds
+32961|5606|3|Tekno|sn_RA_groza_rc.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+33004|5762|6|Gotik|sn_RA_groza_gotik.dds|33||
+33264|5836|3|Boyut|sn_RA_groza_decima.dds|23||
+33287|5859|3|Karnaval|sn_RA_groza_dream.dds|23||
+33347|5929|4|Terminatör Mavi||87||
+33645|5944|3|Festival|sn_RA_groza_art.dds|23||
+33666|5965|3|Mağma|sn_RA_groza_fireb.dds|23||
+33689|5988|3|Kurabiye|sn_RA_groza_bread.dds|37||
+33745|6145|6|Ark|sn_RA_groza_iron.dds|119||
+35942|6640|4|Sokak|sn_RA_groza_sokak.dds|23||
+36192|6718|4|Terminatör Turuncu||87||
+36506|6759|6|Siha Siyah||37||
+36699|6786|6|Siha Turkuaz||37||
+36892|6813|5|Siha Sarı||37||
+37526|7018|4|Dehşet|sn_RA_groza_horror.dds|45|sn_RA_groza_horror_yan.dds|
+38265|7147|5|Transform Mavi|sn_RA_groza_trans_B.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+38385|7157|4|Transform Turuncu||59||
+38538|7168|5|Arjantin||23||
+38539|7169|5|Brezilya||23||
+38540|7170|5|Fransa||23||
+38541|7171|5|Almanya||23||
+38542|7172|5|İran||23||
+38565|7219|4|Cartoon|sn_RA_groza_car.dds|121||
+39011|7308|6|Son Samuray|sn_RA_groza_samu.dds|55||
+39399|7352|4|Kar|sn_RA_groza_snow.dds|23||
+39597|7403|3|Türkiye|sn_RA_groza_fltr.dds|23||
+39601|7407|5|Yunanistan||23||
+39630|7439|4|Kristal|sn_RA_GROZA_crystal.dds|45|sn_RA_crystal_yan.dds|
+39816|7497|6|Altın Ustası|sn_RA_GROZA_goldfo.dds|23||
+40223|7613|4|Yeşil Kristal|sn_RA_GROZA_crystalg.dds|45|sn_RA_crystalg_yan.dds|
+40411|7642|6|Gümüş Ustası|sn_RA_GROZA_silfo.dds|23||
+41466|7720|5|Hırvatistan||23||
+41470|7724|5|Polonya||23||
+41478|7746|5|Azerbaycan||23||
+41809|7972|6|Reaktör|sn_RA_GROZA_reak.dds|45||sn_RA_reak_kay.dds
+41972|8000|4|Siber Güç|sn_RA_GROZA_cforce.dds|126||sn_RA_cforce_kay.dds
+42261|8119|6|Mor Reaktör|sn_RA_GROZA_reakp.dds|45||sn_RA_reak_kay.dds
+42413|8146|4|Beyaz Güç|sn_RA_GROZA_wforce.dds|128||sn_RA_cforce_kay.dds
+42695|8190|5|Protector||43||
+42837|8264|4|Oni|sn_RA_GROZA_oni.dds|45|sn_RA_GROZA_oni_yan.dds|
+42970|8292|6|İstila|sn_RA_GROZA_ist.dds|129||
+43237|8373|6|Mavi İstila|sn_RA_GROZA_bist.dds|129||
+43558|8426|4|Hanya|sn_RA_GROZA_hanya.dds|45|sn_RA_GROZA_hanya_yan.dds|
+43856|8516|6|Koleksiyoncu|sn_RA_GROZA_col.dds|45|sn_RA_GROZA_col_yan.dds|
+44019|8543|4|Pow|sn_RA_GROZA_pow.dds|121||
+44520|8616|4|Pembe Pow|sn_RA_GROZA_powp.dds|121||
+44706|8678|6|Memories|sn_RA_GROZA_hat.dds|45|sn_RA_hat_yan.dds|
+44925|8745|4|Zifiri|sn_RA_GROZA_blk.dds|43||
+45086|8780|6|Haberci|sn_RA_GROZA_rep.dds|129||
+45494|8867|4|Dore||130||
+45652|8906|6|Serap|sn_RA_GROZA_repb.dds|129||
+46089|9063|4|Lunar|sn_RA_GROZA_lun.dds|43||
+46246|9107|6|Onyx|sn_RA_GROZA_onyx.dds|23||
+46760|9158|4|Lunar Beyaz|sn_RA_GROZA_lunw.dds|43||
+46920|9186|6|Florit||23||
+47239|9312|4|Trickshot|sn_RA_GROZA_tric.dds|121||
+47433|9396|6|Prime|sn_RA_GROZA_prim.dds|94||ice_normalmap.dds
+47637|9491|6|Predator|sn_RA_GROZA_pred.dds|94||ice_normalmap.dds
+47827|9519|4|Pink Trickshot|sn_RA_GROZA_tricb.dds|121||
+48585|9663|4|Medic|sn_RA_GROZA_medic.dds|43||
+48762|9693|6|Ivy|sn_RA_GROZA_ivy.dds|129||
+49021|9856|4|Mavi Medic|sn_RA_GROZA_medicb.dds|43||
+49198|9886|6|Beyaz Ivy|sn_RA_GROZA_ivyw.dds|129||
+50894|10099|6|Muhafız|sn_RA_GROZA_guard.dds|130||
+51142|10175|6|Yeşil Muhafız|sn_RA_GROZA_guardg.dds|130||
+51332|10203|4|Porselen|sn_RA_GROZA_por.dds|43||
+53630|10393|6|Komedyen|sn_RA_GROZA_cmdy.dds|128||sn_RA_cmdy_kay.dds
+53820|10422|4|P. Porselen|sn_RA_GROZA_porp.dds|43||
+54448|10572|5|Teşkilat|sn_RA_groza_tesk.dds|43||
+54460|10580|6|Neon Komedyen|sn_RA_GROZA_cmdyn.dds|128||sn_RA_cmdy_kay.dds
+55235|10691|6|Kaos|sn_RA_GROZA_chaos.dds|43||
+55680|10814|6|Mavi Kaos|sn_RA_GROZA_chaosb.dds|43||
+56821|10959|6|8Bit|sn_RA_GROZA_8bit.dds|45||sn_8bit_kay.dds
+57011|10988|4|Pop|sn_RA_GROZA_pop.dds|128||sn_RA_pop_kay.dds
+57165|11125|6|8Bit Gri|sn_RA_GROZA_8bitGri.dds|45||sn_8bitGri_kay.dds
+57355|11165|4|Pop Mor||128||
+57429|11242|6|8Bit Mavi|sn_RA_GROZA_8bitMvi.dds|45||sn_8bitMvi_kay.dds
+57621|11273|6|8Bit Siyah|sn_RA_GROZA_8bitSyh.dds|45||sn_8bitSyh_kay.dds
+57839|11318|5|Mor Ateş|sn_RA_GROZA_pfire.dds|43||
+58023|11442|6|Şanslı Balık|sn_RA_GROZA_lucky.dds|134|water_reflect.dds|
+58377|11589|6|Şanslı Balık M.|sn_RA_GROZA_deep.dds|134|water_reflect.dds|
+58592|11636|6|Şanslı Balık K.|sn_RA_GROZA_piranha.dds|134|water_reflect.dds|
+58833|11680|6|Şanslı Balık S.|sn_RA_GROZA_trap.dds|134|water_reflect.dds|
+59301|11801|3|Pinky|sn_RA_GROZA_pink.dds|43||
+60734|12008|3|Pinky Mavi|sn_RA_GROZA_blue.dds|43||
+60924|12042|3|Pinky Sarı|sn_RA_GROZA_yellow.dds|43||
+61123|12246|4|Tropik||43||
+62378|12400|4|Çilek||43||
+W|174|2|FN FAL Pro|sil_RA_FNFALPRO|sil_RA_FNFALPRO_fps.mdl
+28246|4509|0|Varsayilan|sn_RA_fn_trpro.dds|23||
+28292|537|0|Kamuflaj||23||
+28293|538|0|Çamur||23||
+28294|539|0|Konsept 1||23||
+28295|540|0|Dijital Beyaz||23||
+28296|541|0|Mavi Turuncu||23||
+28297|542|0|Mor Yeşil||23||
+28298|543|0|Yeşil Ok||23||
+28299|544|0|Kırmızı Ok||23||
+28300|545|0|Yeşil Puzzle||23||
+28301|546|0|Sarı Puzzle||23||
+28302|547|0|Puzzle||23||
+28303|548|0|Kırmızı Puzzle||23||
+28304|549|0|Sulu Kırmızı||23||
+28436|1005|3|Sultan|sn_ra_fn_royal.dds|44||
+28449|1048|3|Kabus|sn_ra_fn_nightm.dds|45|sn_ra_fn_nightm_yan.dds|
+28461|1075|3|Mekatronik|sn_ra_fn_sci.dds|45|32_bw.dds|sn_ps_90_sci_kay.dds
+28472|1048|3|Kabus|sn_ra_fn_kabus.dds|45|sn_ra_fn_kabus_yan.dds|
+28473|1315|3|Raptor|sn_RA_FNFAL_raptor.dds|46|sn_RA_FNFAL_raptor_yan.dds|sn_raptor_efekt.dds
+28505|1378|3|Altın|sil_RA_FNFAL_gold.dds|55||
+28506|1379|2|Gümüş||56||
+28507|1447|0|Sevgililer Günü||23||
+28508|1503|4|Transform|sn_RA_FNFAL_trans.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+28520|1571|0|Kaplan||23||
+28529|1643|5|World Cup 2018||23||
+28530|1652|3|Galatasaray|sn_RA_FNFAL_gs1.dds|23||
+28532|1720|3|Galatasaray|sn_RA_fn_gs.dds|45||sn_RS_awp_gs_kay.dds
+28533|1749|3|Fenerbahçe|sn_RA_fn_fb.dds|23||
+28537|1821|3|Fenerbahçe|sn_RA_fnfal_fb2.dds|45||sn_fb2_efekt.dds
+28538|1836|3|Ejder|sn_RA_fnfal_ejder.dds|45|sn_RA_fnfal_ejder_sus.dds|sil_RA_ARX160R3_S1_lav.dds
+28539|1856|3|Yıldırım|sn_RA_fn_yld.dds|45|sn_RA_fn_yld_yan.dds|sil_RS_CHEYTAC_S1_blt.dds
+28540|1886|3|Horoz|sn_RA_fnfal_rooster.dds|45||sn_rs_200_rooster_kay.dds
+28555|1966|3|Korku|sn_RA_fnfal_hl18.dds|45|sn_RA_fnfal_hl18_yan.dds|sn_RS_awp_hl18_kay.dds
+28566|2005|3|Korsan|sn_RA_fnfal_korsan.dds|45||sn_korsan_kay.dds
+28578|2060|3|Cehennem|sn_RA_fnfal_hell.dds|61|sn_RA_fnfal_hell_s.dds|sn_RA_fnfal_hell_s.dds
+28581|2123|3|Zehir|sn_RA_fnfal_zehir.dds|45||sn_ra_47_zehir_lav.dds
+28582|2145|0|Red Limited||23||
+28583|2161|5|2019||23||
+28585|2184|3|Köpek Balığı|sil_RA_FNFAL_shark.dds|60|causticAB.dds|
+28597|2222|3|Graffiti|sil_RA_FNFAL_graf.dds|23||
+28608|2256|3|Beşiktaş|sn_RA_fnfal_bjkn.dds|23||
+28609|2268|3|Beşiktaş|sn_RA_fnfal_bjke.dds|63|sn_RS_awp_bjke_kay.dds|
+28610|2280|3|1907 Fenerbahçe|sn_RA_fnfal_fb3.dds|45|fb3_yan.dds|fb3_kay.dds
+28611|2292|3|Galatasaray|sil_RA_FNFAL_gs3.dds|71|gs3_yan.dds|gs3_kay.dds
+28612|2343|5|Sevgililer Günü 19||45||
+28614|2363|3|Osmanlı|sn_RA_fnfal_otto.dds|83|sn_RA_fnfal_otto_yan.dds|sn_RS_otto_kay.dds
+28627|2464|3|Truva|sn_RA_fnfal_troy.dds|45|sn_RA_troy_yan.dds|sn_RA_troy_kay.dds
+28638|2506|3|Trex|sn_RA_fnfal_trex.dds|23||
+28639|2532|0|Samuray||23||
+28640|2589|4|Terminatör|sn_RA_fnfal_ter.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+28652|2668|3|Neon|sn_RA_fnfal_neon.dds|45|sn_RS_neon_yan.dds|tk_kay.dds
+28664|2927|3|Oyuncak|sn_RA_fnfal_toy.dds|89|sn_RA_toy_yan.dds|sn_RA_toy_kay.dds
+28681|3019|3|Çukur|sn_RA_fnfal_cukur.dds|45|sn_RA_cukur_yan.dds|gs3_kay.dds
+28683|3121|3|Çukur|sn_RA_fnfal_ckr2.dds|23||
+28695|3068|3|Atlantis|sn_RA_fnfal_aqua.dds|60||
+28707|3194|3|Dolunay|sn_RA_fnfal_hw19.dds|45|sn_RA_hw19_yan.dds|sn_RA_hw19_kay.dds
+28744|3317|5|Yeni Yıl 20|sn_RA_fnfal_ny20.dds|95||sn_RA_ny_efkt.dds
+28762|3623|3|SK_Achaemen_FNFALPRO||71||
+28825|4220|4|Galaktik|sn_RA_fnfal_frozen.dds|94||ice_normalmap.dds
+28829|4319|3|Türkiye|sn_RA_fnfal_turk.dds|45|sn_RA_hw19_yan.dds|sn_RA_hw19_kay.dds
+29661|4623|6|Racer|sn_RA_fnfal_ferro.dds|112|sn_RA_ter_efekt.dds|sn_RA_ferro_kay.dds
+30086|4783|3|Zümrüt|sn_RA_fnfal_zumrut.dds|55||
+30087|4784|3|Safir|sn_RA_fnfal_safir.dds|55||
+30088|4785|3|Yakut|sn_RA_fnfal_yakut.dds|55||
+30507|4850|6|Çanakkale|sn_RA_fnfal_trelit.dds|113|dalgalanmaAB.dds|
+30525|4906|3|Zula Coin|sn_RA_fnfal_za.dds|45||sn_korsan_kay.dds
+30574|4929|6|On Bir Ay|sn_RA_fnfal_rmz.dds|45|sn_RA_rmz_yan.dds|sn_RA_rmz_kay.dds
+30763|5010|3|Hayalet|sn_RA_fnfal_ghost.dds|45|tk_yan.dds|sn_RA_trans_efekt.dds
+31161|5114|4|Futbol|sn_RA_fnfal_euro.dds|16||
+31348|5144|3|Redfade|sn_RA_FNFAL_rf.dds|45||sn_RA_rf_kay.dds
+31368|5164|3|Alpha|sn_RA_FNFAL_alpha.dds|45||sn_RA_rf_kay.dds
+31394|5190|5|Racer Sarı||112||
+32426|5373|3|Sihir|sn_RA_fnfal_magic.dds|45|tk_yan.dds|sn_RA_frozen_kay.dds
+32446|5393|3|Lolipop|sn_RA_FNFAL_rnbw.dds|43||
+32467|5429|3|Red Skull|sn_RA_FNFAL_rdsk.dds|45|sn_RA_ter_yan.dds|sn_RA_rdsk_kay.dds
+32488|5450|3|Tekno|sn_RA_FNFAL_rc.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+32539|5466|5|On Bir Ay Kırmızı||45||
+32715|5509|3|Şakacı|sn_RA_FNFAL_joker.dds|45||fb3_kay.dds
+32768|5569|6|Siha|sn_RA_fnfal_siha.dds|37||
+32991|5749|6|Gotik|sn_RA_fnfal_gotik.dds|33||
+33277|5849|3|Boyut|sn_RA_fnfal_decima.dds|23||
+33300|5872|3|Karnaval|sn_RA_fnfal_dream.dds|23||
+33346|5928|4|Terminatör Mavi||87||
+33658|5957|3|Festival|sn_RA_fnfal_art.dds|23||
+33679|5978|3|Mağma|sn_RA_fnfal_fireb.dds|23||
+33702|6001|3|Kurabiye|sn_RA_fnfal_bread.dds|37||
+33732|6132|6|Ark|sn_RA_fnfal_iron.dds|119||
+35929|6627|4|Sokak|sn_RA_fnfal_sokak.dds|23||
+36191|6717|4|Terminatör Turuncu||87||
+36493|6746|6|Siha Siyah||37||
+36686|6773|6|Siha Turkuaz||37||
+36879|6800|5|Siha Sarı||37||
+37525|7017|4|Dehşet|sn_RA_fnfal_horror.dds|45|sn_RA_fnfal_horror_yan.dds|
+38506|7143|5|Transform Mavi|sn_RA_FNFAL_trans_B.dds|59|sn_RA_trans_yan.dds|sn_RA_trans_efekt.dds
+38519|7153|4|Transform Turuncu||59||
+38564|7218|4|Cartoon|sn_RA_fnfal_car.dds|121||
+38998|7295|6|Son Samuray|sn_RA_fnfal_samu.dds|55||
+39627|7436|4|Kristal|sn_RA_FNFAL_crystal.dds|45|sn_RA_crystal_yan.dds|
+39813|7494|6|Altın Ustası|sn_RA_FNFAL_goldfo.dds|23||
+40220|7610|4|Yeşil Kristal|sn_RA_FNFAL_crystalg.dds|45|sn_RA_crystalg_yan.dds|
+40408|7639|6|Gümüş Ustası|sn_RA_FNFAL_silfo.dds|23||
+41806|7969|6|Reaktör|sn_RA_FNFAL_reak.dds|45||sn_RA_reak_kay.dds
+41969|7997|4|Siber Güç|sn_RA_FNFAL_cforce.dds|126||sn_RA_cforce_kay.dds
+42258|8116|6|Mor Reaktör|sn_RA_FNFAL_reakp.dds|45||sn_RA_reak_kay.dds
+42410|8143|4|Beyaz Güç|sn_RA_FNFAL_wforce.dds|128||sn_RA_cforce_kay.dds
+42834|8261|4|Oni|sn_RA_FNFAL_oni.dds|45|sn_RA_FNFAL_oni_yan.dds|
+42967|8289|6|İstila|sn_RA_FNFAL_ist.dds|129||
+43234|8370|6|Mavi İstila|sn_RA_FNFAL_bist.dds|129||
+43555|8423|4|Hanya|sn_RA_FNFAL_hanya.dds|45|sn_RA_FNFAL_hanya_yan.dds|
+43853|8513|6|Koleksiyoncu|sn_RA_FNFAL_col.dds|45|sn_RA_FNFAL_col_yan.dds|
+44016|8540|4|Pow|sn_RA_FNFAL_pow.dds|121||
+44517|8613|4|Pembe Pow|sn_RA_FNFAL_powp.dds|121||
+44703|8675|6|Memories|sn_RA_FNFAL_hat.dds|45|sn_RA_hat_yan.dds|
+44922|8742|4|Zifiri|sn_RA_FNFAL_blk.dds|43||
+45083|8777|6|Haberci|sn_RA_FNFAL_rep.dds|129||
+45491|8864|4|Dore||130||
+45649|8903|6|Serap|sn_RA_FNFAL_repb.dds|129||
+46086|9060|4|Lunar|sn_RA_FNFAL_lun.dds|43||
+46243|9104|6|Onyx|sn_RA_FNFAL_onyx.dds|23||
+46757|9155|4|Lunar Beyaz|sn_RA_FNFAL_lunw.dds|43||
+46917|9183|6|Florit||23||
+47236|9309|4|Trickshot|sn_RA_FNFAL_tric.dds|121||
+47430|9393|6|Prime|sn_RA_FNFAL_prim.dds|94||ice_normalmap.dds
+47634|9488|6|Predator|sn_RA_FNFAL_pred.dds|94||ice_normalmap.dds
+47824|9516|4|Pink Trickshot|sn_RA_FNFAL_tricb.dds|121||
+48582|9660|4|Medic|sn_RA_FNFAL_medic.dds|43||
+48759|9690|6|Ivy|sn_RA_FNFAL_ivy.dds|129||
+49018|9853|4|Mavi Medic|sn_RA_FNFAL_medicb.dds|43||
+49195|9883|6|Beyaz Ivy|sn_RA_FNFAL_ivyw.dds|129||
+50891|10096|6|Muhafız|sn_RA_FNFAL_guard.dds|130||
+51139|10172|6|Yeşil Muhafız|sn_RA_FNFAL_guardg.dds|130||
+51329|10200|4|Porselen|sn_RA_FNFAL_por.dds|43||
+53817|10419|4|P. Porselen|sn_RA_FNFAL_porp.dds|43||
+W|190|2|RSS|sil_RA_RSS|sil_RA_RSS_fps.mdl
+48026|9576|0|Varsayilan|sil_RA_RSS.dds|23||
+48166|9598|4|Trickshot|sn_RA_RSS_tric.dds|121||
+48175|9599|4|Pink Trickshot|sn_RA_RSS_tricb.dds|121||
+48184|9600|6|Prime|sn_RA_RSS_prim.dds|94||ice_normalmap.dds
+48195|9601|6|Predator|sn_RA_RSS_pred.dds|94||ice_normalmap.dds
+48598|9676|4|Medic|sn_RA_rss_medic.dds|43||
+48775|9706|6|Ivy|sn_RA_rss_ivy.dds|129||
+49034|9869|4|Mavi Medic|sn_RA_rss_medicb.dds|43||
+49211|9899|6|Beyaz Ivy|sn_RA_rss_ivyw.dds|129||
+49729|9915|0|Dijital Beyaz||23||
+49730|9916|0|Çamur||23||
+49731|9917|3|Ejder|sn_RA_rss_ejder.dds|45|sn_RA_rss_ejder_yan.dds|sil_RA_ARX160R3_S1_lav.dds
+49743|9918|6|Racer|sn_RA_rss_ferro.dds|112|sn_RA_ter_efekt.dds|sn_RA_ferro_kay.dds
+49792|9927|4|Cartoon|sn_RA_rss_car.dds|121||
+50872|10075|4|Terminatör|sn_ra_rss_ter.dds|87|sn_RA_ter_yan.dds|sn_RA_ter_efekt.dds
+53627|10390|6|Komedyen|sn_RA_RSS_cmdy.dds|128||sn_RA_cmdy_kay.dds
+54004|10448|6|Muhafız|sn_RA_rss_guard.dds|130||
+54054|10453|6|Yeşil Muhafız|sn_RA_rss_guardg.dds|130||
+54099|10458|4|Porselen|sn_RA_rss_por.dds|43||
+54141|10463|4|P. Porselen|sn_RA_rss_porp.dds|43||
+54457|10577|6|Neon Komedyen|sn_RA_RSS_cmdyn.dds|128||sn_RA_cmdy_kay.dds
+55236|10692|6|Kaos|sn_RA_RSS_chaos.dds|43||
+55681|10815|6|Mavi Kaos|sn_RA_RSS_chaosb.dds|43||
+56822|10960|6|8Bit|sn_RA_RSS_8bit.dds|45||sn_8bit_kay.dds
+57166|11126|6|8Bit Gri|sn_RA_RSS_8bitGri.dds|45||sn_8bitGri_kay.dds
+57430|11243|6|8Bit Mavi|sn_RA_RSS_8bitMvi.dds|45||sn_8bitMvi_kay.dds
+57622|11274|6|8Bit Siyah|sn_RA_RSS_8bitSyh.dds|45||sn_8bitSyh_kay.dds
+57812|11303|5|Teşkilat|sn_RA_RSS_tesk.dds|43||
+57840|11319|5|Mor Ateş|sn_RA_RSS_pfire.dds|43||
+58017|11340|5|10. Yıl|sn_RA_RSS_10year.dds|45|sn_RA_RSS_10year_yan.dds|sn_RS_10year_kay.dds
+58024|11443|6|Şanslı Balık|sn_RA_RSS_lucky.dds|134|water_reflect.dds|
+58241|11475|5|Zula 2025|sn_RA_RSS_z2025v1.dds|94||ice_normalmap.dds
+58247|11481|5|Zula 2025||43||
+58378|11590|6|Şanslı Balık M.|sn_RA_RSS_deep.dds|134|water_reflect.dds|
+58593|11637|6|Şanslı Balık K.|sn_RA_RSS_piranha.dds|134|water_reflect.dds|
+58834|11681|6|Şanslı Balık S.|sn_RA_RSS_trap.dds|134|water_reflect.dds|
+59197|11783|6|Lanet|sn_RA_RSS_curse.dds|23||
+59313|11813|3|Pinky|sn_RA_RSS_pink.dds|43||
+59493|11866|5|Kıvılcım|sn_RA_RSS_spark.dds|94||
+59499|11872|5|Statik|sn_RA_RSS_static.dds|94||
+60285|11929|6|Lanet Siyah|sn_RA_RSS_curseb.dds|23||
+60387|11946|6|Lanet Gri|sn_RA_RSS_curseg.dds|23||
+60489|11963|6|Lanet Mavi|sn_RA_RSS_cursedb.dds|23||
+60591|11980|6|Lanet Kırmızı|sn_RA_RSS_curser.dds|23||
+60746|12020|3|Pinky Mavi|sn_RA_RSS_blue.dds|43||
+60936|12054|3|Pinky Sarı|sn_RA_RSS_yellow.dds|43||
+61124|12247|4|Tropik||43||
+61154|12269|6|Obsidyen|sn_RA_RSS_obs.dds|45||sn_curse_kay.dds
+62021|12297|6|Yeşil Obsidyen|sn_RA_RSS_obsg.dds|45||sn_obsg_kay.dds
+62187|12369|6|Sarı Obsidyen|sn_RA_RSS_obsy.dds|45||sn_obsy_kay.dds
+62283|12385|6|Siyah Obsidyen|sn_RA_RSS_obsb.dds|45||sn_obsb_kay.dds
+62379|12401|4|Çilek||43||
+62534|12460|6|Çark|sn_RA_RSS_steam.dds|43||
+63197|12628|6|Mavi Çark|sn_RA_RSS_steamb.dds|43||
+63297|12647|6|Mor Çark|sn_RA_RSS_steamp.dds|43||
+63397|12666|6|Beyaz Çark|sn_RA_RSS_steamw.dds|43||
+63496|12684|5|Yeşil Vadi||128||
+63951|13048|6|Adalet|sn_RA_RSS_just.dds|129||
+64321|13175|6|Yeşil Adalet||129||
+64421|13194|6|Kırmızı Adalet||129||
+64521|13213|6|Siyah Adalet|sn_RA_RSS_justb.dds|129||
+64723|13253|6|Kara Buz||43||
+65372|13374|6|Tork|sn_RA_RSS_torq.dds|43||
+65479|13420|4|Kar Kutusu|sn_RA_RSS_sbox.dds|128||
+65570|13410|5|ZSL Sezon 6|sn_RA_RSS_zsl26.dds|43||
+65592|13450|6|Sarı Tork|sn_RA_RSS_torqy.dds|43||
+65691|13468|6|Siyah Tork|sn_RA_RSS_torqb.dds|43||
+65790|13486|6|Mor Tork|sn_RA_RSS_torqp.dds|43||
+65889|13504|4|Bordo Kar K.|sn_RA_RSS_sboxbr.dds|128||
+65982|13522|4|Siyah Kar K.|sn_RA_RSS_sboxb.dds|128||
+66075|13540|4|Pembe Kar K.|sn_RA_RSS_sboxp.dds|128||
+66264|13723|6|Sakura|sn_RA_RSS_sakura.dds|43||
+66487|13836|6|Mavi Sakura|sn_RA_RSS_sakurab.dds|43||
+66751|13903|6|Mor Sakura|sn_RA_RSS_sakurap.dds|43||
+66869|13922|6|Beyaz Sakura|sn_RA_RSS_sakuraw.dds|43||
+66980|13934|5|Hanedan||43||
+67015|13966|6|Cyber Kick|sn_RA_RSS_ckick.dds|43||
+67269|14212|6|Beyaz Cyber Kick|sn_RA_RSS_ckickw.dds|43||
+67396|14232|6|Kırmızı Cyber Kick|sn_RA_RSS_ckickr.dds|43||
+67523|14252|6|Pembe Cyber Kick|sn_RA_RSS_ckickp.dds|43||
+67750|14292|5|Alsancak||43||
+68164|14318|4|Kartel|sn_RA_RSS_cartel.dds|43||
+68275|14338|6|Black Widow|sn_RA_rss_bwidow.dds|45|sn_RA_rss_bwidow_yan.dds|
+68430|14452|6|Yeşil B. Widow|sn_RA_rss_bwg.dds|45|sn_RA_rss_bwg_yan.dds|
+68570|14475|6|Turkuaz B. Widow|sn_RA_rss_bwt.dds|45|sn_RA_rss_bwt_yan.dds|
+68710|14498|6|Turuncu B. Widow|sn_RA_rss_bwo.dds|45|sn_RA_rss_bwo_yan.dds|
+68852|14523|4|Kara Kartel|sn_RA_RSS_carn.dds|43||
+69514|14630|6|Bozkurt|sn_RA_rss_bkurt.dds|128|sn_RA_bkurt_yan.dds|
+69635|14652|4|DJ|sn_RA_rss_dj.dds|43||
+69799|14678|5|TCG İstanbul||43||
+69845|14762|6|Alev Bozkurt|sn_RA_rss_bkurta.dds|87|sn_RA_bkurta_yan.dds|
+69965|14784|6|Kızıl Bozkurt|sn_RA_rss_bkurtk.dds|87|sn_RA_bkurtk_yan.dds|
+70085|14806|6|Safir Bozkurt|sn_RA_rss_bkurts.dds|87|sn_RA_bkurts_yan.dds|
+70205|14828|4|DJ Frost|sn_RA_rss_djf.dds|43||
+70317|14850|5|ZSL Sezon 8|sn_RA_rss_zsl8.dds|45||sn_MK_radio_kay.dds
+70335|14901|4|N. City|sn_RA_rss_ncity.dds|43||
+70449|14919|6|N. Glitch|sil_RA_RSS_nglitch.dds|45||sn_RA_nglitch_kay.dds
+70618|15019|6|Siyah N. Glitch||45||
+70741|15041|6|Sarı N. Glitch||45||
+70864|15063|6|Yeşil N. Glitch||45||
+70990|15096|4|Yeşil N. City||43||
+71194|15161|5|Karlı Gece||43||
+71212|15201|4|Turuncu N. City||43||
+71296|15222|4|Mor N. City||43||
+W|204|2|Atak|sil_RA_BRL03|sil_RA_BRL03_fps.mdl
+58803|11670|0|Varsayilan|sil_RA_BRL03.dds|23||
+58805|11672|6|8Bit|sn_RA_brl03_8bit.dds|45||sn_8bit_kay.dds
+58815|11673|6|Kaos|sn_RA_brl03_chaos.dds|43||
+58826|11674|5|Mor Ateş|sn_RA_brl03_pfire.dds|43||
+58827|11675|5|Teşkilat|sn_RA_brl03_tesk.dds|43||
+59044|11707|4|Zifiri|sn_RA_brl03_blk.dds|43||
+59146|11765|6|Şanslı Balık|sn_RA_BRL03_lucky.dds|134|water_reflect.dds|
+59157|11766|6|Şanslı Balık M.|sn_RA_BRL03_deep.dds|134|water_reflect.dds|
+59168|11767|6|Şanslı Balık K.|sn_RA_BRL03_piranha.dds|134|water_reflect.dds|
+59179|11768|6|Şanslı Balık S.|sn_RA_BRL03_trap.dds|134|water_reflect.dds|
+59319|11819|3|Pinky|sn_RA_ATAK_pink.dds|43||
+60752|12026|3|Pinky Mavi|sn_RA_ATAK_blue.dds|43||
+60942|12060|3|Pinky Sarı|sn_RA_ATAK_yellow.dds|43||
+61133|12256|4|Medic|sn_RA_ATAK_medic.dds|43||
+61136|12259|4|Mavi Medic|sn_RA_ATAK_medicb.dds|43||
+61139|12262|6|Komedyen|sn_RA_ATAK_cmdy.dds|128||sn_RA_cmdy_kay.dds
+61146|12265|6|Neon Komedyen|sn_RA_ATAK_cmdyn.dds|128||sn_RA_cmdy_kay.dds
+67141|13986|4|Altın Kupa|sn_RA_atak_gcup.dds|43||
+67649|14271|4|Siyah Altın Kupa|sn_RA_atak_gcupb.dds|43||
+68162|14316|4|Kartel|sn_RA_ATAK_cartel.dds|43||
+68850|14521|4|Kara Kartel|sn_RA_ATAK_carn.dds|43||
+69637|14654|4|DJ|sn_RA_atak_dj.dds|43||
+70207|14830|4|DJ Frost|sn_RA_atak_djf.dds|43||
+W|206|2|Storm|sil_RA_titan|sil_RA_titan_fps.mdl
+59507|11889|0|Varsayilan|sil_RA_titan.dds|23||
+59508|11890|6|8Bit|sn_RA_titan_8bit.dds|45||sn_8bit_kay.dds
+59517|11891|6|Kaos|sn_RA_titan_chaos.dds|43||
+59527|11892|5|Mor Ateş|sn_RA_titan_pfire.dds|43||
+59528|11893|5|Teşkilat|sn_RA_titan_tesk.dds|43||
+59530|11894|4|Zifiri|sn_RA_titan_blk.dds|43||
+59538|11895|3|Pinky|sn_RA_titan_pink.dds|43||
+61125|12248|4|Tropik||43||
+62380|12402|4|Çilek||43||
+67016|13967|6|Cyber Kick|sn_RA_titan_ckick.dds|43||
+67270|14213|6|Beyaz Cyber Kick|sn_RA_titan_ckickw.dds|43||
+67397|14233|6|Kırmızı Cyber Kick|sn_RA_titan_ckickr.dds|43||
+67524|14253|6|Pembe Cyber Kick|sn_RA_titan_ckickp.dds|43||
+68276|14339|6|Black Widow|sn_RA_titan_bwidow.dds|45|sn_RA_titan_bwidow_yan.dds|
+68431|14453|6|Yeşil B. Widow|sn_RA_titan_bwg.dds|45|sn_RA_titan_bwg_yan.dds|
+68571|14476|6|Turkuaz B. Widow|sn_RA_titan_bwt.dds|45|sn_RA_titan_bwt_yan.dds|
+68711|14499|6|Turuncu B. Widow|sn_RA_titan_bwo.dds|45|sn_RA_titan_bwo_yan.dds|
+69515|14631|6|Bozkurt|sn_RA_storm_bkurt.dds|128|sn_RA_bkurt_yan.dds|
+69846|14763|6|Alev Bozkurt|sn_RA_storm_bkurta.dds|87|sn_RA_bkurta_yan.dds|
+69966|14785|6|Kızıl Bozkurt|sn_RA_storm_bkurtk.dds|87|sn_RA_bkurtk_yan.dds|
+70086|14807|6|Safir Bozkurt|sn_RA_storm_bkurts.dds|87|sn_RA_bkurts_yan.dds|
+70450|14920|6|N. Glitch|sn_RA_storm_nglitch.dds|45||sn_RA_nglitch_kay.dds
+70619|15020|6|Siyah N. Glitch||45||
+70742|15042|6|Sarı N. Glitch||45||
+70865|15064|6|Yeşil N. Glitch||45||
+71189|15191|5|Yılbaşı Hediyesi||43||
+W|208|2|M4A4|sil_RA_m4a4|sil_RA_m4a4_fps.mdl
+64190|13134|0|Varsayilan|sil_RA_m4a4.dds|23||
+64721|13251|5|Zemheri||45||
+64725|13255|6|Kara Buz||43||
+64899|13256|5|Zemheri||45||
+64901|13284|5|Zemheri||45||
+65376|13378|6|Tork|sn_RA_M4A4_torq.dds|43||
+65483|13396|4|Kar Kutusu|sn_RA_M4A4_sbox.dds|128||
+65596|13454|6|Sarı Tork|sn_RA_M4A4_torqy.dds|43||
+65695|13472|6|Siyah Tork|sn_RA_M4A4_torqb.dds|43||
+65794|13490|6|Mor Tork|sn_RA_M4A4_torqp.dds|43||
+65893|13508|4|Bordo Kar K.|sn_RA_M4A4_sboxbr.dds|128||
+65986|13526|4|Siyah Kar K.|sn_RA_M4A4_sboxb.dds|128||
+66079|13544|4|Pembe Kar K.|sn_RA_M4A4_sboxp.dds|128||
+66261|13720|6|Sakura|sn_RA_M4A4_sakura.dds|43||
+66484|13833|6|Mavi Sakura|sn_RA_M4A4_sakurab.dds|43||
+66748|13900|6|Mor Sakura|sn_RA_M4A4_sakurap.dds|43||
+66866|13919|6|Beyaz Sakura|sn_RA_M4A4_sakuraw.dds|43||
+66982|13936|5|Hanedan||43||
+66983|13937|5|Lumina||43||
+67013|13964|6|Cyber Kick|sn_RA_M4A4_ckick.dds|43||
+67267|14210|6|Beyaz Cyber Kick|sn_RA_M4A4_ckickw.dds|43||
+67394|14230|6|Kırmızı Cyber Kick|sn_RA_M4A4_ckickr.dds|43||
+67521|14250|6|Pembe Cyber Kick|sn_RA_M4A4_ckickp.dds|43||
+67754|14296|5|ZSL Sezon 7||45||
+68165|14319|4|Kartel|sn_RA_M4A4_cartel.dds|43||
+68277|14340|6|Black Widow|sn_RA_m4a4_bwidow.dds|45|sn_RA_m4a4_bwidow_yan.dds|
+68432|14454|6|Yeşil B. Widow|sn_RA_m4a4_bwg.dds|45|sn_RA_m4a4_bwg_yan.dds|
+68572|14477|6|Turkuaz B. Widow|sn_RA_m4a4_bwt.dds|45|sn_RA_m4a4_bwt_yan.dds|
+68712|14500|6|Turuncu B. Widow|sn_RA_m4a4_bwo.dds|45|sn_RA_m4a4_bwo_yan.dds|
+68853|14524|4|Kara Kartel|sn_RA_M4A4_carn.dds|43||
+69516|14632|6|Bozkurt|sn_RA_m4a4_bkurt.dds|128|sn_RA_bkurt_yan.dds|
+69636|14653|4|DJ|sn_RA_m4a4_dj.dds|43||
+69798|14677|5|TCG Anadolu||43||
+69847|14764|6|Alev Bozkurt|sn_RA_m4a4_bkurta.dds|87|sn_RA_bkurta_yan.dds|
+69967|14786|6|Kızıl Bozkurt|sn_RA_m4a4_bkurtk.dds|87|sn_RA_bkurtk_yan.dds|
+70087|14808|6|Safir Bozkurt|sn_RA_m4a4_bkurts.dds|87|sn_RA_bkurts_yan.dds|
+70206|14829|4|DJ Frost|sn_RA_m4a4_djf.dds|43||
+70332|14897|4|N. City|sn_RA_m4a4_ncity.dds|43||
+70445|14921|6|N. Glitch|sn_RA_m4a4_nglitch.dds|45||sn_RA_nglitch_kay.dds
+70615|15021|6|Siyah N. Glitch||45||
+70738|15043|6|Sarı N. Glitch||45||
+70861|15065|6|Yeşil N. Glitch||45||
+70987|15092|4|Yeşil N. City||43||
+71209|15197|4|Turuncu N. City||43||
+71293|15218|4|Mor N. City||43||
+W|210|2|HK416|sil_RA_hk416|sil_RA_hk416_fps.mdl
+65156|13364|0|Varsayilan|sil_RA_hk416.dds|23||
+65374|13376|6|Tork|sn_RA_HK416_torq.dds|43||
+65481|13394|4|Kar Kutusu|sn_RA_HK416_sbox.dds|128||
+65594|13452|6|Sarı Tork|sn_RA_HK416_torqy.dds|43||
+65693|13470|6|Siyah Tork|sn_RA_HK416_torqb.dds|43||
+65792|13488|6|Mor Tork|sn_RA_HK416_torqp.dds|43||
+65891|13506|4|Bordo Kar K.|sn_RA_HK416_sboxbr.dds|128||
+65984|13524|4|Siyah Kar K.|sn_RA_HK416_sboxb.dds|128||
+66077|13542|4|Pembe Kar K.|sn_RA_HK416_sboxp.dds|128||
+W|214|2|RK62M2|sil_RA_RK62M2|sil_RA_RK62M2_fps.mdl
+68972|14555|0|Varsayilan|sil_RA_rk62m2.dds|23||
+69800|14679|5|Apex||43||
+
